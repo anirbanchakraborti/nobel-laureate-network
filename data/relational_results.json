@@ -1,0 +1,156 @@
+{
+ "person_years": {
+  "Physics": {
+   "pre_py": 7714.0,
+   "post_py": 5440.0,
+   "post_py_low": 5088.0,
+   "pre_rate": 53.55833549390718,
+   "post_rate": 21.296139705882347,
+   "post_rate_hi": 22.769457547169807
+  },
+  "Chemistry": {
+   "pre_py": 6927.0,
+   "post_py": 3951.0,
+   "post_py_low": 3703.0,
+   "pre_rate": 18.313916558394688,
+   "post_rate": 15.60098709187547,
+   "post_rate_hi": 16.645827707264377
+  },
+  "Physiology or Medicine": {
+   "pre_py": 8102.0,
+   "post_py": 5108.0,
+   "post_py_low": 4876.0,
+   "pre_rate": 26.629535917057517,
+   "post_rate": 20.898101018010962,
+   "post_rate_hi": 21.892432321575058
+  },
+  "Economic Sciences": {
+   "pre_py": 4258.0,
+   "post_py": 1458.0,
+   "post_py_low": 1338.0,
+   "pre_rate": 45.505847815876,
+   "post_rate": 32.60363511659807,
+   "post_rate_hi": 35.52772795216741
+  },
+  "All fields": {
+   "pre_py": 27001.0,
+   "post_py": 15957.0,
+   "post_py_low": 15005.0,
+   "pre_rate": 35.16326432354357,
+   "post_rate": 20.7969355141944,
+   "post_rate_hi": 22.116407864045318
+  }
+ },
+ "profile": {
+  "Chemistry": {
+   "n": 197,
+   "women": 7,
+   "age": 59.16243654822335,
+   "isolated": 22.33502538071066,
+   "partners": 3.015228426395939
+  },
+  "Economic Sciences": {
+   "n": 99,
+   "women": 3,
+   "age": 67.01010101010101,
+   "isolated": 7.07070707070707,
+   "partners": 6.434343434343434
+  },
+  "Physics": {
+   "n": 229,
+   "women": 5,
+   "age": 57.685589519650655,
+   "isolated": 25.76419213973799,
+   "partners": 2.554585152838428
+  },
+  "Physiology or Medicine": {
+   "n": 232,
+   "women": 14,
+   "age": 58.922413793103445,
+   "isolated": 25.43103448275862,
+   "partners": 2.6982758620689653
+  },
+  "1920": {
+   "n": 59,
+   "women": 1,
+   "age": 50.847457627118644,
+   "isolated": 69.49152542372882,
+   "partners": 0.6949152542372882
+  },
+  "1940": {
+   "n": 68,
+   "women": 1,
+   "age": 48.8235294117647,
+   "isolated": 30.88235294117647,
+   "partners": 2.073529411764706
+  },
+  "1960": {
+   "n": 88,
+   "women": 1,
+   "age": 52.25,
+   "isolated": 28.40909090909091,
+   "partners": 2.397727272727273
+  },
+  "1980": {
+   "n": 142,
+   "women": 3,
+   "age": 57.140845070422536,
+   "isolated": 25.352112676056336,
+   "partners": 3.3028169014084505
+  },
+  "2000": {
+   "n": 155,
+   "women": 4,
+   "age": 61.76774193548387,
+   "isolated": 13.548387096774196,
+   "partners": 3.903225806451613
+  },
+  "2025": {
+   "n": 245,
+   "women": 19,
+   "age": 67.60408163265306,
+   "isolated": 10.204081632653061,
+   "partners": 3.979591836734694
+  },
+  "all": {
+   "n": 757,
+   "women": 29,
+   "age": 59.668428005284014,
+   "isolated": 22.324966974900924,
+   "partners": 3.225891677675033
+  },
+  "women": {
+   "n": 29,
+   "women": 29,
+   "age": 60.10344827586207,
+   "isolated": 24.137931034482758,
+   "partners": 2.586206896551724
+  },
+  "natural sciences since 2001": {
+   "n": 192,
+   "women": 16,
+   "age": 67.63020833333333,
+   "isolated": 11.979166666666668,
+   "partners": 3.1302083333333335
+  }
+ },
+ "institutions": {
+  "n": 333,
+  "top": {
+   "Harvard University (Cambridge, MA)": 26,
+   "Stanford University (Stanford, CA)": 18,
+   "Massachusetts Institute of Technology (MIT) (Cambridge, MA)": 18,
+   "University of California (Berkeley, CA)": 18,
+   "University of Chicago (Chicago, IL)": 17,
+   "University of Cambridge (Cambridge)": 17,
+   "California Institute of Technology (Caltech) (Pasadena, CA)": 16,
+   "Columbia University (New York, NY)": 15,
+   "Princeton University (Princeton, NJ)": 14,
+   "Rockefeller University (New York, NY)": 11,
+   "Howard Hughes Medical Institute (nan)": 10,
+   "Cornell University (Ithaca, NY)": 8
+  },
+  "share10": 0.25835866261398177,
+  "base": 658
+ }
+}

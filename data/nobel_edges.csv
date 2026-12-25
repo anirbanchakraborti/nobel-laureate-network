@@ -1,0 +1,1289 @@
+laureate_id_1,laureate_id_2,shared_works,works_without_doubtful_dates,name_1,field_1,name_2,field_2
+2,11,1,1,Hendrik A. Lorentz,Physics,Albert A. Michelson,Physics
+2,39,1,0,Hendrik A. Lorentz,Physics,Erwin Schrödinger,Physics
+8,41,1,0,Lord Rayleigh,Physics,James Chadwick,Physics
+8,163,3,3,Lord Rayleigh,Physics,Sir William Ramsay,Chemistry
+9,18,1,1,Philipp Lenard,Physics,Heike Kamerlingh Onnes,Physics
+11,28,1,1,Albert A. Michelson,Physics,Robert A. Millikan,Physics
+19,36,1,0,Max von Laue,Physics,Louis de Broglie,Physics
+19,78,1,1,Max von Laue,Physics,Eugene Wigner,Physics
+19,184,1,0,Max von Laue,Physics,Heinrich Wieland,Chemistry
+19,192,1,1,Max von Laue,Physics,Harold C. Urey,Chemistry
+20,34,1,1,William Bragg,Physics,C.T.R. Wilson,Physics
+20,35,1,1,William Bragg,Physics,Owen Willans Richardson,Physics
+20,122,1,0,William Bragg,Physics,Subrahmanyan Chandrasekhar,Physics
+20,179,1,1,William Bragg,Physics,Frederick Soddy,Chemistry
+20,195,1,1,William Bragg,Physics,Peter Debye,Chemistry
+20,320,1,1,William Bragg,Physics,Sir Frederick Hopkins,Physiology or Medicine
+20,323,1,1,William Bragg,Physics,Sir Charles Sherrington,Physiology or Medicine
+20,330,1,1,William Bragg,Physics,Sir Henry Dale,Physiology or Medicine
+21,226,3,3,Lawrence Bragg,Physics,Max F. Perutz,Chemistry
+21,227,1,1,Lawrence Bragg,Physics,John C. Kendrew,Chemistry
+24,168,1,0,Johannes Stark,Physics,Wilhelm Ostwald,Chemistry
+27,49,1,1,Niels Bohr,Physics,Isidor Isaac Rabi,Physics
+27,180,4,4,Niels Bohr,Physics,Francis W. Aston,Chemistry
+27,191,13,11,Niels Bohr,Physics,Irving Langmuir,Chemistry
+27,202,3,3,Niels Bohr,Physics,Otto Hahn,Chemistry
+27,232,1,1,Niels Bohr,Physics,Robert S. Mulliken,Chemistry
+27,391,1,0,Niels Bohr,Physics,Max Delbrück,Physiology or Medicine
+28,43,2,2,Robert A. Millikan,Physics,Carl D. Anderson,Physics
+28,406,1,0,Robert A. Millikan,Physics,David Baltimore,Physiology or Medicine
+29,168,1,1,Manne Siegbahn,Physics,Wilhelm Ostwald,Chemistry
+30,31,2,0,James Franck,Physics,Gustav Hertz,Physics
+30,48,1,1,James Franck,Physics,Otto Stern,Physics
+30,53,1,1,James Franck,Physics,Patrick M.S. Blackett,Physics
+30,234,1,1,James Franck,Physics,Ronald G.W. Norrish,Chemistry
+32,162,1,1,Jean Baptiste Perrin,Physics,Svante Arrhenius,Chemistry
+32,191,1,1,Jean Baptiste Perrin,Physics,Irving Langmuir,Chemistry
+33,88,2,2,Arthur H. Compton,Physics,Hans Bethe,Physics
+33,192,1,1,Arthur H. Compton,Physics,Harold C. Urey,Chemistry
+33,328,1,1,Arthur H. Compton,Physics,William P. Murphy,Physiology or Medicine
+34,35,1,1,C.T.R. Wilson,Physics,Owen Willans Richardson,Physics
+34,52,2,2,C.T.R. Wilson,Physics,Edward V. Appleton,Physics
+34,167,1,1,C.T.R. Wilson,Physics,Ernest Rutherford,Chemistry
+34,179,1,1,C.T.R. Wilson,Physics,Frederick Soddy,Chemistry
+35,167,1,1,Owen Willans Richardson,Physics,Ernest Rutherford,Chemistry
+35,179,1,1,Owen Willans Richardson,Physics,Frederick Soddy,Chemistry
+35,180,1,1,Owen Willans Richardson,Physics,Francis W. Aston,Chemistry
+39,78,1,0,Erwin Schrödinger,Physics,Eugene Wigner,Physics
+39,86,1,0,Erwin Schrödinger,Physics,Richard P. Feynman,Physics
+39,988,1,0,Erwin Schrödinger,Physics,Roger Penrose,Physics
+39,1014,1,0,Erwin Schrödinger,Physics,Anton Zeilinger,Physics
+40,78,3,3,Paul A.M. Dirac,Physics,Eugene Wigner,Physics
+40,86,1,0,Paul A.M. Dirac,Physics,Richard P. Feynman,Physics
+40,988,1,1,Paul A.M. Dirac,Physics,Roger Penrose,Physics
+41,53,2,2,James Chadwick,Physics,Patrick M.S. Blackett,Physics
+41,55,2,2,James Chadwick,Physics,Cecil Powell,Physics
+41,167,21,0,James Chadwick,Physics,Ernest Rutherford,Chemistry
+43,53,3,3,Carl D. Anderson,Physics,Patrick M.S. Blackett,Physics
+43,55,3,3,Carl D. Anderson,Physics,Cecil Powell,Physics
+45,78,1,0,George Paget Thomson,Physics,Eugene Wigner,Physics
+45,180,1,1,George Paget Thomson,Physics,Francis W. Aston,Chemistry
+46,49,1,1,Enrico Fermi,Physics,Isidor Isaac Rabi,Physics
+46,72,2,0,Enrico Fermi,Physics,Emilio Segrè,Physics
+46,88,1,1,Enrico Fermi,Physics,Hans Bethe,Physics
+46,122,2,2,Enrico Fermi,Physics,Subrahmanyan Chandrasekhar,Physics
+46,213,1,1,Enrico Fermi,Physics,Glenn T. Seaborg,Chemistry
+46,217,1,1,Enrico Fermi,Physics,Linus Pauling,Chemistry
+47,191,2,2,Ernest Lawrence,Physics,Irving Langmuir,Chemistry
+47,212,5,5,Ernest Lawrence,Physics,Edwin M. McMillan,Chemistry
+47,326,2,2,Ernest Lawrence,Physics,George H. Whipple,Physiology or Medicine
+48,49,1,1,Otto Stern,Physics,Isidor Isaac Rabi,Physics
+48,234,1,1,Otto Stern,Physics,Ronald G.W. Norrish,Chemistry
+49,58,1,1,Isidor Isaac Rabi,Physics,Felix Bloch,Physics
+49,64,8,8,Isidor Isaac Rabi,Physics,Polykarp Kusch,Physics
+49,78,1,1,Isidor Isaac Rabi,Physics,Eugene Wigner,Physics
+49,85,2,2,Isidor Isaac Rabi,Physics,Julian Schwinger,Physics
+49,88,1,1,Isidor Isaac Rabi,Physics,Hans Bethe,Physics
+49,135,5,4,Isidor Isaac Rabi,Physics,Norman F. Ramsey,Physics
+49,147,2,2,Isidor Isaac Rabi,Physics,Martin L. Perl,Physics
+49,192,2,2,Isidor Isaac Rabi,Physics,Harold C. Urey,Chemistry
+49,213,2,2,Isidor Isaac Rabi,Physics,Glenn T. Seaborg,Chemistry
+49,224,1,1,Isidor Isaac Rabi,Physics,Willard F. Libby,Chemistry
+51,54,1,1,Percy W. Bridgman,Physics,Hideki Yukawa,Physics
+51,109,1,1,Percy W. Bridgman,Physics,John H. Van Vleck,Physics
+52,167,1,1,Edward V. Appleton,Physics,Ernest Rutherford,Chemistry
+52,330,1,1,Edward V. Appleton,Physics,Sir Henry Dale,Physiology or Medicine
+52,340,1,1,Edward V. Appleton,Physics,Ernst B. Chain,Physiology or Medicine
+53,55,3,3,Patrick M.S. Blackett,Physics,Cecil Powell,Physics
+53,179,7,0,Patrick M.S. Blackett,Physics,Frederick Soddy,Chemistry
+53,387,1,1,Patrick M.S. Blackett,Physics,George Wald,Physiology or Medicine
+54,84,1,1,Hideki Yukawa,Physics,Sin-Itiro Tomonaga,Physics
+54,826,1,1,Hideki Yukawa,Physics,Yoichiro Nambu,Physics
+55,108,1,1,Cecil Powell,Physics,Sir Nevill F. Mott,Physics
+56,57,12,11,John Cockcroft,Physics,Ernest T.S. Walton,Physics
+56,108,1,1,John Cockcroft,Physics,Sir Nevill F. Mott,Physics
+56,323,2,2,John Cockcroft,Physics,Sir Charles Sherrington,Physiology or Medicine
+56,693,2,2,John Cockcroft,Physics,Sir Arthur Lewis,Economic Sciences
+58,109,1,1,Felix Bloch,Physics,John H. Van Vleck,Physics
+59,66,1,0,E. M. Purcell,Physics,John Bardeen,Physics
+59,113,1,1,E. M. Purcell,Physics,Sheldon Glashow,Physics
+59,118,4,4,E. M. Purcell,Physics,Nicolaas Bloembergen,Physics
+59,135,4,4,E. M. Purcell,Physics,Norman F. Ramsey,Physics
+59,778,1,1,E. M. Purcell,Physics,Frank Wilczek,Physics
+59,791,1,1,E. M. Purcell,Physics,Roy J. Glauber,Physics
+63,81,2,2,Willis E. Lamb,Physics,Charles H. Townes,Physics
+64,111,2,2,Polykarp Kusch,Physics,Arno Penzias,Physics
+64,246,2,2,Polykarp Kusch,Physics,Paul J. Flory,Chemistry
+64,390,2,2,Polykarp Kusch,Physics,Marshall W. Nirenberg,Physiology or Medicine
+64,406,2,2,Polykarp Kusch,Physics,David Baltimore,Physiology or Medicine
+65,66,1,0,William B. Shockley,Physics,John Bardeen,Physics
+65,67,2,2,William B. Shockley,Physics,Walter H. Brattain,Physics
+65,727,1,0,William B. Shockley,Physics,Herbert Kroemer,Physics
+66,67,1,1,John Bardeen,Physics,Walter H. Brattain,Physics
+68,147,1,1,Chen Ning Yang,Physics,Martin L. Perl,Physics
+71,766,1,0,Igor Y. Tamm,Physics,Alexei Abrikosov,Physics
+72,73,14,14,Emilio Segrè,Physics,Owen Chamberlain,Physics
+72,74,1,0,Emilio Segrè,Physics,Donald A. Glaser,Physics
+72,213,2,1,Emilio Segrè,Physics,Glenn T. Seaborg,Chemistry
+73,78,1,1,Owen Chamberlain,Physics,Eugene Wigner,Physics
+73,105,1,1,Owen Chamberlain,Physics,Burton Richter,Physics
+73,117,1,1,Owen Chamberlain,Physics,Val Fitch,Physics
+73,134,1,1,Owen Chamberlain,Physics,Jack Steinberger,Physics
+73,140,1,1,Owen Chamberlain,Physics,Richard E. Taylor,Physics
+74,133,3,3,Donald A. Glaser,Physics,Melvin Schwartz,Physics
+74,134,3,3,Donald A. Glaser,Physics,Jack Steinberger,Physics
+74,147,6,6,Donald A. Glaser,Physics,Martin L. Perl,Physics
+75,147,1,1,Robert Hofstadter,Physics,Martin L. Perl,Physics
+75,250,1,1,Robert Hofstadter,Physics,Ilya Prigogine,Chemistry
+75,826,1,1,Robert Hofstadter,Physics,Yoichiro Nambu,Physics
+76,142,2,2,Rudolf Mössbauer,Physics,Georges Charpak,Physics
+78,85,1,1,Eugene Wigner,Physics,Julian Schwinger,Physics
+78,117,1,1,Eugene Wigner,Physics,Val Fitch,Physics
+78,250,1,1,Eugene Wigner,Physics,Ilya Prigogine,Chemistry
+78,1014,1,0,Eugene Wigner,Physics,Anton Zeilinger,Physics
+81,109,1,1,Charles H. Townes,Physics,John H. Van Vleck,Physics
+81,118,2,2,Charles H. Townes,Physics,Nicolaas Bloembergen,Physics
+81,119,13,12,Charles H. Townes,Physics,Arthur L. Schawlow,Physics
+81,792,1,1,Charles H. Townes,Physics,John L. Hall,Physics
+81,989,76,76,Charles H. Townes,Physics,Reinhard Genzel,Physics
+82,83,1,1,Nicolay G. Basov,Physics,Aleksandr M. Prokhorov,Physics
+82,110,1,1,Nicolay G. Basov,Physics,Pyotr Kapitsa,Physics
+85,86,2,2,Julian Schwinger,Physics,Richard P. Feynman,Physics
+85,88,2,2,Julian Schwinger,Physics,Hans Bethe,Physics
+85,90,1,1,Julian Schwinger,Physics,Murray Gell-Mann,Physics
+85,135,1,1,Julian Schwinger,Physics,Norman F. Ramsey,Physics
+85,192,1,1,Julian Schwinger,Physics,Harold C. Urey,Chemistry
+85,213,1,1,Julian Schwinger,Physics,Glenn T. Seaborg,Chemistry
+86,88,2,2,Richard P. Feynman,Physics,Hans Bethe,Physics
+86,90,6,5,Richard P. Feynman,Physics,Murray Gell-Mann,Physics
+86,115,4,2,Richard P. Feynman,Physics,Steven Weinberg,Physics
+86,988,1,0,Richard P. Feynman,Physics,Roger Penrose,Physics
+87,153,2,2,Alfred Kastler,Physics,Claude Cohen-Tannoudji,Physics
+87,232,1,1,Alfred Kastler,Physics,Robert S. Mulliken,Chemistry
+87,384,1,1,Alfred Kastler,Physics,Charles B. Huggins,Physiology or Medicine
+88,102,1,1,Hans Bethe,Physics,Aage N. Bohr,Physics
+88,103,1,1,Hans Bethe,Physics,Ben R. Mottelson,Physics
+88,115,1,0,Hans Bethe,Physics,Steven Weinberg,Physics
+88,139,3,3,Hans Bethe,Physics,Henry W. Kendall,Physics
+88,192,2,2,Hans Bethe,Physics,Harold C. Urey,Chemistry
+88,213,1,1,Hans Bethe,Physics,Glenn T. Seaborg,Chemistry
+88,217,2,2,Hans Bethe,Physics,Linus Pauling,Chemistry
+88,226,1,1,Hans Bethe,Physics,Max F. Perutz,Chemistry
+88,286,1,1,Hans Bethe,Physics,Richard E. Smalley,Chemistry
+88,328,1,1,Hans Bethe,Physics,William P. Murphy,Physiology or Medicine
+88,805,1,1,Hans Bethe,Physics,George F. Smoot,Physics
+90,113,1,1,Murray Gell-Mann,Physics,Sheldon Glashow,Physics
+90,826,1,1,Murray Gell-Mann,Physics,Yoichiro Nambu,Physics
+90,1014,1,1,Murray Gell-Mann,Physics,Anton Zeilinger,Physics
+96,729,6,6,Robert Schrieffer,Physics,Alan Heeger,Chemistry
+96,778,5,5,Robert Schrieffer,Physics,Frank Wilczek,Physics
+97,126,2,2,Leo Esaki,Physics,Klaus von Klitzing,Physics
+97,726,3,3,Leo Esaki,Physics,Zhores Alferov,Physics
+100,429,1,1,Martin Ryle,Physics,Niels K. Jerne,Physiology or Medicine
+100,696,1,1,Martin Ryle,Physics,George J. Stigler,Economic Sciences
+102,103,23,23,Aage N. Bohr,Physics,Ben R. Mottelson,Physics
+104,117,1,1,James Rainwater,Physics,Val Fitch,Physics
+105,124,1,1,Burton Richter,Physics,Carlo Rubbia,Physics
+105,132,1,1,Burton Richter,Physics,Leon M. Lederman,Physics
+105,140,1,1,Burton Richter,Physics,Richard E. Taylor,Physics
+105,147,112,112,Burton Richter,Physics,Martin L. Perl,Physics
+105,942,6,6,Burton Richter,Physics,Barry C. Barish,Physics
+107,109,1,1,Philip W. Anderson,Physics,John H. Van Vleck,Physics
+107,113,1,1,Philip W. Anderson,Physics,Sheldon Glashow,Physics
+107,150,1,1,Philip W. Anderson,Physics,Douglas D. Osheroff,Physics
+107,290,1,1,Philip W. Anderson,Physics,Walter Kohn,Chemistry
+107,372,1,1,Philip W. Anderson,Physics,Francis Crick,Physiology or Medicine
+107,682,1,1,Philip W. Anderson,Physics,Kenneth J. Arrow,Economic Sciences
+107,928,5,5,Philip W. Anderson,Physics,David J. Thouless,Physics
+107,929,3,3,Philip W. Anderson,Physics,F. Duncan M. Haldane,Physics
+107,1037,2,2,Philip W. Anderson,Physics,John J. Hopfield,Physics
+108,192,1,1,Sir Nevill F. Mott,Physics,Harold C. Urey,Chemistry
+108,976,1,1,Sir Nevill F. Mott,Physics,John B. Goodenough,Chemistry
+110,220,2,2,Pyotr Kapitsa,Physics,Nikolay Semenov,Chemistry
+110,767,1,1,Pyotr Kapitsa,Physics,Vitaly L. Ginzburg,Physics
+111,112,64,64,Arno Penzias,Physics,Robert Woodrow Wilson,Physics
+111,241,1,1,Arno Penzias,Physics,Christian Anfinsen,Chemistry
+111,246,3,3,Arno Penzias,Physics,Paul J. Flory,Chemistry
+111,390,2,2,Arno Penzias,Physics,Marshall W. Nirenberg,Physiology or Medicine
+111,406,2,2,Arno Penzias,Physics,David Baltimore,Physiology or Medicine
+111,416,1,1,Arno Penzias,Physics,Hamilton O. Smith,Physiology or Medicine
+111,701,1,1,Arno Penzias,Physics,Robert M. Solow,Economic Sciences
+113,115,7,7,Sheldon Glashow,Physics,Steven Weinberg,Physics
+113,132,1,1,Sheldon Glashow,Physics,Leon M. Lederman,Physics
+113,142,1,1,Sheldon Glashow,Physics,Georges Charpak,Physics
+113,158,1,1,Sheldon Glashow,Physics,Gerardus 't Hooft,Physics
+113,777,2,2,Sheldon Glashow,Physics,H. David Politzer,Physics
+113,778,2,2,Sheldon Glashow,Physics,Frank Wilczek,Physics
+115,778,2,2,Steven Weinberg,Physics,Frank Wilczek,Physics
+115,988,8,8,Steven Weinberg,Physics,Roger Penrose,Physics
+117,118,1,1,Val Fitch,Physics,Nicolaas Bloembergen,Physics
+118,119,4,3,Nicolaas Bloembergen,Physics,Arthur L. Schawlow,Physics
+118,286,1,1,Nicolaas Bloembergen,Physics,Richard E. Smalley,Chemistry
+118,290,1,1,Nicolaas Bloembergen,Physics,Walter Kohn,Chemistry
+118,292,2,2,Nicolaas Bloembergen,Physics,Ahmed Zewail,Chemistry
+118,792,1,1,Nicolaas Bloembergen,Physics,John L. Hall,Physics
+119,740,2,1,Arthur L. Schawlow,Physics,Carl Wieman,Physics
+119,792,1,0,Arthur L. Schawlow,Physics,John L. Hall,Physics
+119,793,11,10,Arthur L. Schawlow,Physics,Theodor W. Hänsch,Physics
+119,876,2,2,Arthur L. Schawlow,Physics,Serge Haroche,Physics
+121,158,1,1,Kenneth G. Wilson,Physics,Gerardus 't Hooft,Physics
+122,240,2,2,Subrahmanyan Chandrasekhar,Physics,Gerhard Herzberg,Chemistry
+122,943,1,1,Subrahmanyan Chandrasekhar,Physics,Kip S. Thorne,Physics
+123,135,1,1,William A. Fowler,Physics,Norman F. Ramsey,Physics
+124,125,2,2,Carlo Rubbia,Physics,Simon van der Meer,Physics
+124,132,1,1,Carlo Rubbia,Physics,Leon M. Lederman,Physics
+124,139,1,1,Carlo Rubbia,Physics,Henry W. Kendall,Physics
+124,140,1,1,Carlo Rubbia,Physics,Richard E. Taylor,Physics
+124,142,3,2,Carlo Rubbia,Physics,Georges Charpak,Physics
+128,129,43,43,Gerd Binnig,Physics,Heinrich Rohrer,Physics
+128,130,1,1,Gerd Binnig,Physics,J. Georg Bednorz,Physics
+129,131,1,1,Heinrich Rohrer,Physics,K. Alex Müller,Physics
+129,155,1,1,Heinrich Rohrer,Physics,Robert B. Laughlin,Physics
+129,729,1,1,Heinrich Rohrer,Physics,Alan Heeger,Chemistry
+130,131,55,55,J. Georg Bednorz,Physics,K. Alex Müller,Physics
+132,133,6,5,Leon M. Lederman,Physics,Melvin Schwartz,Physics
+132,134,5,4,Leon M. Lederman,Physics,Jack Steinberger,Physics
+132,142,8,8,Leon M. Lederman,Physics,Georges Charpak,Physics
+132,767,1,1,Leon M. Lederman,Physics,Vitaly L. Ginzburg,Physics
+133,134,24,23,Melvin Schwartz,Physics,Jack Steinberger,Physics
+133,147,1,1,Melvin Schwartz,Physics,Martin L. Perl,Physics
+134,142,2,2,Jack Steinberger,Physics,Georges Charpak,Physics
+134,147,1,1,Jack Steinberger,Physics,Martin L. Perl,Physics
+135,136,1,1,Norman F. Ramsey,Physics,Hans G. Dehmelt,Physics
+135,137,1,1,Norman F. Ramsey,Physics,Wolfgang Paul,Physics
+135,417,2,2,Norman F. Ramsey,Physics,Allan M. Cormack,Physiology or Medicine
+135,740,1,1,Norman F. Ramsey,Physics,Carl Wieman,Physics
+135,877,1,1,Norman F. Ramsey,Physics,David J. Wineland,Physics
+136,137,1,1,Hans G. Dehmelt,Physics,Wolfgang Paul,Physics
+136,877,3,3,Hans G. Dehmelt,Physics,David J. Wineland,Physics
+138,139,35,35,Jerome I. Friedman,Physics,Henry W. Kendall,Physics
+138,140,11,11,Jerome I. Friedman,Physics,Richard E. Taylor,Physics
+138,942,4,4,Jerome I. Friedman,Physics,Barry C. Barish,Physics
+139,140,12,12,Henry W. Kendall,Physics,Richard E. Taylor,Physics
+139,942,4,4,Henry W. Kendall,Physics,Barry C. Barish,Physics
+140,942,5,5,Richard E. Taylor,Physics,Barry C. Barish,Physics
+141,153,1,1,Pierre-Gilles de Gennes,Physics,Claude Cohen-Tannoudji,Physics
+141,246,1,1,Pierre-Gilles de Gennes,Physics,Paul J. Flory,Chemistry
+142,446,1,1,Georges Charpak,Physics,Edmond H. Fischer,Physiology or Medicine
+143,144,6,6,Russell A. Hulse,Physics,Joseph H. Taylor Jr.,Physics
+143,779,2,2,Russell A. Hulse,Physics,Aaron Ciechanover,Chemistry
+144,724,1,1,Joseph H. Taylor Jr.,Physics,Eric Kandel,Physiology or Medicine
+145,146,1,0,Bertram N. Brockhouse,Physics,Clifford G. Shull,Physics
+146,1014,8,8,Clifford G. Shull,Physics,Anton Zeilinger,Physics
+147,148,1,1,Martin L. Perl,Physics,Frederick Reines,Physics
+147,159,1,1,Martin L. Perl,Physics,Martinus J.G. Veltman,Physics
+147,753,36,36,Martin L. Perl,Physics,Raymond Davis Jr.,Physics
+147,778,1,1,Martin L. Perl,Physics,Frank Wilczek,Physics
+147,799,1,1,Martin L. Perl,Physics,Robert J. Aumann,Economic Sciences
+147,942,33,33,Martin L. Perl,Physics,Barry C. Barish,Physics
+149,878,1,1,David M. Lee,Physics,Robert J. Lefkowitz,Chemistry
+150,151,11,11,Douglas D. Osheroff,Physics,Robert C. Richardson,Physics
+150,768,2,2,Douglas D. Osheroff,Physics,Anthony J. Leggett,Physics
+152,153,2,2,Steven Chu,Physics,Claude Cohen-Tannoudji,Physics
+152,154,1,1,Steven Chu,Physics,William D. Phillips,Physics
+152,769,1,1,Steven Chu,Physics,Peter Agre,Chemistry
+152,792,3,3,Steven Chu,Physics,John L. Hall,Physics
+152,879,1,1,Steven Chu,Physics,Brian Kobilka,Chemistry
+152,886,3,3,Steven Chu,Physics,Thomas C. Südhof,Physiology or Medicine
+152,960,10,10,Steven Chu,Physics,Arthur Ashkin,Physics
+152,998,1,1,Steven Chu,Physics,Ardem Patapoutian,Physiology or Medicine
+152,1012,1,1,Steven Chu,Physics,Alain Aspect,Physics
+153,154,3,3,Claude Cohen-Tannoudji,Physics,William D. Phillips,Physics
+153,266,1,1,Claude Cohen-Tannoudji,Physics,John C. Polanyi,Chemistry
+153,380,1,1,Claude Cohen-Tannoudji,Physics,François Jacob,Physiology or Medicine
+153,740,1,1,Claude Cohen-Tannoudji,Physics,Carl Wieman,Physics
+153,876,15,15,Claude Cohen-Tannoudji,Physics,Serge Haroche,Physics
+153,877,2,2,Claude Cohen-Tannoudji,Physics,David J. Wineland,Physics
+153,1012,37,37,Claude Cohen-Tannoudji,Physics,Alain Aspect,Physics
+154,158,1,1,William D. Phillips,Physics,Gerardus 't Hooft,Physics
+154,738,2,2,William D. Phillips,Physics,Eric Cornell,Physics
+154,739,1,1,William D. Phillips,Physics,Wolfgang Ketterle,Physics
+154,740,1,1,William D. Phillips,Physics,Carl Wieman,Physics
+154,792,1,1,William D. Phillips,Physics,John L. Hall,Physics
+154,877,1,1,William D. Phillips,Physics,David J. Wineland,Physics
+154,1012,4,4,William D. Phillips,Physics,Alain Aspect,Physics
+154,1014,1,1,William D. Phillips,Physics,Anton Zeilinger,Physics
+155,729,1,1,Robert B. Laughlin,Physics,Alan Heeger,Chemistry
+155,930,1,1,Robert B. Laughlin,Physics,J. Michael Kosterlitz,Physics
+156,157,11,11,Horst L. Störmer,Physics,Daniel C. Tsui,Physics
+156,849,2,2,Horst L. Störmer,Physics,Andre Geim,Physics
+156,850,2,2,Horst L. Störmer,Physics,Konstantin Novoselov,Physics
+158,159,6,6,Gerardus 't Hooft,Physics,Martinus J.G. Veltman,Physics
+158,988,1,1,Gerardus 't Hooft,Physics,Roger Penrose,Physics
+158,1014,1,1,Gerardus 't Hooft,Physics,Anton Zeilinger,Physics
+161,164,2,1,Emil Fischer,Chemistry,Adolf von Baeyer,Chemistry
+161,181,1,1,Emil Fischer,Chemistry,Fritz Pregl,Chemistry
+161,185,4,2,Emil Fischer,Chemistry,Adolf Windaus,Chemistry
+161,186,1,1,Emil Fischer,Chemistry,Arthur Harden,Chemistry
+161,188,2,1,Emil Fischer,Chemistry,Hans Fischer,Chemistry
+161,321,1,1,Emil Fischer,Chemistry,Karl Landsteiner,Physiology or Medicine
+161,322,3,3,Emil Fischer,Chemistry,Otto Warburg,Physiology or Medicine
+162,191,1,1,Svante Arrhenius,Chemistry,Irving Langmuir,Chemistry
+163,179,3,3,Sir William Ramsay,Chemistry,Frederick Soddy,Chemistry
+163,320,1,1,Sir William Ramsay,Chemistry,Sir Frederick Hopkins,Physiology or Medicine
+167,179,1,0,Ernest Rutherford,Chemistry,Frederick Soddy,Chemistry
+167,180,1,1,Ernest Rutherford,Chemistry,Francis W. Aston,Chemistry
+168,178,2,2,Wilhelm Ostwald,Chemistry,Walther Nernst,Chemistry
+168,816,1,0,Wilhelm Ostwald,Chemistry,Gerhard Ertl,Chemistry
+169,196,3,3,Otto Wallach,Chemistry,Norman Haworth,Chemistry
+176,198,14,14,Richard Willstätter,Chemistry,Richard Kuhn,Chemistry
+176,207,2,2,Richard Willstätter,Chemistry,Sir Robert Robinson,Chemistry
+179,180,4,4,Frederick Soddy,Chemistry,Francis W. Aston,Chemistry
+180,202,3,3,Francis W. Aston,Chemistry,Otto Hahn,Chemistry
+180,232,1,1,Francis W. Aston,Chemistry,Robert S. Mulliken,Chemistry
+183,208,2,2,The Svedberg,Chemistry,Arne Tiselius,Chemistry
+184,206,1,1,Heinrich Wieland,Chemistry,Wendell M. Stanley,Chemistry
+187,197,37,37,Hans von Euler-Chelpin,Chemistry,Paul Karrer,Chemistry
+187,395,3,3,Hans von Euler-Chelpin,Chemistry,Ulf von Euler,Physiology or Medicine
+188,198,11,0,Hans Fischer,Chemistry,Richard Kuhn,Chemistry
+191,192,1,1,Irving Langmuir,Chemistry,Harold C. Urey,Chemistry
+192,213,2,2,Harold C. Urey,Chemistry,Glenn T. Seaborg,Chemistry
+192,328,1,1,Harold C. Urey,Chemistry,William P. Murphy,Physiology or Medicine
+195,217,1,1,Peter Debye,Chemistry,Linus Pauling,Chemistry
+196,840,1,0,Norman Haworth,Chemistry,George E. Smith,Physics
+197,335,2,2,Paul Karrer,Chemistry,Henrik Dam,Physiology or Medicine
+197,359,1,1,Paul Karrer,Chemistry,Hugo Theorell,Physiology or Medicine
+198,322,1,1,Richard Kuhn,Chemistry,Otto Warburg,Physiology or Medicine
+198,987,2,0,Richard Kuhn,Chemistry,Charles M. Rice,Physiology or Medicine
+199,200,1,1,Adolf Butenandt,Chemistry,Leopold Ruzicka,Chemistry
+199,227,1,1,Adolf Butenandt,Chemistry,John C. Kendrew,Chemistry
+199,336,1,1,Adolf Butenandt,Chemistry,Edward A. Doisy,Physiology or Medicine
+200,216,12,12,Leopold Ruzicka,Chemistry,Hermann Staudinger,Chemistry
+200,248,23,23,Leopold Ruzicka,Chemistry,Vladimir Prelog,Chemistry
+200,336,1,1,Leopold Ruzicka,Chemistry,Edward A. Doisy,Physiology or Medicine
+200,346,2,2,Leopold Ruzicka,Chemistry,Paul Müller,Physiology or Medicine
+200,350,1,1,Leopold Ruzicka,Chemistry,Tadeus Reichstein,Physiology or Medicine
+202,232,1,1,Otto Hahn,Chemistry,Robert S. Mulliken,Chemistry
+206,218,1,1,Wendell M. Stanley,Chemistry,Vincent du Vigneaud,Chemistry
+206,367,3,3,Wendell M. Stanley,Chemistry,Severo Ochoa,Physiology or Medicine
+206,369,8,8,Wendell M. Stanley,Chemistry,Sir Frank Macfarlane Burnet,Physiology or Medicine
+206,393,1,1,Wendell M. Stanley,Chemistry,Salvador E. Luria,Physiology or Medicine
+207,221,9,9,Sir Robert Robinson,Chemistry,Lord Todd,Chemistry
+207,247,9,9,Sir Robert Robinson,Chemistry,John Cornforth,Chemistry
+208,222,1,1,Arne Tiselius,Chemistry,Frederick Sanger,Chemistry
+208,366,1,1,Arne Tiselius,Chemistry,Joshua Lederberg,Physiology or Medicine
+208,813,1,1,Arne Tiselius,Chemistry,Oliver Smithies,Physiology or Medicine
+210,211,22,22,Otto Diels,Chemistry,Kurt Alder,Chemistry
+212,213,2,2,Edwin M. McMillan,Chemistry,Glenn T. Seaborg,Chemistry
+212,217,1,1,Edwin M. McMillan,Chemistry,Linus Pauling,Chemistry
+212,241,1,1,Edwin M. McMillan,Chemistry,Christian Anfinsen,Chemistry
+212,391,1,1,Edwin M. McMillan,Chemistry,Max Delbrück,Physiology or Medicine
+213,225,2,2,Glenn T. Seaborg,Chemistry,Melvin Calvin,Chemistry
+213,283,1,0,Glenn T. Seaborg,Chemistry,F. Sherwood Rowland,Chemistry
+217,233,1,1,Linus Pauling,Chemistry,Manfred Eigen,Chemistry
+217,264,1,1,Linus Pauling,Chemistry,Dudley R. Herschbach,Chemistry
+217,292,1,1,Linus Pauling,Chemistry,Ahmed Zewail,Chemistry
+217,332,2,2,Linus Pauling,Chemistry,Albert Szent-Györgyi,Physiology or Medicine
+217,354,1,1,Linus Pauling,Chemistry,Hans Krebs,Physiology or Medicine
+217,355,1,1,Linus Pauling,Chemistry,Fritz Lipmann,Physiology or Medicine
+217,384,1,1,Linus Pauling,Chemistry,Charles B. Huggins,Physiology or Medicine
+217,391,1,1,Linus Pauling,Chemistry,Max Delbrück,Physiology or Medicine
+218,261,2,2,Vincent du Vigneaud,Chemistry,Bruce Merrifield,Chemistry
+218,388,4,4,Vincent du Vigneaud,Chemistry,Robert W. Holley,Physiology or Medicine
+219,234,1,1,Sir Cyril Hinshelwood,Chemistry,Ronald G.W. Norrish,Chemistry
+219,330,1,1,Sir Cyril Hinshelwood,Chemistry,Sir Henry Dale,Physiology or Medicine
+219,375,1,1,Sir Cyril Hinshelwood,Chemistry,Sir John Eccles,Physiology or Medicine
+220,767,2,2,Nikolay Semenov,Chemistry,Vitaly L. Ginzburg,Physics
+221,247,1,1,Lord Todd,Chemistry,John Cornforth,Chemistry
+221,374,1,1,Lord Todd,Chemistry,Maurice Wilkins,Physiology or Medicine
+222,226,1,1,Frederick Sanger,Chemistry,Max F. Perutz,Chemistry
+222,227,1,1,Frederick Sanger,Chemistry,John C. Kendrew,Chemistry
+222,279,2,2,Frederick Sanger,Chemistry,Michael Smith,Chemistry
+222,372,1,1,Frederick Sanger,Chemistry,Francis Crick,Physiology or Medicine
+222,431,2,2,Frederick Sanger,Chemistry,César Milstein,Physiology or Medicine
+222,835,2,2,Frederick Sanger,Chemistry,Elizabeth H. Blackburn,Physiology or Medicine
+224,283,2,2,Willard F. Libby,Chemistry,F. Sherwood Rowland,Chemistry
+226,227,9,9,Max F. Perutz,Chemistry,John C. Kendrew,Chemistry
+226,372,2,2,Max F. Perutz,Chemistry,Francis Crick,Physiology or Medicine
+226,374,1,1,Max F. Perutz,Chemistry,Maurice Wilkins,Physiology or Medicine
+226,376,1,1,Max F. Perutz,Chemistry,Alan Hodgkin,Physiology or Medicine
+226,750,1,1,Max F. Perutz,Chemistry,Sydney Brenner,Physiology or Medicine
+226,890,1,1,Max F. Perutz,Chemistry,Michael Levitt,Chemistry
+227,246,5,5,John C. Kendrew,Chemistry,Paul J. Flory,Chemistry
+227,248,1,1,John C. Kendrew,Chemistry,Vladimir Prelog,Chemistry
+227,372,3,3,John C. Kendrew,Chemistry,Francis Crick,Physiology or Medicine
+227,374,1,1,John C. Kendrew,Chemistry,Maurice Wilkins,Physiology or Medicine
+227,376,1,1,John C. Kendrew,Chemistry,Alan Hodgkin,Physiology or Medicine
+227,379,13,13,John C. Kendrew,Chemistry,Feodor Lynen,Physiology or Medicine
+227,758,2,2,John C. Kendrew,Chemistry,Kurt Wüthrich,Chemistry
+229,794,1,0,Giulio Natta,Chemistry,Yves Chauvin,Chemistry
+229,795,1,0,Giulio Natta,Chemistry,Robert H. Grubbs,Chemistry
+229,796,1,0,Giulio Natta,Chemistry,Richard R. Schrock,Chemistry
+230,374,1,0,Dorothy Crowfoot Hodgkin,Chemistry,Maurice Wilkins,Physiology or Medicine
+231,248,2,2,Robert B. Woodward,Chemistry,Vladimir Prelog,Chemistry
+231,258,12,12,Robert B. Woodward,Chemistry,Roald Hoffmann,Chemistry
+231,378,1,1,Robert B. Woodward,Chemistry,Konrad Bloch,Physiology or Medicine
+233,457,1,1,Manfred Eigen,Chemistry,Stanley B. Prusiner,Physiology or Medicine
+234,266,1,1,Ronald G.W. Norrish,Chemistry,John C. Polanyi,Chemistry
+237,340,6,6,Derek Barton,Chemistry,Ernst B. Chain,Physiology or Medicine
+238,359,3,3,Odd Hassel,Chemistry,Hugo Theorell,Physiology or Medicine
+238,395,1,1,Odd Hassel,Chemistry,Ulf von Euler,Physiology or Medicine
+241,246,1,1,Christian Anfinsen,Chemistry,Paul J. Flory,Chemistry
+241,390,1,1,Christian Anfinsen,Chemistry,Marshall W. Nirenberg,Physiology or Medicine
+241,391,1,1,Christian Anfinsen,Chemistry,Max Delbrück,Physiology or Medicine
+242,243,6,5,Stanford Moore,Chemistry,William H. Stein,Chemistry
+246,248,1,1,Paul J. Flory,Chemistry,Vladimir Prelog,Chemistry
+246,390,2,2,Paul J. Flory,Chemistry,Marshall W. Nirenberg,Physiology or Medicine
+246,406,2,2,Paul J. Flory,Chemistry,David Baltimore,Physiology or Medicine
+247,248,1,1,John Cornforth,Chemistry,Vladimir Prelog,Chemistry
+248,389,2,2,Vladimir Prelog,Chemistry,H. Gobind Khorana,Physiology or Medicine
+248,851,1,1,Vladimir Prelog,Chemistry,Richard F. Heck,Chemistry
+249,258,5,4,William Lipscomb,Chemistry,Roald Hoffmann,Chemistry
+249,275,1,1,William Lipscomb,Chemistry,Elias James Corey,Chemistry
+249,398,1,1,William Lipscomb,Chemistry,Gerald M. Edelman,Physiology or Medicine
+249,842,6,6,William Lipscomb,Chemistry,Thomas A. Steitz,Chemistry
+249,889,5,5,William Lipscomb,Chemistry,Martin Karplus,Chemistry
+250,746,1,0,Ilya Prigogine,Chemistry,Joseph E. Stiglitz,Economic Sciences
+251,287,1,1,Peter Mitchell,Chemistry,Paul D. Boyer,Chemistry
+252,852,46,46,Herbert C. Brown,Chemistry,Ei-ichi Negishi,Chemistry
+252,853,5,5,Herbert C. Brown,Chemistry,Akira Suzuki,Chemistry
+254,366,1,1,Paul Berg,Chemistry,Joshua Lederberg,Physiology or Medicine
+254,373,2,2,Paul Berg,Chemistry,James Watson,Physiology or Medicine
+254,406,4,4,Paul Berg,Chemistry,David Baltimore,Physiology or Medicine
+254,415,2,2,Paul Berg,Chemistry,Daniel Nathans,Physiology or Medicine
+254,416,1,1,Paul Berg,Chemistry,Hamilton O. Smith,Physiology or Medicine
+254,432,1,1,Paul Berg,Chemistry,Michael S. Brown,Physiology or Medicine
+254,433,1,1,Paul Berg,Chemistry,Joseph L. Goldstein,Physiology or Medicine
+254,806,2,2,Paul Berg,Chemistry,Roger D. Kornberg,Chemistry
+254,992,1,1,Paul Berg,Chemistry,Jennifer A. Doudna,Chemistry
+255,355,1,1,Walter Gilbert,Chemistry,Fritz Lipmann,Physiology or Medicine
+255,373,1,1,Walter Gilbert,Chemistry,James Watson,Physiology or Medicine
+255,436,2,2,Walter Gilbert,Chemistry,Susumu Tonegawa,Physiology or Medicine
+255,448,1,1,Walter Gilbert,Chemistry,Richard J. Roberts,Physiology or Medicine
+255,451,1,1,Walter Gilbert,Chemistry,Martin Rodbell,Physiology or Medicine
+255,751,1,1,Walter Gilbert,Chemistry,H. Robert Horvitz,Physiology or Medicine
+255,1036,3,3,Walter Gilbert,Chemistry,Gary Ruvkun,Physiology or Medicine
+257,731,1,1,Kenichi Fukui,Chemistry,Hideki Shirakawa,Chemistry
+258,291,1,1,Roald Hoffmann,Chemistry,John Pople,Chemistry
+258,795,1,1,Roald Hoffmann,Chemistry,Robert H. Grubbs,Chemistry
+259,279,1,1,Aaron Klug,Chemistry,Michael Smith,Chemistry
+259,411,1,1,Aaron Klug,Chemistry,Roger Guillemin,Physiology or Medicine
+259,806,1,1,Aaron Klug,Chemistry,Roger D. Kornberg,Chemistry
+260,1054,1,1,Henry Taube,Chemistry,Richard Robson,Chemistry
+262,263,24,24,Herbert A. Hauptman,Chemistry,Jerome Karle,Chemistry
+263,843,1,1,Jerome Karle,Chemistry,Ada E. Yonath,Chemistry
+264,292,1,1,Dudley R. Herschbach,Chemistry,Ahmed Zewail,Chemistry
+264,889,1,1,Dudley R. Herschbach,Chemistry,Martin Karplus,Chemistry
+266,277,1,1,John C. Polanyi,Chemistry,Rudolph A. Marcus,Chemistry
+266,282,1,1,John C. Polanyi,Chemistry,Mario J. Molina,Chemistry
+266,292,1,1,John C. Polanyi,Chemistry,Ahmed Zewail,Chemistry
+266,380,1,1,John C. Polanyi,Chemistry,François Jacob,Physiology or Medicine
+266,708,1,1,John C. Polanyi,Chemistry,Gary Becker,Economic Sciences
+266,746,1,1,John C. Polanyi,Chemistry,Joseph E. Stiglitz,Economic Sciences
+267,932,1,1,Donald J. Cram,Chemistry,Sir J. Fraser Stoddart,Chemistry
+268,346,6,0,Jean-Marie Lehn,Chemistry,Paul Müller,Physiology or Medicine
+268,850,1,1,Jean-Marie Lehn,Chemistry,Konstantin Novoselov,Physics
+268,867,1,1,Jean-Marie Lehn,Chemistry,Dan Shechtman,Chemistry
+268,931,1,1,Jean-Marie Lehn,Chemistry,Jean-Pierre Sauvage,Chemistry
+270,272,38,38,Johann Deisenhofer,Chemistry,Hartmut Michel,Chemistry
+270,416,1,1,Johann Deisenhofer,Chemistry,Hamilton O. Smith,Physiology or Medicine
+270,432,3,3,Johann Deisenhofer,Chemistry,Michael S. Brown,Physiology or Medicine
+270,433,4,4,Johann Deisenhofer,Chemistry,Joseph L. Goldstein,Physiology or Medicine
+270,830,1,1,Johann Deisenhofer,Chemistry,Martin Chalfie,Chemistry
+270,886,4,4,Johann Deisenhofer,Chemistry,Thomas C. Südhof,Physiology or Medicine
+270,889,3,3,Johann Deisenhofer,Chemistry,Martin Karplus,Chemistry
+270,891,1,1,Johann Deisenhofer,Chemistry,Arieh Warshel,Chemistry
+270,923,2,2,Johann Deisenhofer,Chemistry,Aziz Sancar,Chemistry
+272,453,1,1,Hartmut Michel,Chemistry,Christiane Nüsslein-Volhard,Physiology or Medicine
+272,889,3,3,Hartmut Michel,Chemistry,Martin Karplus,Chemistry
+272,946,2,2,Hartmut Michel,Chemistry,Richard Henderson,Chemistry
+273,750,1,1,Sidney Altman,Chemistry,Sydney Brenner,Physiology or Medicine
+274,758,1,1,Thomas R. Cech,Chemistry,Kurt Wüthrich,Chemistry
+274,779,1,1,Thomas R. Cech,Chemistry,Aaron Ciechanover,Chemistry
+274,835,2,2,Thomas R. Cech,Chemistry,Elizabeth H. Blackburn,Physiology or Medicine
+274,837,1,1,Thomas R. Cech,Chemistry,Jack W. Szostak,Physiology or Medicine
+274,878,1,1,Thomas R. Cech,Chemistry,Robert J. Lefkowitz,Chemistry
+274,991,1,1,Thomas R. Cech,Chemistry,Emmanuelle Charpentier,Chemistry
+274,992,3,3,Thomas R. Cech,Chemistry,Jennifer A. Doudna,Chemistry
+275,426,8,8,Elias James Corey,Chemistry,Bengt I. Samuelsson,Physiology or Medicine
+275,917,1,1,Elias James Corey,Chemistry,Satoshi Ōmura,Physiology or Medicine
+276,444,1,1,Richard R. Ernst,Chemistry,Erwin Neher,Physiology or Medicine
+276,758,21,21,Richard R. Ernst,Chemistry,Kurt Wüthrich,Chemistry
+276,889,2,2,Richard R. Ernst,Chemistry,Martin Karplus,Chemistry
+277,292,2,2,Rudolph A. Marcus,Chemistry,Ahmed Zewail,Chemistry
+277,889,1,1,Rudolph A. Marcus,Chemistry,Martin Karplus,Chemistry
+277,1030,1,1,Rudolph A. Marcus,Chemistry,Louis Brus,Chemistry
+279,431,1,1,Michael Smith,Chemistry,César Milstein,Physiology or Medicine
+279,891,1,1,Michael Smith,Chemistry,Arieh Warshel,Chemistry
+279,965,1,1,Michael Smith,Chemistry,Sir Gregory P. Winter,Chemistry
+280,291,8,8,George A. Olah,Chemistry,John Pople,Chemistry
+280,853,1,1,George A. Olah,Chemistry,Akira Suzuki,Chemistry
+282,283,14,14,Mario J. Molina,Chemistry,F. Sherwood Rowland,Chemistry
+282,963,1,1,Mario J. Molina,Chemistry,Frances H. Arnold,Chemistry
+283,963,1,1,F. Sherwood Rowland,Chemistry,Frances H. Arnold,Chemistry
+284,285,8,8,Robert F. Curl Jr.,Chemistry,Sir Harold Kroto,Chemistry
+284,286,31,30,Robert F. Curl Jr.,Chemistry,Richard E. Smalley,Chemistry
+284,792,6,6,Robert F. Curl Jr.,Chemistry,John L. Hall,Physics
+285,286,5,4,Sir Harold Kroto,Chemistry,Richard E. Smalley,Chemistry
+285,945,1,1,Sir Harold Kroto,Chemistry,Joachim Frank,Chemistry
+286,1029,1,1,Richard E. Smalley,Chemistry,Moungi Bawendi,Chemistry
+286,1051,1,1,Richard E. Smalley,Chemistry,Michel H. Devoret,Physics
+286,1055,1,1,Richard E. Smalley,Chemistry,Omar M. Yaghi,Chemistry
+287,355,1,1,Paul D. Boyer,Chemistry,Fritz Lipmann,Physiology or Medicine
+287,359,1,1,Paul D. Boyer,Chemistry,Hugo Theorell,Physiology or Medicine
+287,367,1,1,Paul D. Boyer,Chemistry,Severo Ochoa,Physiology or Medicine
+287,447,2,2,Paul D. Boyer,Chemistry,Edwin G. Krebs,Physiology or Medicine
+288,431,1,1,John E. Walker,Chemistry,César Milstein,Physiology or Medicine
+288,750,1,1,John E. Walker,Chemistry,Sydney Brenner,Physiology or Medicine
+288,889,1,1,John E. Walker,Chemistry,Martin Karplus,Chemistry
+290,291,1,1,Walter Kohn,Chemistry,John Pople,Chemistry
+291,889,1,1,John Pople,Chemistry,Martin Karplus,Chemistry
+291,891,1,1,John Pople,Chemistry,Arieh Warshel,Chemistry
+292,406,2,0,Ahmed Zewail,Chemistry,David Baltimore,Physiology or Medicine
+292,1037,2,2,Ahmed Zewail,Chemistry,John J. Hopfield,Physics
+300,318,2,2,Alphonse Laveran,Physiology or Medicine,Charles Nicolle,Physiology or Medicine
+302,339,1,0,Paul Ehrlich,Physiology or Medicine,Sir Alexander Fleming,Physiology or Medicine
+302,366,1,0,Paul Ehrlich,Physiology or Medicine,Joshua Lederberg,Physiology or Medicine
+302,682,19,0,Paul Ehrlich,Physiology or Medicine,Kenneth J. Arrow,Economic Sciences
+302,690,1,0,Paul Ehrlich,Physiology or Medicine,James E. Meade,Economic Sciences
+302,846,2,0,Paul Ehrlich,Physiology or Medicine,Elinor Ostrom,Economic Sciences
+311,312,1,1,Archibald V. Hill,Physiology or Medicine,Otto Meyerhof,Physiology or Medicine
+311,338,1,1,Archibald V. Hill,Physiology or Medicine,Herbert S. Gasser,Physiology or Medicine
+312,314,1,1,Otto Meyerhof,Physiology or Medicine,John Macleod,Physiology or Medicine
+312,320,1,1,Otto Meyerhof,Physiology or Medicine,Sir Frederick Hopkins,Physiology or Medicine
+312,322,2,2,Otto Meyerhof,Physiology or Medicine,Otto Warburg,Physiology or Medicine
+312,355,1,1,Otto Meyerhof,Physiology or Medicine,Fritz Lipmann,Physiology or Medicine
+313,314,3,2,Frederick G. Banting,Physiology or Medicine,John Macleod,Physiology or Medicine
+314,320,1,1,John Macleod,Physiology or Medicine,Sir Frederick Hopkins,Physiology or Medicine
+320,323,2,2,Sir Frederick Hopkins,Physiology or Medicine,Sir Charles Sherrington,Physiology or Medicine
+320,330,1,1,Sir Frederick Hopkins,Physiology or Medicine,Sir Henry Dale,Physiology or Medicine
+323,330,2,2,Sir Charles Sherrington,Physiology or Medicine,Sir Henry Dale,Physiology or Medicine
+323,375,8,7,Sir Charles Sherrington,Physiology or Medicine,Sir John Eccles,Physiology or Medicine
+323,693,2,2,Sir Charles Sherrington,Physiology or Medicine,Sir Arthur Lewis,Economic Sciences
+324,330,2,2,Edgar Adrian,Physiology or Medicine,Sir Henry Dale,Physiology or Medicine
+330,331,1,1,Sir Henry Dale,Physiology or Medicine,Otto Loewi,Physiology or Medicine
+330,340,1,1,Sir Henry Dale,Physiology or Medicine,Ernst B. Chain,Physiology or Medicine
+330,362,1,1,Sir Henry Dale,Physiology or Medicine,Dickinson W. Richards,Physiology or Medicine
+330,744,1,0,Sir Henry Dale,Physiology or Medicine,George A. Akerlof,Economic Sciences
+332,354,1,1,Albert Szent-Györgyi,Physiology or Medicine,Hans Krebs,Physiology or Medicine
+332,355,1,1,Albert Szent-Györgyi,Physiology or Medicine,Fritz Lipmann,Physiology or Medicine
+332,384,1,1,Albert Szent-Györgyi,Physiology or Medicine,Charles B. Huggins,Physiology or Medicine
+333,395,3,3,Corneille Heymans,Physiology or Medicine,Ulf von Euler,Physiology or Medicine
+337,338,35,35,Joseph Erlanger,Physiology or Medicine,Herbert S. Gasser,Physiology or Medicine
+339,840,1,0,Sir Alexander Fleming,Physiology or Medicine,George E. Smith,Physics
+340,341,14,11,Ernst B. Chain,Physiology or Medicine,Sir Howard Florey,Physiology or Medicine
+340,363,2,2,Ernst B. Chain,Physiology or Medicine,Daniel Bovet,Physiology or Medicine
+342,372,1,0,Hermann J. Muller,Physiology or Medicine,Francis Crick,Physiology or Medicine
+342,420,1,0,Hermann J. Muller,Physiology or Medicine,Jean Dausset,Physiology or Medicine
+343,344,74,74,Carl Cori,Physiology or Medicine,Gerty Cori,Physiology or Medicine
+343,354,1,1,Carl Cori,Physiology or Medicine,Hans Krebs,Physiology or Medicine
+343,367,1,1,Carl Cori,Physiology or Medicine,Severo Ochoa,Physiology or Medicine
+343,379,1,1,Carl Cori,Physiology or Medicine,Feodor Lynen,Physiology or Medicine
+343,397,7,7,Carl Cori,Physiology or Medicine,"Earl W. Sutherland, Jr.",Physiology or Medicine
+344,367,1,1,Gerty Cori,Physiology or Medicine,Severo Ochoa,Physiology or Medicine
+346,1040,2,0,Paul Müller,Physiology or Medicine,Demis Hassabis,Chemistry
+349,351,1,1,Edward C. Kendall,Physiology or Medicine,Philip S. Hench,Physiology or Medicine
+354,355,2,1,Hans Krebs,Physiology or Medicine,Fritz Lipmann,Physiology or Medicine
+354,379,1,1,Hans Krebs,Physiology or Medicine,Feodor Lynen,Physiology or Medicine
+354,384,1,1,Hans Krebs,Physiology or Medicine,Charles B. Huggins,Physiology or Medicine
+355,367,2,2,Fritz Lipmann,Physiology or Medicine,Severo Ochoa,Physiology or Medicine
+355,379,1,1,Fritz Lipmann,Physiology or Medicine,Feodor Lynen,Physiology or Medicine
+355,384,1,1,Fritz Lipmann,Physiology or Medicine,Charles B. Huggins,Physiology or Medicine
+355,415,3,3,Fritz Lipmann,Physiology or Medicine,Daniel Nathans,Physiology or Medicine
+355,451,1,1,Fritz Lipmann,Physiology or Medicine,Martin Rodbell,Physiology or Medicine
+356,357,11,10,John F. Enders,Physiology or Medicine,Thomas H. Weller,Physiology or Medicine
+356,358,11,10,John F. Enders,Physiology or Medicine,Frederick C. Robbins,Physiology or Medicine
+356,369,1,1,John F. Enders,Physiology or Medicine,Sir Frank Macfarlane Burnet,Physiology or Medicine
+357,358,10,9,Thomas H. Weller,Physiology or Medicine,Frederick C. Robbins,Physiology or Medicine
+359,425,1,1,Hugo Theorell,Physiology or Medicine,Sune K. Bergström,Physiology or Medicine
+360,362,33,31,André F. Cournand,Physiology or Medicine,Dickinson W. Richards,Physiology or Medicine
+363,382,1,1,Daniel Bovet,Physiology or Medicine,Jacques Monod,Physiology or Medicine
+364,365,18,18,George Beadle,Physiology or Medicine,Edward Tatum,Physiology or Medicine
+364,428,3,3,George Beadle,Physiology or Medicine,Barbara McClintock,Physiology or Medicine
+364,452,1,1,George Beadle,Physiology or Medicine,Edward B. Lewis,Physiology or Medicine
+365,366,7,7,Edward Tatum,Physiology or Medicine,Joshua Lederberg,Physiology or Medicine
+365,378,1,1,Edward Tatum,Physiology or Medicine,Konrad Bloch,Physiology or Medicine
+366,406,1,1,Joshua Lederberg,Physiology or Medicine,David Baltimore,Physiology or Medicine
+366,429,1,1,Joshua Lederberg,Physiology or Medicine,Niels K. Jerne,Physiology or Medicine
+366,682,1,1,Joshua Lederberg,Physiology or Medicine,Kenneth J. Arrow,Economic Sciences
+366,718,1,1,Joshua Lederberg,Physiology or Medicine,Myron Scholes,Economic Sciences
+367,368,3,3,Severo Ochoa,Physiology or Medicine,Arthur Kornberg,Physiology or Medicine
+368,885,1,1,Arthur Kornberg,Physiology or Medicine,Randy W. Schekman,Physiology or Medicine
+369,393,1,1,Sir Frank Macfarlane Burnet,Physiology or Medicine,Salvador E. Luria,Physiology or Medicine
+372,373,19,15,Francis Crick,Physiology or Medicine,James Watson,Physiology or Medicine
+372,374,2,2,Francis Crick,Physiology or Medicine,Maurice Wilkins,Physiology or Medicine
+372,376,1,1,Francis Crick,Physiology or Medicine,Alan Hodgkin,Physiology or Medicine
+372,391,1,0,Francis Crick,Physiology or Medicine,Max Delbrück,Physiology or Medicine
+372,420,1,0,Francis Crick,Physiology or Medicine,Jean Dausset,Physiology or Medicine
+372,429,1,1,Francis Crick,Physiology or Medicine,Niels K. Jerne,Physiology or Medicine
+372,431,1,1,Francis Crick,Physiology or Medicine,César Milstein,Physiology or Medicine
+372,461,1,1,Francis Crick,Physiology or Medicine,Günter Blobel,Physiology or Medicine
+372,750,8,7,Francis Crick,Physiology or Medicine,Sydney Brenner,Physiology or Medicine
+372,806,1,1,Francis Crick,Physiology or Medicine,Roger D. Kornberg,Chemistry
+372,813,1,1,Francis Crick,Physiology or Medicine,Oliver Smithies,Physiology or Medicine
+372,890,1,1,Francis Crick,Physiology or Medicine,Michael Levitt,Chemistry
+372,1011,1,1,Francis Crick,Physiology or Medicine,Svante Pääbo,Physiology or Medicine
+373,374,1,1,James Watson,Physiology or Medicine,Maurice Wilkins,Physiology or Medicine
+373,406,2,2,James Watson,Physiology or Medicine,David Baltimore,Physiology or Medicine
+373,415,2,2,James Watson,Physiology or Medicine,Daniel Nathans,Physiology or Medicine
+373,416,1,1,James Watson,Physiology or Medicine,Hamilton O. Smith,Physiology or Medicine
+373,724,1,1,James Watson,Physiology or Medicine,Eric Kandel,Physiology or Medicine
+373,750,1,1,James Watson,Physiology or Medicine,Sydney Brenner,Physiology or Medicine
+373,811,1,1,James Watson,Physiology or Medicine,Mario R. Capecchi,Physiology or Medicine
+373,1011,1,1,James Watson,Physiology or Medicine,Svante Pääbo,Physiology or Medicine
+374,376,1,1,Maurice Wilkins,Physiology or Medicine,Alan Hodgkin,Physiology or Medicine
+374,1011,1,1,Maurice Wilkins,Physiology or Medicine,Svante Pääbo,Physiology or Medicine
+375,422,1,1,Sir John Eccles,Physiology or Medicine,Roger W. Sperry,Physiology or Medicine
+376,377,14,12,Alan Hodgkin,Physiology or Medicine,Andrew Huxley,Physiology or Medicine
+380,381,1,0,François Jacob,Physiology or Medicine,André Lwoff,Physiology or Medicine
+381,406,1,1,André Lwoff,Physiology or Medicine,David Baltimore,Physiology or Medicine
+381,407,2,2,André Lwoff,Physiology or Medicine,Renato Dulbecco,Physiology or Medicine
+385,386,1,1,Ragnar Granit,Physiology or Medicine,Keffer Hartline,Physiology or Medicine
+390,406,2,2,Marshall W. Nirenberg,Physiology or Medicine,David Baltimore,Physiology or Medicine
+390,450,3,3,Marshall W. Nirenberg,Physiology or Medicine,Alfred G. Gilman,Physiology or Medicine
+393,407,1,1,Salvador E. Luria,Physiology or Medicine,Renato Dulbecco,Physiology or Medicine
+395,425,1,1,Ulf von Euler,Physiology or Medicine,Sune K. Bergström,Physiology or Medicine
+395,878,1,1,Ulf von Euler,Physiology or Medicine,Robert J. Lefkowitz,Chemistry
+397,404,1,1,"Earl W. Sutherland, Jr.",Physiology or Medicine,Christian de Duve,Physiology or Medicine
+397,460,1,1,"Earl W. Sutherland, Jr.",Physiology or Medicine,Ferid Murad,Physiology or Medicine
+398,419,4,4,Gerald M. Edelman,Physiology or Medicine,Baruj Benacerraf,Physiology or Medicine
+398,457,1,1,Gerald M. Edelman,Physiology or Medicine,Stanley B. Prusiner,Physiology or Medicine
+398,921,3,3,Gerald M. Edelman,Physiology or Medicine,Tomas Lindahl,Chemistry
+400,1001,1,0,Karl von Frisch,Physiology or Medicine,Giorgio Parisi,Physics
+401,402,1,1,Konrad Lorenz,Physiology or Medicine,Nikolaas Tinbergen,Physiology or Medicine
+403,405,2,2,Albert Claude,Physiology or Medicine,George E. Palade,Physiology or Medicine
+404,405,1,1,Christian de Duve,Physiology or Medicine,George E. Palade,Physiology or Medicine
+405,407,1,1,George E. Palade,Physiology or Medicine,Renato Dulbecco,Physiology or Medicine
+405,461,3,3,George E. Palade,Physiology or Medicine,Günter Blobel,Physiology or Medicine
+405,723,1,1,George E. Palade,Physiology or Medicine,Paul Greengard,Physiology or Medicine
+406,408,3,3,David Baltimore,Physiology or Medicine,Howard M. Temin,Physiology or Medicine
+406,415,3,3,David Baltimore,Physiology or Medicine,Daniel Nathans,Physiology or Medicine
+406,416,2,2,David Baltimore,Physiology or Medicine,Hamilton O. Smith,Physiology or Medicine
+406,436,1,1,David Baltimore,Physiology or Medicine,Susumu Tonegawa,Physiology or Medicine
+406,440,1,1,David Baltimore,Physiology or Medicine,J. Michael Bishop,Physiology or Medicine
+406,441,3,3,David Baltimore,Physiology or Medicine,Harold E. Varmus,Physiology or Medicine
+406,449,8,8,David Baltimore,Physiology or Medicine,Phillip A. Sharp,Physiology or Medicine
+406,455,2,2,David Baltimore,Physiology or Medicine,Peter C. Doherty,Physiology or Medicine
+406,682,1,1,David Baltimore,Physiology or Medicine,Kenneth J. Arrow,Economic Sciences
+406,718,1,1,David Baltimore,Physiology or Medicine,Myron Scholes,Economic Sciences
+406,779,1,1,David Baltimore,Physiology or Medicine,Aaron Ciechanover,Chemistry
+406,802,1,1,David Baltimore,Physiology or Medicine,Andrew Z. Fire,Physiology or Medicine
+406,825,1,1,David Baltimore,Physiology or Medicine,Luc Montagnier,Physiology or Medicine
+406,939,2,2,David Baltimore,Physiology or Medicine,Michael Rosbash,Physiology or Medicine
+406,987,1,1,David Baltimore,Physiology or Medicine,Charles M. Rice,Physiology or Medicine
+406,992,1,1,David Baltimore,Physiology or Medicine,Jennifer A. Doudna,Chemistry
+406,1035,6,6,David Baltimore,Physiology or Medicine,Victor Ambros,Physiology or Medicine
+406,1036,1,1,David Baltimore,Physiology or Medicine,Gary Ruvkun,Physiology or Medicine
+407,436,1,1,Renato Dulbecco,Physiology or Medicine,Susumu Tonegawa,Physiology or Medicine
+407,735,3,3,Renato Dulbecco,Physiology or Medicine,Leland Hartwell,Physiology or Medicine
+407,825,1,1,Renato Dulbecco,Physiology or Medicine,Luc Montagnier,Physiology or Medicine
+408,440,1,1,Howard M. Temin,Physiology or Medicine,J. Michael Bishop,Physiology or Medicine
+408,825,2,2,Howard M. Temin,Physiology or Medicine,Luc Montagnier,Physiology or Medicine
+409,824,1,1,Baruch S. Blumberg,Physiology or Medicine,Françoise Barré-Sinoussi,Physiology or Medicine
+409,985,2,2,Baruch S. Blumberg,Physiology or Medicine,Harvey J. Alter,Physiology or Medicine
+411,412,16,16,Roger Guillemin,Physiology or Medicine,Andrew V. Schally,Physiology or Medicine
+411,413,2,0,Roger Guillemin,Physiology or Medicine,Rosalyn Yalow,Physiology or Medicine
+411,444,1,1,Roger Guillemin,Physiology or Medicine,Erwin Neher,Physiology or Medicine
+411,446,1,1,Roger Guillemin,Physiology or Medicine,Edmond H. Fischer,Physiology or Medicine
+411,448,1,1,Roger Guillemin,Physiology or Medicine,Richard J. Roberts,Physiology or Medicine
+411,723,1,1,Roger Guillemin,Physiology or Medicine,Paul Greengard,Physiology or Medicine
+413,722,1,0,Rosalyn Yalow,Physiology or Medicine,Arvid Carlsson,Physiology or Medicine
+414,429,1,1,Werner Arber,Physiology or Medicine,Niels K. Jerne,Physiology or Medicine
+415,416,4,4,Daniel Nathans,Physiology or Medicine,Hamilton O. Smith,Physiology or Medicine
+415,432,2,2,Daniel Nathans,Physiology or Medicine,Michael S. Brown,Physiology or Medicine
+415,433,2,2,Daniel Nathans,Physiology or Medicine,Joseph L. Goldstein,Physiology or Medicine
+415,769,1,1,Daniel Nathans,Physiology or Medicine,Peter Agre,Chemistry
+416,448,1,1,Hamilton O. Smith,Physiology or Medicine,Richard J. Roberts,Physiology or Medicine
+416,830,1,1,Hamilton O. Smith,Physiology or Medicine,Martin Chalfie,Chemistry
+416,835,1,1,Hamilton O. Smith,Physiology or Medicine,Elizabeth H. Blackburn,Physiology or Medicine
+419,420,1,1,Baruj Benacerraf,Physiology or Medicine,Jean Dausset,Physiology or Medicine
+419,455,1,1,Baruj Benacerraf,Physiology or Medicine,Peter C. Doherty,Physiology or Medicine
+419,456,2,2,Baruj Benacerraf,Physiology or Medicine,Rolf M. Zinkernagel,Physiology or Medicine
+420,421,12,12,Jean Dausset,Physiology or Medicine,George D. Snell,Physiology or Medicine
+420,456,1,1,Jean Dausset,Physiology or Medicine,Rolf M. Zinkernagel,Physiology or Medicine
+425,426,13,12,Sune K. Bergström,Physiology or Medicine,Bengt I. Samuelsson,Physiology or Medicine
+426,427,1,1,Bengt I. Samuelsson,Physiology or Medicine,John R. Vane,Physiology or Medicine
+426,722,1,1,Bengt I. Samuelsson,Physiology or Medicine,Arvid Carlsson,Physiology or Medicine
+427,460,1,1,John R. Vane,Physiology or Medicine,Ferid Murad,Physiology or Medicine
+429,430,1,1,Niels K. Jerne,Physiology or Medicine,Georges J.F. Köhler,Physiology or Medicine
+429,431,1,1,Niels K. Jerne,Physiology or Medicine,César Milstein,Physiology or Medicine
+429,696,1,1,Niels K. Jerne,Physiology or Medicine,George J. Stigler,Economic Sciences
+430,431,9,7,Georges J.F. Köhler,Physiology or Medicine,César Milstein,Physiology or Medicine
+430,456,2,1,Georges J.F. Köhler,Physiology or Medicine,Rolf M. Zinkernagel,Physiology or Medicine
+431,750,1,1,César Milstein,Physiology or Medicine,Sydney Brenner,Physiology or Medicine
+431,965,1,1,César Milstein,Physiology or Medicine,Sir Gregory P. Winter,Chemistry
+432,433,351,351,Michael S. Brown,Physiology or Medicine,Joseph L. Goldstein,Physiology or Medicine
+432,779,1,1,Michael S. Brown,Physiology or Medicine,Aaron Ciechanover,Chemistry
+432,886,10,10,Michael S. Brown,Physiology or Medicine,Thomas C. Südhof,Physiology or Medicine
+432,958,1,1,Michael S. Brown,Physiology or Medicine,James P. Allison,Physiology or Medicine
+433,780,1,1,Joseph L. Goldstein,Physiology or Medicine,Avram Hershko,Chemistry
+433,886,9,9,Joseph L. Goldstein,Physiology or Medicine,Thomas C. Südhof,Physiology or Medicine
+436,455,2,2,Susumu Tonegawa,Physiology or Medicine,Peter C. Doherty,Physiology or Medicine
+436,456,3,3,Susumu Tonegawa,Physiology or Medicine,Rolf M. Zinkernagel,Physiology or Medicine
+436,724,1,1,Susumu Tonegawa,Physiology or Medicine,Eric Kandel,Physiology or Medicine
+438,439,77,77,Gertrude B. Elion,Physiology or Medicine,George H. Hitchings,Physiology or Medicine
+438,922,1,1,Gertrude B. Elion,Physiology or Medicine,Paul Modrich,Chemistry
+440,441,113,113,J. Michael Bishop,Physiology or Medicine,Harold E. Varmus,Physiology or Medicine
+440,811,1,1,J. Michael Bishop,Physiology or Medicine,Mario R. Capecchi,Physiology or Medicine
+440,835,1,1,J. Michael Bishop,Physiology or Medicine,Elizabeth H. Blackburn,Physiology or Medicine
+441,448,2,2,Harold E. Varmus,Physiology or Medicine,Richard J. Roberts,Physiology or Medicine
+441,811,3,3,Harold E. Varmus,Physiology or Medicine,Mario R. Capecchi,Physiology or Medicine
+441,824,1,1,Harold E. Varmus,Physiology or Medicine,Françoise Barré-Sinoussi,Physiology or Medicine
+444,445,15,15,Erwin Neher,Physiology or Medicine,Bert Sakmann,Physiology or Medicine
+444,446,1,1,Erwin Neher,Physiology or Medicine,Edmond H. Fischer,Physiology or Medicine
+444,448,1,1,Erwin Neher,Physiology or Medicine,Richard J. Roberts,Physiology or Medicine
+444,723,1,1,Erwin Neher,Physiology or Medicine,Paul Greengard,Physiology or Medicine
+444,886,4,4,Erwin Neher,Physiology or Medicine,Thomas C. Südhof,Physiology or Medicine
+444,889,1,1,Erwin Neher,Physiology or Medicine,Martin Karplus,Chemistry
+446,447,32,32,Edmond H. Fischer,Physiology or Medicine,Edwin G. Krebs,Physiology or Medicine
+446,448,1,1,Edmond H. Fischer,Physiology or Medicine,Richard J. Roberts,Physiology or Medicine
+446,723,1,1,Edmond H. Fischer,Physiology or Medicine,Paul Greengard,Physiology or Medicine
+446,779,1,1,Edmond H. Fischer,Physiology or Medicine,Aaron Ciechanover,Chemistry
+448,449,1,1,Richard J. Roberts,Physiology or Medicine,Phillip A. Sharp,Physiology or Medicine
+448,723,1,1,Richard J. Roberts,Physiology or Medicine,Paul Greengard,Physiology or Medicine
+448,769,1,1,Richard J. Roberts,Physiology or Medicine,Peter Agre,Chemistry
+448,774,1,1,Richard J. Roberts,Physiology or Medicine,Richard Axel,Physiology or Medicine
+448,789,1,1,Richard J. Roberts,Physiology or Medicine,Barry J. Marshall,Physiology or Medicine
+448,874,1,1,Richard J. Roberts,Physiology or Medicine,Sir John B. Gurdon,Physiology or Medicine
+448,922,1,1,Richard J. Roberts,Physiology or Medicine,Paul Modrich,Chemistry
+448,1015,1,1,Richard J. Roberts,Physiology or Medicine,Carolyn Bertozzi,Chemistry
+449,802,11,11,Phillip A. Sharp,Physiology or Medicine,Andrew Z. Fire,Physiology or Medicine
+449,806,1,1,Phillip A. Sharp,Physiology or Medicine,Roger D. Kornberg,Chemistry
+449,811,3,3,Phillip A. Sharp,Physiology or Medicine,Mario R. Capecchi,Physiology or Medicine
+449,1036,2,2,Phillip A. Sharp,Physiology or Medicine,Gary Ruvkun,Physiology or Medicine
+450,460,2,2,Alfred G. Gilman,Physiology or Medicine,Ferid Murad,Physiology or Medicine
+450,831,1,1,Alfred G. Gilman,Physiology or Medicine,Roger Y. Tsien,Chemistry
+450,878,2,2,Alfred G. Gilman,Physiology or Medicine,Robert J. Lefkowitz,Chemistry
+451,878,2,2,Martin Rodbell,Physiology or Medicine,Robert J. Lefkowitz,Chemistry
+452,811,1,0,Edward B. Lewis,Physiology or Medicine,Mario R. Capecchi,Physiology or Medicine
+453,454,5,5,Christiane Nüsslein-Volhard,Physiology or Medicine,Eric F. Wieschaus,Physiology or Medicine
+455,456,26,26,Peter C. Doherty,Physiology or Medicine,Rolf M. Zinkernagel,Physiology or Medicine
+455,789,1,1,Peter C. Doherty,Physiology or Medicine,Barry J. Marshall,Physiology or Medicine
+455,835,1,1,Peter C. Doherty,Physiology or Medicine,Elizabeth H. Blackburn,Physiology or Medicine
+457,886,2,2,Stanley B. Prusiner,Physiology or Medicine,Thomas C. Südhof,Physiology or Medicine
+461,813,1,1,Günter Blobel,Physiology or Medicine,Oliver Smithies,Physiology or Medicine
+461,884,1,1,Günter Blobel,Physiology or Medicine,James E. Rothman,Physiology or Medicine
+461,945,7,7,Günter Blobel,Physiology or Medicine,Joachim Frank,Chemistry
+677,683,1,0,Ragnar Frisch,Economic Sciences,Wassily Leontief,Economic Sciences
+678,682,1,1,Jan Tinbergen,Economic Sciences,Kenneth J. Arrow,Economic Sciences
+678,687,1,1,Jan Tinbergen,Economic Sciences,Tjalling C. Koopmans,Economic Sciences
+678,690,1,1,Jan Tinbergen,Economic Sciences,James E. Meade,Economic Sciences
+678,698,1,1,Jan Tinbergen,Economic Sciences,Richard Stone,Economic Sciences
+679,687,1,0,Paul A. Samuelson,Economic Sciences,Tjalling C. Koopmans,Economic Sciences
+679,688,1,1,Paul A. Samuelson,Economic Sciences,Milton Friedman,Economic Sciences
+679,694,1,1,Paul A. Samuelson,Economic Sciences,Lawrence R. Klein,Economic Sciences
+679,695,2,2,Paul A. Samuelson,Economic Sciences,James Tobin,Economic Sciences
+679,696,1,1,Paul A. Samuelson,Economic Sciences,George J. Stigler,Economic Sciences
+679,699,2,2,Paul A. Samuelson,Economic Sciences,Franco Modigliani,Economic Sciences
+679,701,17,17,Paul A. Samuelson,Economic Sciences,Robert M. Solow,Economic Sciences
+679,717,6,6,Paul A. Samuelson,Economic Sciences,Robert C. Merton,Economic Sciences
+679,746,1,1,Paul A. Samuelson,Economic Sciences,Joseph E. Stiglitz,Economic Sciences
+679,968,25,15,Paul A. Samuelson,Economic Sciences,William D. Nordhaus,Economic Sciences
+680,688,10,10,Simon Kuznets,Economic Sciences,Milton Friedman,Economic Sciences
+680,698,1,1,Simon Kuznets,Economic Sciences,Richard Stone,Economic Sciences
+680,800,1,1,Simon Kuznets,Economic Sciences,Thomas C. Schelling,Economic Sciences
+681,690,2,2,John R. Hicks,Economic Sciences,James E. Meade,Economic Sciences
+681,699,1,1,John R. Hicks,Economic Sciences,Franco Modigliani,Economic Sciences
+682,687,1,1,Kenneth J. Arrow,Economic Sciences,Tjalling C. Koopmans,Economic Sciences
+682,691,1,1,Kenneth J. Arrow,Economic Sciences,Herbert Simon,Economic Sciences
+682,694,2,2,Kenneth J. Arrow,Economic Sciences,Lawrence R. Klein,Economic Sciences
+682,697,4,2,Kenneth J. Arrow,Economic Sciences,Gerard Debreu,Economic Sciences
+682,701,5,5,Kenneth J. Arrow,Economic Sciences,Robert M. Solow,Economic Sciences
+682,708,2,2,Kenneth J. Arrow,Economic Sciences,Gary Becker,Economic Sciences
+682,710,1,1,Kenneth J. Arrow,Economic Sciences,Douglass C. North,Economic Sciences
+682,713,2,2,Kenneth J. Arrow,Economic Sciences,Reinhard Selten,Economic Sciences
+682,715,1,1,Kenneth J. Arrow,Economic Sciences,James A. Mirrlees,Economic Sciences
+682,716,1,0,Kenneth J. Arrow,Economic Sciences,William Vickrey,Economic Sciences
+682,718,2,2,Kenneth J. Arrow,Economic Sciences,Myron Scholes,Economic Sciences
+682,733,4,4,Kenneth J. Arrow,Economic Sciences,Daniel L. McFadden,Economic Sciences
+682,744,1,1,Kenneth J. Arrow,Economic Sciences,George A. Akerlof,Economic Sciences
+682,746,4,4,Kenneth J. Arrow,Economic Sciences,Joseph E. Stiglitz,Economic Sciences
+682,759,1,1,Kenneth J. Arrow,Economic Sciences,Daniel Kahneman,Economic Sciences
+682,760,1,1,Kenneth J. Arrow,Economic Sciences,Vernon L. Smith,Economic Sciences
+682,800,4,4,Kenneth J. Arrow,Economic Sciences,Thomas C. Schelling,Economic Sciences
+682,807,1,1,Kenneth J. Arrow,Economic Sciences,Edmund S. Phelps,Economic Sciences
+682,820,26,23,Kenneth J. Arrow,Economic Sciences,Leonid Hurwicz,Economic Sciences
+682,821,6,6,Kenneth J. Arrow,Economic Sciences,Eric S. Maskin,Economic Sciences
+682,846,2,1,Kenneth J. Arrow,Economic Sciences,Elinor Ostrom,Economic Sciences
+682,896,2,2,Kenneth J. Arrow,Economic Sciences,Robert J. Shiller,Economic Sciences
+682,968,4,4,Kenneth J. Arrow,Economic Sciences,William D. Nordhaus,Economic Sciences
+682,995,3,3,Kenneth J. Arrow,Economic Sciences,Paul R. Milgrom,Economic Sciences
+684,800,1,1,Gunnar Myrdal,Economic Sciences,Thomas C. Schelling,Economic Sciences
+685,688,1,1,Friedrich von Hayek,Economic Sciences,Milton Friedman,Economic Sciences
+685,690,1,1,Friedrich von Hayek,Economic Sciences,James E. Meade,Economic Sciences
+685,707,1,0,Friedrich von Hayek,Economic Sciences,Ronald H. Coase,Economic Sciences
+685,894,1,0,Friedrich von Hayek,Economic Sciences,Eugene F. Fama,Economic Sciences
+687,693,1,1,Tjalling C. Koopmans,Economic Sciences,Sir Arthur Lewis,Economic Sciences
+687,694,1,1,Tjalling C. Koopmans,Economic Sciences,Lawrence R. Klein,Economic Sciences
+687,697,2,2,Tjalling C. Koopmans,Economic Sciences,Gerard Debreu,Economic Sciences
+687,701,1,1,Tjalling C. Koopmans,Economic Sciences,Robert M. Solow,Economic Sciences
+687,820,1,1,Tjalling C. Koopmans,Economic Sciences,Leonid Hurwicz,Economic Sciences
+687,856,2,2,Tjalling C. Koopmans,Economic Sciences,Peter A. Diamond,Economic Sciences
+687,968,2,0,Tjalling C. Koopmans,Economic Sciences,William D. Nordhaus,Economic Sciences
+688,692,1,1,Milton Friedman,Economic Sciences,Theodore W. Schultz,Economic Sciences
+688,708,1,1,Milton Friedman,Economic Sciences,Gary Becker,Economic Sciences
+688,720,1,1,Milton Friedman,Economic Sciences,Robert Mundell,Economic Sciences
+689,695,1,1,Bertil Ohlin,Economic Sciences,James Tobin,Economic Sciences
+690,693,1,1,James E. Meade,Economic Sciences,Sir Arthur Lewis,Economic Sciences
+690,698,2,2,James E. Meade,Economic Sciences,Richard Stone,Economic Sciences
+690,700,1,1,James E. Meade,Economic Sciences,James M. Buchanan Jr.,Economic Sciences
+690,701,1,1,James E. Meade,Economic Sciences,Robert M. Solow,Economic Sciences
+690,800,1,1,James E. Meade,Economic Sciences,Thomas C. Schelling,Economic Sciences
+691,699,3,3,Herbert Simon,Economic Sciences,Franco Modigliani,Economic Sciences
+691,701,1,1,Herbert Simon,Economic Sciences,Robert M. Solow,Economic Sciences
+691,708,1,1,Herbert Simon,Economic Sciences,Gary Becker,Economic Sciences
+691,710,1,1,Herbert Simon,Economic Sciences,Douglass C. North,Economic Sciences
+691,713,1,1,Herbert Simon,Economic Sciences,Reinhard Selten,Economic Sciences
+691,800,1,1,Herbert Simon,Economic Sciences,Thomas C. Schelling,Economic Sciences
+691,949,1,1,Herbert Simon,Economic Sciences,Richard H. Thaler,Economic Sciences
+692,708,2,1,Theodore W. Schultz,Economic Sciences,Gary Becker,Economic Sciences
+692,714,1,0,Theodore W. Schultz,Economic Sciences,Robert E. Lucas Jr.,Economic Sciences
+694,697,1,1,Lawrence R. Klein,Economic Sciences,Gerard Debreu,Economic Sciences
+694,700,1,1,Lawrence R. Klein,Economic Sciences,James M. Buchanan Jr.,Economic Sciences
+694,701,1,1,Lawrence R. Klein,Economic Sciences,Robert M. Solow,Economic Sciences
+694,710,1,1,Lawrence R. Klein,Economic Sciences,Douglass C. North,Economic Sciences
+694,732,1,1,Lawrence R. Klein,Economic Sciences,James J. Heckman,Economic Sciences
+695,699,3,3,James Tobin,Economic Sciences,Franco Modigliani,Economic Sciences
+695,701,3,3,James Tobin,Economic Sciences,Robert M. Solow,Economic Sciences
+695,704,1,1,James Tobin,Economic Sciences,Harry M. Markowitz,Economic Sciences
+695,800,1,1,James Tobin,Economic Sciences,Thomas C. Schelling,Economic Sciences
+695,807,1,1,James Tobin,Economic Sciences,Edmund S. Phelps,Economic Sciences
+695,847,1,1,James Tobin,Economic Sciences,Oliver E. Williamson,Economic Sciences
+695,873,1,1,James Tobin,Economic Sciences,Christopher A. Sims,Economic Sciences
+695,968,7,6,James Tobin,Economic Sciences,William D. Nordhaus,Economic Sciences
+696,707,2,1,George J. Stigler,Economic Sciences,Ronald H. Coase,Economic Sciences
+696,708,3,1,George J. Stigler,Economic Sciences,Gary Becker,Economic Sciences
+697,700,1,1,Gerard Debreu,Economic Sciences,James M. Buchanan Jr.,Economic Sciences
+697,701,1,1,Gerard Debreu,Economic Sciences,Robert M. Solow,Economic Sciences
+699,701,5,5,Franco Modigliani,Economic Sciences,Robert M. Solow,Economic Sciences
+699,705,10,10,Franco Modigliani,Economic Sciences,Merton H. Miller,Economic Sciences
+699,718,1,1,Franco Modigliani,Economic Sciences,Myron Scholes,Economic Sciences
+699,807,2,2,Franco Modigliani,Economic Sciences,Edmund S. Phelps,Economic Sciences
+699,873,4,4,Franco Modigliani,Economic Sciences,Christopher A. Sims,Economic Sciences
+699,896,3,3,Franco Modigliani,Economic Sciences,Robert J. Shiller,Economic Sciences
+699,968,3,3,Franco Modigliani,Economic Sciences,William D. Nordhaus,Economic Sciences
+700,701,1,1,James M. Buchanan Jr.,Economic Sciences,Robert M. Solow,Economic Sciences
+700,711,1,1,James M. Buchanan Jr.,Economic Sciences,John C. Harsanyi,Economic Sciences
+700,800,1,1,James M. Buchanan Jr.,Economic Sciences,Thomas C. Schelling,Economic Sciences
+700,807,1,1,James M. Buchanan Jr.,Economic Sciences,Edmund S. Phelps,Economic Sciences
+701,716,2,2,Robert M. Solow,Economic Sciences,William Vickrey,Economic Sciences
+701,717,1,1,Robert M. Solow,Economic Sciences,Robert C. Merton,Economic Sciences
+701,733,3,3,Robert M. Solow,Economic Sciences,Daniel L. McFadden,Economic Sciences
+701,745,1,1,Robert M. Solow,Economic Sciences,A. Michael Spence,Economic Sciences
+701,746,4,4,Robert M. Solow,Economic Sciences,Joseph E. Stiglitz,Economic Sciences
+701,760,2,2,Robert M. Solow,Economic Sciences,Vernon L. Smith,Economic Sciences
+701,800,2,2,Robert M. Solow,Economic Sciences,Thomas C. Schelling,Economic Sciences
+701,807,4,4,Robert M. Solow,Economic Sciences,Edmund S. Phelps,Economic Sciences
+701,820,2,2,Robert M. Solow,Economic Sciences,Leonid Hurwicz,Economic Sciences
+701,834,2,2,Robert M. Solow,Economic Sciences,Paul Krugman,Economic Sciences
+701,858,2,2,Robert M. Solow,Economic Sciences,Christopher A. Pissarides,Economic Sciences
+701,873,2,2,Robert M. Solow,Economic Sciences,Christopher A. Sims,Economic Sciences
+701,882,1,1,Robert M. Solow,Economic Sciences,Alvin E. Roth,Economic Sciences
+701,968,5,5,Robert M. Solow,Economic Sciences,William D. Nordhaus,Economic Sciences
+701,969,3,3,Robert M. Solow,Economic Sciences,Paul M. Romer,Economic Sciences
+704,706,1,1,Harry M. Markowitz,Economic Sciences,William F. Sharpe,Economic Sciences
+704,760,1,1,Harry M. Markowitz,Economic Sciences,Vernon L. Smith,Economic Sciences
+705,707,2,2,Merton H. Miller,Economic Sciences,Ronald H. Coase,Economic Sciences
+705,708,1,1,Merton H. Miller,Economic Sciences,Gary Becker,Economic Sciences
+705,718,2,2,Merton H. Miller,Economic Sciences,Myron Scholes,Economic Sciences
+705,894,3,3,Merton H. Miller,Economic Sciences,Eugene F. Fama,Economic Sciences
+707,708,1,1,Ronald H. Coase,Economic Sciences,Gary Becker,Economic Sciences
+707,847,1,1,Ronald H. Coase,Economic Sciences,Oliver E. Williamson,Economic Sciences
+708,710,1,1,Gary Becker,Economic Sciences,Douglass C. North,Economic Sciences
+708,713,1,1,Gary Becker,Economic Sciences,Reinhard Selten,Economic Sciences
+708,714,1,1,Gary Becker,Economic Sciences,Robert E. Lucas Jr.,Economic Sciences
+708,718,4,4,Gary Becker,Economic Sciences,Myron Scholes,Economic Sciences
+708,720,1,1,Gary Becker,Economic Sciences,Robert Mundell,Economic Sciences
+708,745,1,1,Gary Becker,Economic Sciences,A. Michael Spence,Economic Sciences
+708,759,1,1,Gary Becker,Economic Sciences,Daniel Kahneman,Economic Sciences
+708,822,1,1,Gary Becker,Economic Sciences,Roger B. Myerson,Economic Sciences
+709,710,2,2,Robert W. Fogel,Economic Sciences,Douglass C. North,Economic Sciences
+709,760,1,1,Robert W. Fogel,Economic Sciences,Vernon L. Smith,Economic Sciences
+709,800,1,1,Robert W. Fogel,Economic Sciences,Thomas C. Schelling,Economic Sciences
+710,713,1,1,Douglass C. North,Economic Sciences,Reinhard Selten,Economic Sciences
+710,720,3,3,Douglass C. North,Economic Sciences,Robert Mundell,Economic Sciences
+710,732,1,1,Douglass C. North,Economic Sciences,James J. Heckman,Economic Sciences
+710,760,1,1,Douglass C. North,Economic Sciences,Vernon L. Smith,Economic Sciences
+710,786,3,3,Douglass C. North,Economic Sciences,Finn E. Kydland,Economic Sciences
+710,800,4,4,Douglass C. North,Economic Sciences,Thomas C. Schelling,Economic Sciences
+710,995,2,1,Douglass C. North,Economic Sciences,Paul R. Milgrom,Economic Sciences
+710,1044,1,1,Douglass C. North,Economic Sciences,Daron Acemoglu,Economic Sciences
+710,1058,1,0,Douglass C. North,Economic Sciences,Joel Mokyr,Economic Sciences
+711,712,4,4,John C. Harsanyi,Economic Sciences,John F. Nash Jr.,Economic Sciences
+711,713,15,14,John C. Harsanyi,Economic Sciences,Reinhard Selten,Economic Sciences
+711,719,1,1,John C. Harsanyi,Economic Sciences,Amartya Sen,Economic Sciences
+711,882,1,1,John C. Harsanyi,Economic Sciences,Alvin E. Roth,Economic Sciences
+712,713,5,5,John F. Nash Jr.,Economic Sciences,Reinhard Selten,Economic Sciences
+712,883,2,2,John F. Nash Jr.,Economic Sciences,Lloyd S. Shapley,Economic Sciences
+713,882,1,1,Reinhard Selten,Economic Sciences,Alvin E. Roth,Economic Sciences
+714,787,4,4,Robert E. Lucas Jr.,Economic Sciences,Edward C. Prescott,Economic Sciences
+714,872,3,3,Robert E. Lucas Jr.,Economic Sciences,Thomas J. Sargent,Economic Sciences
+714,896,1,1,Robert E. Lucas Jr.,Economic Sciences,Robert J. Shiller,Economic Sciences
+715,760,1,1,James A. Mirrlees,Economic Sciences,Vernon L. Smith,Economic Sciences
+715,800,1,1,James A. Mirrlees,Economic Sciences,Thomas C. Schelling,Economic Sciences
+715,820,1,1,James A. Mirrlees,Economic Sciences,Leonid Hurwicz,Economic Sciences
+715,856,14,14,James A. Mirrlees,Economic Sciences,Peter A. Diamond,Economic Sciences
+715,915,1,1,James A. Mirrlees,Economic Sciences,Jean Tirole,Economic Sciences
+717,718,7,7,Robert C. Merton,Economic Sciences,Myron Scholes,Economic Sciences
+718,745,1,1,Myron Scholes,Economic Sciences,A. Michael Spence,Economic Sciences
+718,759,1,1,Myron Scholes,Economic Sciences,Daniel Kahneman,Economic Sciences
+718,822,1,1,Myron Scholes,Economic Sciences,Roger B. Myerson,Economic Sciences
+718,1045,1,1,Myron Scholes,Economic Sciences,Simon Johnson,Economic Sciences
+719,746,5,5,Amartya Sen,Economic Sciences,Joseph E. Stiglitz,Economic Sciences
+720,786,4,4,Robert Mundell,Economic Sciences,Finn E. Kydland,Economic Sciences
+720,800,4,4,Robert Mundell,Economic Sciences,Thomas C. Schelling,Economic Sciences
+723,724,1,1,Paul Greengard,Physiology or Medicine,Eric Kandel,Physiology or Medicine
+723,848,1,1,Paul Greengard,Physiology or Medicine,Robert G. Edwards,Physiology or Medicine
+723,878,1,1,Paul Greengard,Physiology or Medicine,Robert J. Lefkowitz,Chemistry
+723,886,4,4,Paul Greengard,Physiology or Medicine,Thomas C. Südhof,Physiology or Medicine
+724,750,1,1,Eric Kandel,Physiology or Medicine,Sydney Brenner,Physiology or Medicine
+724,774,4,4,Eric Kandel,Physiology or Medicine,Richard Axel,Physiology or Medicine
+724,831,3,3,Eric Kandel,Physiology or Medicine,Roger Y. Tsien,Chemistry
+724,879,1,1,Eric Kandel,Physiology or Medicine,Brian Kobilka,Chemistry
+724,886,1,1,Eric Kandel,Physiology or Medicine,Thomas C. Südhof,Physiology or Medicine
+724,904,1,1,Eric Kandel,Physiology or Medicine,May-Britt Moser,Physiology or Medicine
+724,905,1,1,Eric Kandel,Physiology or Medicine,Edvard I. Moser,Physiology or Medicine
+724,945,1,1,Eric Kandel,Physiology or Medicine,Joachim Frank,Chemistry
+726,766,1,1,Zhores Alferov,Physics,Alexei Abrikosov,Physics
+726,767,6,6,Zhores Alferov,Physics,Vitaly L. Ginzburg,Physics
+727,729,3,3,Herbert Kroemer,Physics,Alan Heeger,Chemistry
+727,908,1,1,Herbert Kroemer,Physics,Shuji Nakamura,Physics
+729,730,7,6,Alan Heeger,Chemistry,Alan MacDiarmid,Chemistry
+729,731,12,12,Alan Heeger,Chemistry,Hideki Shirakawa,Chemistry
+730,731,1,1,Alan MacDiarmid,Chemistry,Hideki Shirakawa,Chemistry
+730,795,1,1,Alan MacDiarmid,Chemistry,Robert H. Grubbs,Chemistry
+732,746,1,1,James J. Heckman,Economic Sciences,Joseph E. Stiglitz,Economic Sciences
+732,895,7,7,James J. Heckman,Economic Sciences,Lars Peter Hansen,Economic Sciences
+733,744,1,1,Daniel L. McFadden,Economic Sciences,George A. Akerlof,Economic Sciences
+733,746,2,2,Daniel L. McFadden,Economic Sciences,Joseph E. Stiglitz,Economic Sciences
+733,759,2,2,Daniel L. McFadden,Economic Sciences,Daniel Kahneman,Economic Sciences
+733,771,2,2,Daniel L. McFadden,Economic Sciences,Robert F. Engle III,Economic Sciences
+733,856,1,1,Daniel L. McFadden,Economic Sciences,Peter A. Diamond,Economic Sciences
+735,737,1,1,Leland Hartwell,Physiology or Medicine,Sir Paul Nurse,Physiology or Medicine
+735,1037,1,1,Leland Hartwell,Physiology or Medicine,John J. Hopfield,Physics
+737,823,1,1,Sir Paul Nurse,Physiology or Medicine,Harald zur Hausen,Physiology or Medicine
+737,885,1,1,Sir Paul Nurse,Physiology or Medicine,Randy W. Schekman,Physiology or Medicine
+737,921,1,1,Sir Paul Nurse,Physiology or Medicine,Tomas Lindahl,Chemistry
+738,740,79,79,Eric Cornell,Physics,Carl Wieman,Physics
+739,792,1,1,Wolfgang Ketterle,Physics,John L. Hall,Physics
+740,793,4,4,Carl Wieman,Physics,Theodor W. Hänsch,Physics
+740,876,1,1,Carl Wieman,Physics,Serge Haroche,Physics
+740,877,5,5,Carl Wieman,Physics,David J. Wineland,Physics
+740,911,1,1,Carl Wieman,Physics,William E. Moerner,Chemistry
+740,1012,1,1,Carl Wieman,Physics,Alain Aspect,Physics
+741,742,1,1,William Knowles,Chemistry,Ryoji Noyori,Chemistry
+743,917,7,7,K. Barry Sharpless,Chemistry,Satoshi Ōmura,Physiology or Medicine
+743,940,1,1,K. Barry Sharpless,Chemistry,Michael W. Young,Physiology or Medicine
+744,746,3,3,George A. Akerlof,Economic Sciences,Joseph E. Stiglitz,Economic Sciences
+744,821,2,2,George A. Akerlof,Economic Sciences,Eric S. Maskin,Economic Sciences
+744,873,1,1,George A. Akerlof,Economic Sciences,Christopher A. Sims,Economic Sciences
+744,896,23,23,George A. Akerlof,Economic Sciences,Robert J. Shiller,Economic Sciences
+744,968,1,1,George A. Akerlof,Economic Sciences,William D. Nordhaus,Economic Sciences
+744,969,2,2,George A. Akerlof,Economic Sciences,Paul M. Romer,Economic Sciences
+744,1007,1,1,George A. Akerlof,Economic Sciences,David Card,Economic Sciences
+744,1044,1,1,George A. Akerlof,Economic Sciences,Daron Acemoglu,Economic Sciences
+744,1058,1,1,George A. Akerlof,Economic Sciences,Joel Mokyr,Economic Sciences
+745,746,1,1,A. Michael Spence,Economic Sciences,Joseph E. Stiglitz,Economic Sciences
+746,760,1,1,Joseph E. Stiglitz,Economic Sciences,Vernon L. Smith,Economic Sciences
+746,821,2,2,Joseph E. Stiglitz,Economic Sciences,Eric S. Maskin,Economic Sciences
+746,846,1,0,Joseph E. Stiglitz,Economic Sciences,Elinor Ostrom,Economic Sciences
+746,856,1,1,Joseph E. Stiglitz,Economic Sciences,Peter A. Diamond,Economic Sciences
+746,858,1,1,Joseph E. Stiglitz,Economic Sciences,Christopher A. Pissarides,Economic Sciences
+746,915,3,3,Joseph E. Stiglitz,Economic Sciences,Jean Tirole,Economic Sciences
+746,968,1,1,Joseph E. Stiglitz,Economic Sciences,William D. Nordhaus,Economic Sciences
+746,1044,1,1,Joseph E. Stiglitz,Economic Sciences,Daron Acemoglu,Economic Sciences
+746,1059,4,4,Joseph E. Stiglitz,Economic Sciences,Philippe Aghion,Economic Sciences
+750,751,2,2,Sydney Brenner,Physiology or Medicine,H. Robert Horvitz,Physiology or Medicine
+750,752,5,5,Sydney Brenner,Physiology or Medicine,John E. Sulston,Physiology or Medicine
+750,830,1,1,Sydney Brenner,Physiology or Medicine,Martin Chalfie,Chemistry
+751,752,9,9,H. Robert Horvitz,Physiology or Medicine,John E. Sulston,Physiology or Medicine
+751,830,3,3,H. Robert Horvitz,Physiology or Medicine,Martin Chalfie,Chemistry
+751,1035,8,8,H. Robert Horvitz,Physiology or Medicine,Victor Ambros,Physiology or Medicine
+751,1036,6,6,H. Robert Horvitz,Physiology or Medicine,Gary Ruvkun,Physiology or Medicine
+752,802,1,1,John E. Sulston,Physiology or Medicine,Andrew Z. Fire,Physiology or Medicine
+752,830,5,5,John E. Sulston,Physiology or Medicine,Martin Chalfie,Chemistry
+752,1035,1,1,John E. Sulston,Physiology or Medicine,Victor Ambros,Physiology or Medicine
+752,1036,1,1,John E. Sulston,Physiology or Medicine,Gary Ruvkun,Physiology or Medicine
+753,942,11,11,Raymond Davis Jr.,Physics,Barry C. Barish,Physics
+754,919,39,39,Masatoshi Koshiba,Physics,Takaaki Kajita,Physics
+757,933,1,1,Koichi Tanaka,Chemistry,Bernard L. Feringa,Chemistry
+758,779,1,1,Kurt Wüthrich,Chemistry,Aaron Ciechanover,Chemistry
+758,795,6,6,Kurt Wüthrich,Chemistry,Robert H. Grubbs,Chemistry
+758,816,1,1,Kurt Wüthrich,Chemistry,Gerhard Ertl,Chemistry
+758,842,2,2,Kurt Wüthrich,Chemistry,Thomas A. Steitz,Chemistry
+758,878,1,1,Kurt Wüthrich,Chemistry,Robert J. Lefkowitz,Chemistry
+758,991,1,1,Kurt Wüthrich,Chemistry,Emmanuelle Charpentier,Chemistry
+759,760,3,3,Daniel Kahneman,Economic Sciences,Vernon L. Smith,Economic Sciences
+759,800,1,1,Daniel Kahneman,Economic Sciences,Thomas C. Schelling,Economic Sciences
+759,896,1,1,Daniel Kahneman,Economic Sciences,Robert J. Shiller,Economic Sciences
+759,926,1,1,Daniel Kahneman,Economic Sciences,Angus Deaton,Economic Sciences
+759,949,17,17,Daniel Kahneman,Economic Sciences,Richard H. Thaler,Economic Sciences
+759,995,1,1,Daniel Kahneman,Economic Sciences,Paul R. Milgrom,Economic Sciences
+759,1038,2,2,Daniel Kahneman,Economic Sciences,Geoffrey Hinton,Physics
+760,800,1,1,Vernon L. Smith,Economic Sciences,Thomas C. Schelling,Economic Sciences
+760,834,2,2,Vernon L. Smith,Economic Sciences,Paul Krugman,Economic Sciences
+760,995,2,2,Vernon L. Smith,Economic Sciences,Paul R. Milgrom,Economic Sciences
+760,1044,1,1,Vernon L. Smith,Economic Sciences,Daron Acemoglu,Economic Sciences
+764,905,1,1,Paul C. Lauterbur,Physiology or Medicine,Edvard I. Moser,Physiology or Medicine
+766,767,5,5,Alexei Abrikosov,Physics,Vitaly L. Ginzburg,Physics
+766,768,1,1,Alexei Abrikosov,Physics,Anthony J. Leggett,Physics
+769,1015,1,1,Peter Agre,Chemistry,Carolyn Bertozzi,Chemistry
+769,1025,1,1,Peter Agre,Chemistry,Drew Weissman,Physiology or Medicine
+771,772,26,23,Robert F. Engle III,Economic Sciences,Clive W.J. Granger,Economic Sciences
+771,895,2,2,Robert F. Engle III,Economic Sciences,Lars Peter Hansen,Economic Sciences
+774,775,7,7,Richard Axel,Physiology or Medicine,Linda B. Buck,Physiology or Medicine
+774,997,5,5,Richard Axel,Physiology or Medicine,David Julius,Physiology or Medicine
+774,1048,4,4,Richard Axel,Physiology or Medicine,Fred Ramsdell,Physiology or Medicine
+777,778,1,1,H. David Politzer,Physics,Frank Wilczek,Physics
+778,799,1,1,Frank Wilczek,Physics,Robert J. Aumann,Economic Sciences
+778,941,1,1,Frank Wilczek,Physics,Rainer Weiss,Physics
+779,780,18,18,Aaron Ciechanover,Chemistry,Avram Hershko,Chemistry
+779,781,3,3,Aaron Ciechanover,Chemistry,Irwin Rose,Chemistry
+779,878,1,1,Aaron Ciechanover,Chemistry,Robert J. Lefkowitz,Chemistry
+779,891,1,1,Aaron Ciechanover,Chemistry,Arieh Warshel,Chemistry
+779,923,1,1,Aaron Ciechanover,Chemistry,Aziz Sancar,Chemistry
+779,958,1,1,Aaron Ciechanover,Chemistry,James P. Allison,Physiology or Medicine
+779,991,1,1,Aaron Ciechanover,Chemistry,Emmanuelle Charpentier,Chemistry
+780,781,8,8,Avram Hershko,Chemistry,Irwin Rose,Chemistry
+786,787,35,35,Finn E. Kydland,Economic Sciences,Edward C. Prescott,Economic Sciences
+786,800,5,5,Finn E. Kydland,Economic Sciences,Thomas C. Schelling,Economic Sciences
+787,800,1,1,Edward C. Prescott,Economic Sciences,Thomas C. Schelling,Economic Sciences
+787,834,1,1,Edward C. Prescott,Economic Sciences,Paul Krugman,Economic Sciences
+787,872,1,1,Edward C. Prescott,Economic Sciences,Thomas J. Sargent,Economic Sciences
+787,895,1,1,Edward C. Prescott,Economic Sciences,Lars Peter Hansen,Economic Sciences
+789,790,2,2,Barry J. Marshall,Physiology or Medicine,J. Robin Warren,Physiology or Medicine
+789,835,1,1,Barry J. Marshall,Physiology or Medicine,Elizabeth H. Blackburn,Physiology or Medicine
+793,1027,1,1,Theodor W. Hänsch,Physics,Ferenc Krausz,Physics
+794,795,1,1,Yves Chauvin,Chemistry,Robert H. Grubbs,Chemistry
+794,796,1,1,Yves Chauvin,Chemistry,Richard R. Schrock,Chemistry
+795,796,2,2,Robert H. Grubbs,Chemistry,Richard R. Schrock,Chemistry
+795,932,8,8,Robert H. Grubbs,Chemistry,Sir J. Fraser Stoddart,Chemistry
+796,1029,2,2,Richard R. Schrock,Chemistry,Moungi Bawendi,Chemistry
+799,800,2,2,Robert J. Aumann,Economic Sciences,Thomas C. Schelling,Economic Sciences
+799,822,2,2,Robert J. Aumann,Economic Sciences,Roger B. Myerson,Economic Sciences
+799,883,9,9,Robert J. Aumann,Economic Sciences,Lloyd S. Shapley,Economic Sciences
+800,896,3,3,Thomas C. Schelling,Economic Sciences,Robert J. Shiller,Economic Sciences
+800,949,1,1,Thomas C. Schelling,Economic Sciences,Richard H. Thaler,Economic Sciences
+800,995,2,2,Thomas C. Schelling,Economic Sciences,Paul R. Milgrom,Economic Sciences
+800,1044,2,2,Thomas C. Schelling,Economic Sciences,Daron Acemoglu,Economic Sciences
+800,1046,1,1,Thomas C. Schelling,Economic Sciences,James A. Robinson,Economic Sciences
+802,803,8,8,Andrew Z. Fire,Physiology or Medicine,Craig C. Mello,Physiology or Medicine
+802,965,1,1,Andrew Z. Fire,Physiology or Medicine,Sir Gregory P. Winter,Chemistry
+802,1036,1,1,Andrew Z. Fire,Physiology or Medicine,Gary Ruvkun,Physiology or Medicine
+803,1036,3,3,Craig C. Mello,Physiology or Medicine,Gary Ruvkun,Physiology or Medicine
+804,805,1,1,John C. Mather,Physics,George F. Smoot,Physics
+804,973,2,2,John C. Mather,Physics,James Peebles,Physics
+805,864,7,7,George F. Smoot,Physics,Saul Perlmutter,Physics
+806,890,14,14,Roger D. Kornberg,Chemistry,Michael Levitt,Chemistry
+807,858,7,7,Edmund S. Phelps,Economic Sciences,Christopher A. Pissarides,Economic Sciences
+807,873,1,1,Edmund S. Phelps,Economic Sciences,Christopher A. Sims,Economic Sciences
+807,968,2,2,Edmund S. Phelps,Economic Sciences,William D. Nordhaus,Economic Sciences
+807,969,1,1,Edmund S. Phelps,Economic Sciences,Paul M. Romer,Economic Sciences
+807,1060,1,1,Edmund S. Phelps,Economic Sciences,Peter Howitt,Economic Sciences
+813,923,1,1,Oliver Smithies,Physiology or Medicine,Aziz Sancar,Chemistry
+814,815,2,2,Albert Fert,Physics,Peter Grünberg,Physics
+814,850,2,2,Albert Fert,Physics,Konstantin Novoselov,Physics
+816,911,1,1,Gerhard Ertl,Chemistry,William E. Moerner,Chemistry
+820,821,2,1,Leonid Hurwicz,Economic Sciences,Eric S. Maskin,Economic Sciences
+821,822,3,3,Eric S. Maskin,Economic Sciences,Roger B. Myerson,Economic Sciences
+821,856,3,3,Eric S. Maskin,Economic Sciences,Peter A. Diamond,Economic Sciences
+821,858,1,1,Eric S. Maskin,Economic Sciences,Christopher A. Pissarides,Economic Sciences
+821,915,22,22,Eric S. Maskin,Economic Sciences,Jean Tirole,Economic Sciences
+821,935,2,2,Eric S. Maskin,Economic Sciences,Oliver Hart,Economic Sciences
+821,936,1,1,Eric S. Maskin,Economic Sciences,Bengt Holmström,Economic Sciences
+821,984,4,4,Eric S. Maskin,Economic Sciences,Michael Kremer,Economic Sciences
+821,1007,1,1,Eric S. Maskin,Economic Sciences,David Card,Economic Sciences
+821,1044,1,1,Eric S. Maskin,Economic Sciences,Daron Acemoglu,Economic Sciences
+822,894,1,1,Roger B. Myerson,Economic Sciences,Eugene F. Fama,Economic Sciences
+822,895,1,1,Roger B. Myerson,Economic Sciences,Lars Peter Hansen,Economic Sciences
+822,915,1,1,Roger B. Myerson,Economic Sciences,Jean Tirole,Economic Sciences
+822,936,2,2,Roger B. Myerson,Economic Sciences,Bengt Holmström,Economic Sciences
+822,949,1,1,Roger B. Myerson,Economic Sciences,Richard H. Thaler,Economic Sciences
+822,1022,1,1,Roger B. Myerson,Economic Sciences,Douglas Diamond,Economic Sciences
+823,921,1,1,Harald zur Hausen,Physiology or Medicine,Tomas Lindahl,Chemistry
+824,825,23,23,Françoise Barré-Sinoussi,Physiology or Medicine,Luc Montagnier,Physiology or Medicine
+824,876,2,2,Françoise Barré-Sinoussi,Physiology or Medicine,Serge Haroche,Physics
+826,828,1,1,Yoichiro Nambu,Physics,Toshihide Maskawa,Physics
+827,852,6,6,Makoto Kobayashi,Physics,Ei-ichi Negishi,Chemistry
+829,830,2,2,Osamu Shimomura,Chemistry,Martin Chalfie,Chemistry
+829,831,2,2,Osamu Shimomura,Chemistry,Roger Y. Tsien,Chemistry
+829,974,1,1,Osamu Shimomura,Chemistry,Michel Mayor,Physics
+830,831,2,2,Martin Chalfie,Chemistry,Roger Y. Tsien,Chemistry
+830,836,1,1,Martin Chalfie,Chemistry,Carol W. Greider,Physiology or Medicine
+830,974,1,1,Martin Chalfie,Chemistry,Michel Mayor,Physics
+830,1036,1,1,Martin Chalfie,Chemistry,Gary Ruvkun,Physiology or Medicine
+831,878,1,1,Roger Y. Tsien,Chemistry,Robert J. Lefkowitz,Chemistry
+831,911,2,1,Roger Y. Tsien,Chemistry,William E. Moerner,Chemistry
+831,958,3,3,Roger Y. Tsien,Chemistry,James P. Allison,Physiology or Medicine
+831,974,1,1,Roger Y. Tsien,Chemistry,Michel Mayor,Physics
+831,1015,1,1,Roger Y. Tsien,Chemistry,Carolyn Bertozzi,Chemistry
+831,1039,1,1,Roger Y. Tsien,Chemistry,David Baker,Chemistry
+834,968,1,1,Paul Krugman,Economic Sciences,William D. Nordhaus,Economic Sciences
+835,836,11,11,Elizabeth H. Blackburn,Physiology or Medicine,Carol W. Greider,Physiology or Medicine
+835,837,5,5,Elizabeth H. Blackburn,Physiology or Medicine,Jack W. Szostak,Physiology or Medicine
+835,846,1,1,Elizabeth H. Blackburn,Physiology or Medicine,Elinor Ostrom,Economic Sciences
+836,837,2,2,Carol W. Greider,Physiology or Medicine,Jack W. Szostak,Physiology or Medicine
+836,846,1,1,Carol W. Greider,Physiology or Medicine,Elinor Ostrom,Economic Sciences
+837,992,14,14,Jack W. Szostak,Physiology or Medicine,Jennifer A. Doudna,Chemistry
+837,1036,2,2,Jack W. Szostak,Physiology or Medicine,Gary Ruvkun,Physiology or Medicine
+839,840,2,2,Willard S. Boyle,Physics,George E. Smith,Physics
+841,842,3,3,Venkatraman Ramakrishnan,Chemistry,Thomas A. Steitz,Chemistry
+841,843,5,5,Venkatraman Ramakrishnan,Chemistry,Ada E. Yonath,Chemistry
+841,945,4,4,Venkatraman Ramakrishnan,Chemistry,Joachim Frank,Chemistry
+841,946,2,2,Venkatraman Ramakrishnan,Chemistry,Richard Henderson,Chemistry
+842,843,3,3,Thomas A. Steitz,Chemistry,Ada E. Yonath,Chemistry
+842,885,1,1,Thomas A. Steitz,Chemistry,Randy W. Schekman,Physiology or Medicine
+842,945,3,2,Thomas A. Steitz,Chemistry,Joachim Frank,Chemistry
+846,847,2,2,Elinor Ostrom,Economic Sciences,Oliver E. Williamson,Economic Sciences
+847,872,1,1,Oliver E. Williamson,Economic Sciences,Thomas J. Sargent,Economic Sciences
+847,915,1,1,Oliver E. Williamson,Economic Sciences,Jean Tirole,Economic Sciences
+847,935,1,1,Oliver E. Williamson,Economic Sciences,Oliver Hart,Economic Sciences
+849,850,208,208,Andre Geim,Physics,Konstantin Novoselov,Physics
+849,851,1,1,Andre Geim,Physics,Richard F. Heck,Chemistry
+850,851,1,1,Konstantin Novoselov,Physics,Richard F. Heck,Chemistry
+850,867,1,1,Konstantin Novoselov,Physics,Dan Shechtman,Chemistry
+851,852,1,1,Richard F. Heck,Chemistry,Ei-ichi Negishi,Chemistry
+852,853,2,1,Ei-ichi Negishi,Chemistry,Akira Suzuki,Chemistry
+856,857,1,1,Peter A. Diamond,Economic Sciences,Dale T. Mortensen,Economic Sciences
+856,858,1,1,Peter A. Diamond,Economic Sciences,Christopher A. Pissarides,Economic Sciences
+857,858,21,21,Dale T. Mortensen,Economic Sciences,Christopher A. Pissarides,Economic Sciences
+858,872,1,1,Christopher A. Pissarides,Economic Sciences,Thomas J. Sargent,Economic Sciences
+858,894,1,1,Christopher A. Pissarides,Economic Sciences,Eugene F. Fama,Economic Sciences
+858,936,1,1,Christopher A. Pissarides,Economic Sciences,Bengt Holmström,Economic Sciences
+858,1059,2,2,Christopher A. Pissarides,Economic Sciences,Philippe Aghion,Economic Sciences
+858,1060,1,1,Christopher A. Pissarides,Economic Sciences,Peter Howitt,Economic Sciences
+861,998,1,1,Bruce A. Beutler,Physiology or Medicine,Ardem Patapoutian,Physiology or Medicine
+864,865,10,10,Saul Perlmutter,Physics,Brian P. Schmidt,Physics
+864,866,32,32,Saul Perlmutter,Physics,Adam G. Riess,Physics
+865,866,58,58,Brian P. Schmidt,Physics,Adam G. Riess,Physics
+872,873,5,5,Thomas J. Sargent,Economic Sciences,Christopher A. Sims,Economic Sciences
+872,895,132,132,Thomas J. Sargent,Economic Sciences,Lars Peter Hansen,Economic Sciences
+872,896,1,1,Thomas J. Sargent,Economic Sciences,Robert J. Shiller,Economic Sciences
+872,1044,1,1,Thomas J. Sargent,Economic Sciences,Daron Acemoglu,Economic Sciences
+872,1058,1,1,Thomas J. Sargent,Economic Sciences,Joel Mokyr,Economic Sciences
+872,1060,1,1,Thomas J. Sargent,Economic Sciences,Peter Howitt,Economic Sciences
+873,968,4,4,Christopher A. Sims,Economic Sciences,William D. Nordhaus,Economic Sciences
+873,983,1,1,Christopher A. Sims,Economic Sciences,Esther Duflo,Economic Sciences
+873,995,2,2,Christopher A. Sims,Economic Sciences,Paul R. Milgrom,Economic Sciences
+873,1009,1,1,Christopher A. Sims,Economic Sciences,Guido W. Imbens,Economic Sciences
+873,1021,2,2,Christopher A. Sims,Economic Sciences,Ben Bernanke,Economic Sciences
+873,1034,2,2,Christopher A. Sims,Economic Sciences,Claudia Goldin,Economic Sciences
+874,875,3,3,Sir John B. Gurdon,Physiology or Medicine,Shinya Yamanaka,Physiology or Medicine
+876,877,1,1,Serge Haroche,Physics,David J. Wineland,Physics
+876,1012,1,1,Serge Haroche,Physics,Alain Aspect,Physics
+876,1014,1,1,Serge Haroche,Physics,Anton Zeilinger,Physics
+877,1012,1,1,David J. Wineland,Physics,Alain Aspect,Physics
+878,879,37,37,Robert J. Lefkowitz,Chemistry,Brian Kobilka,Chemistry
+878,991,1,1,Robert J. Lefkowitz,Chemistry,Emmanuelle Charpentier,Chemistry
+879,911,4,4,Brian Kobilka,Chemistry,William E. Moerner,Chemistry
+882,883,2,2,Alvin E. Roth,Economic Sciences,Lloyd S. Shapley,Economic Sciences
+882,896,1,1,Alvin E. Roth,Economic Sciences,Robert J. Shiller,Economic Sciences
+882,915,1,1,Alvin E. Roth,Economic Sciences,Jean Tirole,Economic Sciences
+882,936,1,1,Alvin E. Roth,Economic Sciences,Bengt Holmström,Economic Sciences
+882,995,2,2,Alvin E. Roth,Economic Sciences,Paul R. Milgrom,Economic Sciences
+882,1021,1,1,Alvin E. Roth,Economic Sciences,Ben Bernanke,Economic Sciences
+882,1044,1,1,Alvin E. Roth,Economic Sciences,Daron Acemoglu,Economic Sciences
+882,1058,1,1,Alvin E. Roth,Economic Sciences,Joel Mokyr,Economic Sciences
+884,885,4,4,James E. Rothman,Physiology or Medicine,Randy W. Schekman,Physiology or Medicine
+885,886,1,1,Randy W. Schekman,Physiology or Medicine,Thomas C. Südhof,Physiology or Medicine
+885,992,2,2,Randy W. Schekman,Physiology or Medicine,Jennifer A. Doudna,Chemistry
+885,997,1,1,Randy W. Schekman,Physiology or Medicine,David Julius,Physiology or Medicine
+885,1039,4,4,Randy W. Schekman,Physiology or Medicine,David Baker,Chemistry
+889,891,9,9,Martin Karplus,Chemistry,Arieh Warshel,Chemistry
+889,1039,1,1,Martin Karplus,Chemistry,David Baker,Chemistry
+890,891,7,7,Michael Levitt,Chemistry,Arieh Warshel,Chemistry
+890,1039,4,4,Michael Levitt,Chemistry,David Baker,Chemistry
+894,895,1,1,Eugene F. Fama,Economic Sciences,Lars Peter Hansen,Economic Sciences
+894,949,1,1,Eugene F. Fama,Economic Sciences,Richard H. Thaler,Economic Sciences
+894,1022,1,1,Eugene F. Fama,Economic Sciences,Douglas Diamond,Economic Sciences
+895,949,1,1,Lars Peter Hansen,Economic Sciences,Richard H. Thaler,Economic Sciences
+895,1022,1,1,Lars Peter Hansen,Economic Sciences,Douglas Diamond,Economic Sciences
+896,949,2,2,Robert J. Shiller,Economic Sciences,Richard H. Thaler,Economic Sciences
+896,995,2,2,Robert J. Shiller,Economic Sciences,Paul R. Milgrom,Economic Sciences
+896,1021,1,1,Robert J. Shiller,Economic Sciences,Ben Bernanke,Economic Sciences
+896,1022,5,5,Robert J. Shiller,Economic Sciences,Douglas Diamond,Economic Sciences
+896,1044,1,1,Robert J. Shiller,Economic Sciences,Daron Acemoglu,Economic Sciences
+896,1058,1,1,Robert J. Shiller,Economic Sciences,Joel Mokyr,Economic Sciences
+903,905,3,3,John O'Keefe,Physiology or Medicine,Edvard I. Moser,Physiology or Medicine
+904,905,142,142,May-Britt Moser,Physiology or Medicine,Edvard I. Moser,Physiology or Medicine
+906,907,637,637,Isamu Akasaki,Physics,Hiroshi Amano,Physics
+906,908,3,3,Isamu Akasaki,Physics,Shuji Nakamura,Physics
+907,908,3,3,Hiroshi Amano,Physics,Shuji Nakamura,Physics
+909,910,2,2,Eric Betzig,Chemistry,Stefan W. Hell,Chemistry
+909,911,1,1,Eric Betzig,Chemistry,William E. Moerner,Chemistry
+909,1030,1,1,Eric Betzig,Chemistry,Louis Brus,Chemistry
+910,911,2,2,Stefan W. Hell,Chemistry,William E. Moerner,Chemistry
+911,1015,9,9,William E. Moerner,Chemistry,Carolyn Bertozzi,Chemistry
+911,1029,2,2,William E. Moerner,Chemistry,Moungi Bawendi,Chemistry
+915,935,4,4,Jean Tirole,Economic Sciences,Oliver Hart,Economic Sciences
+915,936,16,16,Jean Tirole,Economic Sciences,Bengt Holmström,Economic Sciences
+915,1059,13,13,Jean Tirole,Economic Sciences,Philippe Aghion,Economic Sciences
+916,919,1,1,William C. Campbell,Physiology or Medicine,Takaaki Kajita,Physics
+916,921,1,1,William C. Campbell,Physiology or Medicine,Tomas Lindahl,Chemistry
+919,921,1,1,Takaaki Kajita,Physics,Tomas Lindahl,Chemistry
+921,922,1,1,Tomas Lindahl,Chemistry,Paul Modrich,Chemistry
+921,923,1,1,Tomas Lindahl,Chemistry,Aziz Sancar,Chemistry
+922,923,10,10,Paul Modrich,Chemistry,Aziz Sancar,Chemistry
+922,1039,2,2,Paul Modrich,Chemistry,David Baker,Chemistry
+923,939,2,2,Aziz Sancar,Chemistry,Michael Rosbash,Physiology or Medicine
+926,983,5,5,Angus Deaton,Economic Sciences,Esther Duflo,Economic Sciences
+926,1044,1,1,Angus Deaton,Economic Sciences,Daron Acemoglu,Economic Sciences
+926,1045,1,1,Angus Deaton,Economic Sciences,Simon Johnson,Economic Sciences
+926,1059,3,3,Angus Deaton,Economic Sciences,Philippe Aghion,Economic Sciences
+927,928,1,1,Yoshinori Ohsumi,Physiology or Medicine,David J. Thouless,Physics
+927,930,1,1,Yoshinori Ohsumi,Physiology or Medicine,J. Michael Kosterlitz,Physics
+928,930,5,5,David J. Thouless,Physics,J. Michael Kosterlitz,Physics
+928,1001,1,1,David J. Thouless,Physics,Giorgio Parisi,Physics
+931,932,8,8,Jean-Pierre Sauvage,Chemistry,Sir J. Fraser Stoddart,Chemistry
+931,1055,2,2,Jean-Pierre Sauvage,Chemistry,Omar M. Yaghi,Chemistry
+932,933,1,1,Sir J. Fraser Stoddart,Chemistry,Bernard L. Feringa,Chemistry
+932,1055,15,15,Sir J. Fraser Stoddart,Chemistry,Omar M. Yaghi,Chemistry
+935,936,5,5,Oliver Hart,Economic Sciences,Bengt Holmström,Economic Sciences
+935,1059,5,5,Oliver Hart,Economic Sciences,Philippe Aghion,Economic Sciences
+936,995,7,7,Bengt Holmström,Economic Sciences,Paul R. Milgrom,Economic Sciences
+938,939,2,2,Jeffrey C. Hall,Physiology or Medicine,Michael Rosbash,Physiology or Medicine
+941,942,4,4,Rainer Weiss,Physics,Barry C. Barish,Physics
+941,943,2,2,Rainer Weiss,Physics,Kip S. Thorne,Physics
+943,988,1,1,Kip S. Thorne,Physics,Roger Penrose,Physics
+944,975,1,1,Jacques Dubochet,Chemistry,Didier Queloz,Physics
+945,946,2,2,Joachim Frank,Chemistry,Richard Henderson,Chemistry
+945,992,3,3,Joachim Frank,Chemistry,Jennifer A. Doudna,Chemistry
+949,1022,1,1,Richard H. Thaler,Economic Sciences,Douglas Diamond,Economic Sciences
+958,1049,5,5,James P. Allison,Physiology or Medicine,Shimon Sakaguchi,Physiology or Medicine
+959,1049,1,1,Tasuku Honjo,Physiology or Medicine,Shimon Sakaguchi,Physiology or Medicine
+961,962,16,16,Gérard Mourou,Physics,Donna Strickland,Physics
+961,1027,2,2,Gérard Mourou,Physics,Ferenc Krausz,Physics
+961,1028,1,1,Gérard Mourou,Physics,Anne L’Huillier,Physics
+968,983,1,1,William D. Nordhaus,Economic Sciences,Esther Duflo,Economic Sciences
+968,995,1,1,William D. Nordhaus,Economic Sciences,Paul R. Milgrom,Economic Sciences
+968,1034,1,1,William D. Nordhaus,Economic Sciences,Claudia Goldin,Economic Sciences
+970,971,10,10,William G. Kaelin Jr,Physiology or Medicine,Sir Peter J. Ratcliffe,Physiology or Medicine
+970,972,3,3,William G. Kaelin Jr,Physiology or Medicine,Gregg L. Semenza,Physiology or Medicine
+971,972,3,3,Sir Peter J. Ratcliffe,Physiology or Medicine,Gregg L. Semenza,Physiology or Medicine
+974,975,419,419,Michel Mayor,Physics,Didier Queloz,Physics
+976,977,2,2,John B. Goodenough,Chemistry,M. Stanley Whittingham,Chemistry
+976,1014,1,1,John B. Goodenough,Chemistry,Anton Zeilinger,Physics
+983,984,14,14,Esther Duflo,Economic Sciences,Michael Kremer,Economic Sciences
+983,995,1,1,Esther Duflo,Economic Sciences,Paul R. Milgrom,Economic Sciences
+983,1034,1,1,Esther Duflo,Economic Sciences,Claudia Goldin,Economic Sciences
+984,1008,6,6,Michael Kremer,Economic Sciences,Joshua D. Angrist,Economic Sciences
+984,1044,1,1,Michael Kremer,Economic Sciences,Daron Acemoglu,Economic Sciences
+985,986,3,3,Harvey J. Alter,Physiology or Medicine,Michael Houghton,Physiology or Medicine
+985,987,1,1,Harvey J. Alter,Physiology or Medicine,Charles M. Rice,Physiology or Medicine
+986,987,8,8,Michael Houghton,Physiology or Medicine,Charles M. Rice,Physiology or Medicine
+989,990,5,5,Reinhard Genzel,Physics,Andrea Ghez,Physics
+991,992,5,5,Emmanuelle Charpentier,Chemistry,Jennifer A. Doudna,Chemistry
+992,1015,1,1,Jennifer A. Doudna,Chemistry,Carolyn Bertozzi,Chemistry
+992,1039,1,1,Jennifer A. Doudna,Chemistry,David Baker,Chemistry
+995,1009,1,1,Paul R. Milgrom,Economic Sciences,Guido W. Imbens,Economic Sciences
+995,1034,2,2,Paul R. Milgrom,Economic Sciences,Claudia Goldin,Economic Sciences
+1007,1044,1,1,David Card,Economic Sciences,Daron Acemoglu,Economic Sciences
+1008,1009,27,27,Joshua D. Angrist,Economic Sciences,Guido W. Imbens,Economic Sciences
+1008,1044,7,7,Joshua D. Angrist,Economic Sciences,Daron Acemoglu,Economic Sciences
+1009,1034,1,1,Guido W. Imbens,Economic Sciences,Claudia Goldin,Economic Sciences
+1012,1051,1,1,Alain Aspect,Physics,Michel H. Devoret,Physics
+1015,1039,3,3,Carolyn Bertozzi,Chemistry,David Baker,Chemistry
+1015,1050,1,1,Carolyn Bertozzi,Chemistry,John Clarke,Physics
+1021,1044,1,1,Ben Bernanke,Economic Sciences,Daron Acemoglu,Economic Sciences
+1021,1058,1,1,Ben Bernanke,Economic Sciences,Joel Mokyr,Economic Sciences
+1022,1023,3,3,Douglas Diamond,Economic Sciences,Philip Dybvig,Economic Sciences
+1024,1025,37,37,Katalin Karikó,Physiology or Medicine,Drew Weissman,Physiology or Medicine
+1026,1028,5,5,Pierre Agostini,Physics,Anne L’Huillier,Physics
+1027,1028,2,2,Ferenc Krausz,Physics,Anne L’Huillier,Physics
+1029,1030,12,12,Moungi Bawendi,Chemistry,Louis Brus,Chemistry
+1035,1036,4,4,Victor Ambros,Physiology or Medicine,Gary Ruvkun,Physiology or Medicine
+1039,1040,1,1,David Baker,Chemistry,Demis Hassabis,Chemistry
+1039,1041,1,1,David Baker,Chemistry,John Jumper,Chemistry
+1040,1041,20,20,Demis Hassabis,Chemistry,John Jumper,Chemistry
+1044,1045,73,73,Daron Acemoglu,Economic Sciences,Simon Johnson,Economic Sciences
+1044,1046,167,167,Daron Acemoglu,Economic Sciences,James A. Robinson,Economic Sciences
+1044,1058,2,2,Daron Acemoglu,Economic Sciences,Joel Mokyr,Economic Sciences
+1044,1059,22,22,Daron Acemoglu,Economic Sciences,Philippe Aghion,Economic Sciences
+1045,1046,44,44,Simon Johnson,Economic Sciences,James A. Robinson,Economic Sciences
+1047,1048,10,10,Mary E. Brunkow,Physiology or Medicine,Fred Ramsdell,Physiology or Medicine
+1050,1051,19,19,John Clarke,Physics,Michel H. Devoret,Physics
+1050,1052,21,21,John Clarke,Physics,John M. Martinis,Physics
+1051,1052,36,36,Michel H. Devoret,Physics,John M. Martinis,Physics
+1053,1055,3,3,Susumu Kitagawa,Chemistry,Omar M. Yaghi,Chemistry
+1059,1060,75,75,Philippe Aghion,Economic Sciences,Peter Howitt,Economic Sciences

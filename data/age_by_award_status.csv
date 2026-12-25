@@ -1,0 +1,32 @@
+age_from,period,laureates,coauthored_works,works_with_laureate
+15,up to award,33,165,2
+20,up to award,206,599,52
+25,up to award,459,3015,385
+30,after award,4,8,0
+30,up to award,564,6976,853
+35,after award,21,281,65
+35,up to award,596,10618,1474
+40,after award,61,933,115
+40,up to award,604,14084,1487
+45,after award,130,2482,224
+45,up to award,560,15392,1136
+50,after award,199,4507,337
+50,up to award,482,14965,837
+55,after award,273,7360,512
+55,up to award,408,12217,558
+60,after award,356,8437,360
+60,up to award,334,9894,637
+65,after award,397,8421,323
+65,up to award,221,6930,513
+70,after award,396,7976,336
+70,up to award,138,3933,389
+75,after award,383,6977,311
+75,up to award,82,1565,179
+80,after award,291,4324,138
+80,up to award,35,922,133
+85,after award,194,2522,92
+85,up to award,19,424,25
+90,after award,108,1404,69
+90,up to award,2,254,0
+95,after award,29,234,5
+95,up to award,1,110,1

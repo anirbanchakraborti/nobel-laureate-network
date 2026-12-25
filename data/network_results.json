@@ -1,0 +1,4556 @@
+{
+ "versions": {
+  "all": {
+   "ties": 1288,
+   "weight": 6984,
+   "connected": 603,
+   "isolated": 154,
+   "components": 12,
+   "giant": 580,
+   "giant_fields": [
+    174,
+    147,
+    167,
+    92
+   ],
+   "second": 3,
+   "second_fields": [
+    0,
+    0,
+    3,
+    0
+   ],
+   "clustering": 0.2793946626859637,
+   "n_k2": 482,
+   "distance": 5.560050026800072,
+   "diameter": 14,
+   "deg_assort": 0.2104002149999623,
+   "field_r": 0.7173264411569049,
+   "cross": 0.21195652173913043,
+   "n_cross": 273,
+   "core": 5,
+   "core_n": 42,
+   "core_fields": [
+    0,
+    0,
+    0,
+    42
+   ],
+   "mean_k": 4.271973466003317,
+   "top": [
+    [
+     "David Baltimore",
+     22.06,
+     28
+    ],
+    [
+     "Kenneth J. Arrow",
+     16.88,
+     29
+    ],
+    [
+     "Philip W. Anderson",
+     9.9,
+     9
+    ],
+    [
+     "Hans Bethe",
+     8.61,
+     16
+    ],
+    [
+     "Francis Crick",
+     6.93,
+     18
+    ],
+    [
+     "Isidor Isaac Rabi",
+     6.46,
+     13
+    ],
+    [
+     "Fritz Lipmann",
+     6.36,
+     11
+    ],
+    [
+     "Aaron Ciechanover",
+     6.09,
+     13
+    ],
+    [
+     "Kurt Wüthrich",
+     5.52,
+     9
+    ],
+    [
+     "Linus Pauling",
+     5.23,
+     12
+    ],
+    [
+     "Vladimir Prelog",
+     4.97,
+     7
+    ],
+    [
+     "John C. Polanyi",
+     4.97,
+     8
+    ]
+   ]
+  },
+  "main": {
+   "ties": 1221,
+   "weight": 6773,
+   "connected": 588,
+   "isolated": 169,
+   "components": 15,
+   "giant": 557,
+   "giant_fields": [
+    162,
+    141,
+    162,
+    92
+   ],
+   "second": 3,
+   "second_fields": [
+    4,
+    2,
+    3,
+    0
+   ],
+   "clustering": 0.2908579578210814,
+   "n_k2": 461,
+   "distance": 5.706308202988776,
+   "diameter": 14,
+   "deg_assort": 0.22460460978116528,
+   "field_r": 0.7225160144211433,
+   "cross": 0.20802620802620803,
+   "n_cross": 254,
+   "core": 5,
+   "core_n": 42,
+   "core_fields": [
+    0,
+    0,
+    0,
+    42
+   ],
+   "mean_k": 4.153061224489796,
+   "top": [
+    [
+     "David Baltimore",
+     18.77,
+     26
+    ],
+    [
+     "Kenneth J. Arrow",
+     15.04,
+     27
+    ],
+    [
+     "Fritz Lipmann",
+     10.45,
+     11
+    ],
+    [
+     "Isidor Isaac Rabi",
+     9.77,
+     13
+    ],
+    [
+     "Hans Bethe",
+     9.69,
+     15
+    ],
+    [
+     "Philip W. Anderson",
+     9.37,
+     9
+    ],
+    [
+     "Linus Pauling",
+     6.88,
+     12
+    ],
+    [
+     "Otto Meyerhof",
+     6.74,
+     5
+    ],
+    [
+     "John C. Polanyi",
+     6.68,
+     8
+    ],
+    [
+     "Vladimir Prelog",
+     5.7,
+     7
+    ],
+    [
+     "Aaron Ciechanover",
+     5.41,
+     13
+    ],
+    [
+     "Martin L. Perl",
+     5.17,
+     13
+    ]
+   ]
+  },
+  "repeat": {
+   "ties": 523,
+   "weight": 6075,
+   "connected": 461,
+   "isolated": 296,
+   "components": 68,
+   "giant": 199,
+   "giant_fields": [
+    63,
+    69,
+    67,
+    0
+   ],
+   "second": 74,
+   "second_fields": [
+    1,
+    0,
+    0,
+    73
+   ],
+   "clustering": 0.2672709470822678,
+   "n_k2": 265,
+   "distance": 7.880158367595554,
+   "diameter": 20,
+   "deg_assort": 0.27822054018362236,
+   "field_r": 0.8035977731554523,
+   "cross": 0.14722753346080306,
+   "n_cross": 77,
+   "core": 4,
+   "core_n": 15,
+   "core_fields": [
+    2,
+    1,
+    2,
+    10
+   ],
+   "mean_k": 2.2689804772234274,
+   "top": [
+    [
+     "Isidor Isaac Rabi",
+     45.35,
+     6
+    ],
+    [
+     "David Baltimore",
+     41.78,
+     14
+    ],
+    [
+     "Polykarp Kusch",
+     37.16,
+     5
+    ],
+    [
+     "Daniel Nathans",
+     15.21,
+     7
+    ],
+    [
+     "Thomas C. Südhof",
+     14.97,
+     7
+    ],
+    [
+     "John C. Kendrew",
+     14.54,
+     5
+    ],
+    [
+     "Kurt Wüthrich",
+     14.33,
+     4
+    ],
+    [
+     "Martin L. Perl",
+     13.98,
+     5
+    ],
+    [
+     "Norman F. Ramsey",
+     12.44,
+     3
+    ],
+    [
+     "Paul J. Flory",
+     12.22,
+     5
+    ],
+    [
+     "Julian Schwinger",
+     12.22,
+     3
+    ],
+    [
+     "Victor Ambros",
+     12.14,
+     3
+    ]
+   ]
+  },
+  "near20": {
+   "ties": 924,
+   "weight": 5912,
+   "connected": 545,
+   "isolated": 212,
+   "components": 29,
+   "giant": 468,
+   "giant_fields": [
+    122,
+    117,
+    138,
+    91
+   ],
+   "second": 8,
+   "second_fields": [
+    7,
+    0,
+    1,
+    0
+   ],
+   "clustering": 0.29522766166041015,
+   "n_k2": 405,
+   "distance": 7.12728087995754,
+   "diameter": 21,
+   "deg_assort": 0.2518747690796071,
+   "field_r": 0.7264342986311219,
+   "cross": 0.20454545454545456,
+   "n_cross": 189,
+   "core": 4,
+   "core_n": 60,
+   "core_fields": [
+    0,
+    3,
+    7,
+    50
+   ],
+   "mean_k": 3.3908256880733947,
+   "top": [
+    [
+     "John C. Polanyi",
+     18.33,
+     7
+    ],
+    [
+     "David Baltimore",
+     17.9,
+     16
+    ],
+    [
+     "Claude Cohen-Tannoudji",
+     11.72,
+     7
+    ],
+    [
+     "Robert M. Solow",
+     11.71,
+     20
+    ],
+    [
+     "Kenneth J. Arrow",
+     11.28,
+     10
+    ],
+    [
+     "Gary Becker",
+     10.89,
+     16
+    ],
+    [
+     "Aaron Ciechanover",
+     10.77,
+     12
+    ],
+    [
+     "Ronald G.W. Norrish",
+     10.2,
+     2
+    ],
+    [
+     "Kurt Wüthrich",
+     10.2,
+     8
+    ],
+    [
+     "Robert H. Grubbs",
+     9.91,
+     5
+    ],
+    [
+     "Sir Cyril Hinshelwood",
+     9.91,
+     3
+    ],
+    [
+     "Carl Wieman",
+     9.45,
+     9
+    ]
+   ]
+  }
+ },
+ "spearman": {
+  "partners": {
+   "partners": 1.0,
+   "shared_works": 0.577,
+   "betweenness": 0.759,
+   "closeness": 0.745,
+   "eigenvector": 0.656
+  },
+  "shared_works": {
+   "partners": 0.577,
+   "shared_works": 1.0,
+   "betweenness": 0.404,
+   "closeness": 0.365,
+   "eigenvector": 0.334
+  },
+  "betweenness": {
+   "partners": 0.759,
+   "shared_works": 0.404,
+   "betweenness": 1.0,
+   "closeness": 0.594,
+   "eigenvector": 0.342
+  },
+  "closeness": {
+   "partners": 0.745,
+   "shared_works": 0.365,
+   "betweenness": 0.594,
+   "closeness": 1.0,
+   "eigenvector": 0.798
+  },
+  "eigenvector": {
+   "partners": 0.656,
+   "shared_works": 0.334,
+   "betweenness": 0.342,
+   "closeness": 0.798,
+   "eigenvector": 1.0
+  }
+ },
+ "pearson": {
+  "partners": {
+   "partners": 1.0,
+   "shared_works": 0.154,
+   "betweenness": 0.67,
+   "closeness": 0.664,
+   "eigenvector": 0.653
+  },
+  "shared_works": {
+   "partners": 0.154,
+   "shared_works": 1.0,
+   "betweenness": 0.04,
+   "closeness": 0.003,
+   "eigenvector": 0.093
+  },
+  "betweenness": {
+   "partners": 0.67,
+   "shared_works": 0.04,
+   "betweenness": 1.0,
+   "closeness": 0.492,
+   "eigenvector": 0.203
+  },
+  "closeness": {
+   "partners": 0.664,
+   "shared_works": 0.003,
+   "betweenness": 0.492,
+   "closeness": 1.0,
+   "eigenvector": 0.307
+  },
+  "eigenvector": {
+   "partners": 0.653,
+   "shared_works": 0.093,
+   "betweenness": 0.203,
+   "closeness": 0.307,
+   "eigenvector": 1.0
+  }
+ },
+ "tops": {
+  "partners": [
+   [
+    "Kenneth J. Arrow",
+    27.0
+   ],
+   [
+    "David Baltimore",
+    26.0
+   ],
+   [
+    "Robert M. Solow",
+    26.0
+   ],
+   [
+    "Thomas C. Schelling",
+    22.0
+   ],
+   [
+    "Daron Acemoglu",
+    18.0
+   ],
+   [
+    "Joseph E. Stiglitz",
+    17.0
+   ],
+   [
+    "Gary Becker",
+    16.0
+   ],
+   [
+    "Hans Bethe",
+    15.0
+   ],
+   [
+    "Francis Crick",
+    15.0
+   ],
+   [
+    "Richard J. Roberts",
+    14.0
+   ]
+  ],
+  "shared_works": [
+   [
+    "Isamu Akasaki",
+    640.0
+   ],
+   [
+    "Hiroshi Amano",
+    640.0
+   ],
+   [
+    "Michel Mayor",
+    422.0
+   ],
+   [
+    "Didier Queloz",
+    420.0
+   ],
+   [
+    "Michael S. Brown",
+    369.0
+   ],
+   [
+    "Joseph L. Goldstein",
+    368.0
+   ],
+   [
+    "Daron Acemoglu",
+    285.0
+   ],
+   [
+    "Konstantin Novoselov",
+    215.0
+   ],
+   [
+    "James A. Robinson",
+    212.0
+   ],
+   [
+    "Andre Geim",
+    211.0
+   ]
+  ],
+  "betweenness": [
+   [
+    "David Baltimore",
+    18.769
+   ],
+   [
+    "Kenneth J. Arrow",
+    15.043
+   ],
+   [
+    "Fritz Lipmann",
+    10.447
+   ],
+   [
+    "Isidor Isaac Rabi",
+    9.767
+   ],
+   [
+    "Hans Bethe",
+    9.69
+   ],
+   [
+    "Philip W. Anderson",
+    9.366
+   ],
+   [
+    "Linus Pauling",
+    6.882
+   ],
+   [
+    "Otto Meyerhof",
+    6.739
+   ],
+   [
+    "John C. Polanyi",
+    6.678
+   ],
+   [
+    "Vladimir Prelog",
+    5.698
+   ]
+  ],
+  "closeness": [
+   [
+    "David Baltimore",
+    0.27
+   ],
+   [
+    "Kenneth J. Arrow",
+    0.253
+   ],
+   [
+    "Philip W. Anderson",
+    0.245
+   ],
+   [
+    "Polykarp Kusch",
+    0.244
+   ],
+   [
+    "Francis Crick",
+    0.244
+   ],
+   [
+    "Arno Penzias",
+    0.24
+   ],
+   [
+    "Aaron Ciechanover",
+    0.24
+   ],
+   [
+    "Paul J. Flory",
+    0.239
+   ],
+   [
+    "Daniel Nathans",
+    0.239
+   ],
+   [
+    "Isidor Isaac Rabi",
+    0.238
+   ]
+  ],
+  "eigenvector": [
+   [
+    "Kenneth J. Arrow",
+    1.0
+   ],
+   [
+    "Robert M. Solow",
+    0.893
+   ],
+   [
+    "Thomas C. Schelling",
+    0.738
+   ],
+   [
+    "Joseph E. Stiglitz",
+    0.621
+   ],
+   [
+    "William D. Nordhaus",
+    0.569
+   ],
+   [
+    "Vernon L. Smith",
+    0.567
+   ],
+   [
+    "Paul R. Milgrom",
+    0.547
+   ],
+   [
+    "Daron Acemoglu",
+    0.539
+   ],
+   [
+    "Robert J. Shiller",
+    0.531
+   ],
+   [
+    "Douglass C. North",
+    0.511
+   ]
+  ]
+ },
+ "eig_fields": [
+  "Economic Sciences",
+  "Economic Sciences",
+  "Economic Sciences",
+  "Economic Sciences",
+  "Economic Sciences",
+  "Economic Sciences",
+  "Economic Sciences",
+  "Economic Sciences",
+  "Economic Sciences",
+  "Economic Sciences"
+ ],
+ "core_names": [
+  "Paul A. Samuelson",
+  "Kenneth J. Arrow",
+  "Tjalling C. Koopmans",
+  "Herbert Simon",
+  "Lawrence R. Klein",
+  "James Tobin",
+  "Gerard Debreu",
+  "Franco Modigliani",
+  "James M. Buchanan Jr.",
+  "Robert M. Solow",
+  "Gary Becker",
+  "Douglass C. North",
+  "Reinhard Selten",
+  "James A. Mirrlees",
+  "Myron Scholes",
+  "Daniel L. McFadden",
+  "George A. Akerlof",
+  "Joseph E. Stiglitz",
+  "Daniel Kahneman",
+  "Vernon L. Smith",
+  "Thomas C. Schelling",
+  "Edmund S. Phelps",
+  "Leonid Hurwicz",
+  "Eric S. Maskin",
+  "Roger B. Myerson",
+  "Peter A. Diamond",
+  "Christopher A. Pissarides",
+  "Thomas J. Sargent",
+  "Christopher A. Sims",
+  "Alvin E. Roth",
+  "Eugene F. Fama",
+  "Lars Peter Hansen",
+  "Robert J. Shiller",
+  "Jean Tirole",
+  "Bengt Holmström",
+  "Richard H. Thaler",
+  "William D. Nordhaus",
+  "Paul R. Milgrom",
+  "Ben Bernanke",
+  "Douglas Diamond",
+  "Daron Acemoglu",
+  "Joel Mokyr"
+ ],
+ "mix": [
+  [
+   235,
+   79,
+   29,
+   7
+  ],
+  [
+   79,
+   192,
+   129,
+   2
+  ],
+  [
+   29,
+   129,
+   230,
+   8
+  ],
+  [
+   7,
+   2,
+   8,
+   310
+  ]
+ ],
+ "fields": {
+  "Physics": {
+   "n": 229,
+   "isolated": 59,
+   "within": 235,
+   "out": 115,
+   "density": 0.009001762047038994,
+   "cross_share": 0.19658119658119658,
+   "clustering": 0.3072250399173476,
+   "mean_k": 3.4411764705882355
+  },
+  "Chemistry": {
+   "n": 197,
+   "isolated": 44,
+   "within": 192,
+   "out": 210,
+   "density": 0.009945094789184709,
+   "cross_share": 0.35353535353535354,
+   "clustering": 0.2490826437107429,
+   "mean_k": 3.8823529411764706
+  },
+  "Physiology or Medicine": {
+   "n": 232,
+   "isolated": 59,
+   "within": 230,
+   "out": 166,
+   "density": 0.00858337065233617,
+   "cross_share": 0.26517571884984026,
+   "clustering": 0.28981808514066576,
+   "mean_k": 3.6184971098265897
+  },
+  "Economic Sciences": {
+   "n": 99,
+   "isolated": 7,
+   "within": 310,
+   "out": 17,
+   "density": 0.06390434961863534,
+   "cross_share": 0.026687598116169546,
+   "clustering": 0.3263932665095456,
+   "mean_k": 6.923913043478261
+  }
+ },
+ "pair_density": {
+  "Physics-Chemistry": 0.0017511582027353535,
+  "Physics-Physiology or Medicine": 0.0005458515283842794,
+  "Physics-Economic Sciences": 0.0003087645009042389,
+  "Chemistry-Physiology or Medicine": 0.002822510064764572,
+  "Chemistry-Economic Sciences": 0.00010254832589857971,
+  "Physiology or Medicine-Economic Sciences": 0.00034831069313827936
+ },
+ "corecipient": {
+  "n": 205,
+  "cross_without": 0.25
+ },
+ "near_density": {
+  "Physics-Physics": 0.01934418494928049,
+  "Physics-Chemistry": 0.003922629514405519,
+  "Physics-Physiology or Medicine": 0.001378755673005113,
+  "Physics-Economic Sciences": 0.0005712327202102136,
+  "Chemistry-Chemistry": 0.021687509893936995,
+  "Chemistry-Physiology or Medicine": 0.006376694858370251,
+  "Chemistry-Economic Sciences": 0.00026226068712300026,
+  "Physiology or Medicine-Physiology or Medicine": 0.01983322064457967,
+  "Physiology or Medicine-Economic Sciences": 0.0005968011458582001,
+  "Economic Sciences-Economic Sciences": 0.09052631578947369
+ },
+ "near_share_ties": 0.7567567567567568,
+ "econ_out": [
+  [
+   "John Cockcroft",
+   "Sir Arthur Lewis",
+   2
+  ],
+  [
+   "Martin Ryle",
+   "George J. Stigler",
+   1
+  ],
+  [
+   "Philip W. Anderson",
+   "Kenneth J. Arrow",
+   1
+  ],
+  [
+   "Arno Penzias",
+   "Robert M. Solow",
+   1
+  ],
+  [
+   "Martin L. Perl",
+   "Robert J. Aumann",
+   1
+  ],
+  [
+   "John C. Polanyi",
+   "Gary Becker",
+   1
+  ],
+  [
+   "John C. Polanyi",
+   "Joseph E. Stiglitz",
+   1
+  ],
+  [
+   "Sir Charles Sherrington",
+   "Sir Arthur Lewis",
+   2
+  ],
+  [
+   "Joshua Lederberg",
+   "Kenneth J. Arrow",
+   1
+  ],
+  [
+   "Joshua Lederberg",
+   "Myron Scholes",
+   1
+  ],
+  [
+   "David Baltimore",
+   "Kenneth J. Arrow",
+   1
+  ],
+  [
+   "David Baltimore",
+   "Myron Scholes",
+   1
+  ],
+  [
+   "Niels K. Jerne",
+   "George J. Stigler",
+   1
+  ],
+  [
+   "Daniel Kahneman",
+   "Geoffrey Hinton",
+   2
+  ],
+  [
+   "Frank Wilczek",
+   "Robert J. Aumann",
+   1
+  ],
+  [
+   "Elizabeth H. Blackburn",
+   "Elinor Ostrom",
+   1
+  ],
+  [
+   "Carol W. Greider",
+   "Elinor Ostrom",
+   1
+  ]
+ ],
+ "isolation": {
+  "main": {
+   "n": 169,
+   "dec": [
+    22,
+    17,
+    10,
+    13,
+    11,
+    13,
+    14,
+    22,
+    13,
+    8,
+    9,
+    9,
+    8
+   ],
+   "den": [
+    33,
+    23,
+    33,
+    38,
+    30,
+    54,
+    59,
+    79,
+    75,
+    77,
+    99,
+    97,
+    60
+   ],
+   "field_dec": [
+    [
+     9,
+     6,
+     4,
+     5,
+     1,
+     7,
+     4,
+     9,
+     3,
+     1,
+     4,
+     3,
+     3
+    ],
+    [
+     3,
+     5,
+     1,
+     4,
+     5,
+     3,
+     5,
+     4,
+     3,
+     3,
+     2,
+     2,
+     4
+    ],
+    [
+     10,
+     6,
+     5,
+     4,
+     5,
+     3,
+     4,
+     7,
+     5,
+     4,
+     3,
+     3,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     1,
+     1
+    ]
+   ],
+   "z": -9.281233507404377,
+   "z_from1920": -5.500708826260646,
+   "chi4": [
+    16.137259726405617,
+    0.001062820631163502
+   ],
+   "chi3": [
+    0.7979939188410009,
+    0.6709927415571186
+   ],
+   "since1970": [
+    [
+     63,
+     327
+    ],
+    [
+     6,
+     91
+    ]
+   ],
+   "fisher": 0.009310748884210495
+  },
+  "all": {
+   "n": 154,
+   "dec": [
+    21,
+    16,
+    8,
+    12,
+    9,
+    12,
+    11,
+    19,
+    13,
+    7,
+    9,
+    9,
+    8
+   ],
+   "den": [
+    33,
+    23,
+    33,
+    38,
+    30,
+    54,
+    59,
+    79,
+    75,
+    77,
+    99,
+    97,
+    60
+   ],
+   "field_dec": [
+    [
+     9,
+     5,
+     2,
+     4,
+     1,
+     6,
+     4,
+     9,
+     3,
+     0,
+     4,
+     3,
+     3
+    ],
+    [
+     3,
+     5,
+     1,
+     4,
+     5,
+     3,
+     3,
+     4,
+     3,
+     3,
+     2,
+     2,
+     4
+    ],
+    [
+     9,
+     6,
+     5,
+     4,
+     3,
+     3,
+     4,
+     5,
+     5,
+     4,
+     3,
+     3,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     0,
+     1,
+     1
+    ]
+   ],
+   "z": -8.496199370424328,
+   "z_from1920": -4.496929613453127,
+   "chi4": [
+    16.743402045458552,
+    0.0007980192834932553
+   ],
+   "chi3": [
+    0.28278275369105876,
+    0.8681494715975908
+   ],
+   "since1970": [
+    [
+     60,
+     330
+    ],
+    [
+     5,
+     92
+    ]
+   ],
+   "fisher": 0.007022027258665197
+  }
+ },
+ "overlap_weight": [
+  0.05573667094115307,
+  0.052585886325025075
+ ],
+ "by_weight": [
+  {
+   "n": 698,
+   "cross": 0.25358166189111747,
+   "overlap": 0.12056699660258846
+  },
+  {
+   "n": 279,
+   "cross": 0.2078853046594982,
+   "overlap": 0.13180893868842608
+  },
+  {
+   "n": 149,
+   "cross": 0.10738255033557047,
+   "overlap": 0.1598767527466278
+  },
+  {
+   "n": 95,
+   "cross": 0.031578947368421054,
+   "overlap": 0.17376561954941178
+  }
+ ],
+ "threshold": [
+  {
+   "ties": 1221,
+   "weight": 6773,
+   "connected": 588,
+   "isolated": 169,
+   "components": 15,
+   "giant": 557,
+   "giant_fields": [
+    162,
+    141,
+    162,
+    92
+   ],
+   "second": 3,
+   "second_fields": [
+    4,
+    2,
+    3,
+    0
+   ],
+   "clustering": 0.2908579578210814,
+   "n_k2": 461,
+   "distance": 5.706308202988776,
+   "diameter": 14,
+   "deg_assort": 0.22460460978116528,
+   "field_r": 0.7225160144211433,
+   "cross": 0.20802620802620803,
+   "n_cross": 254,
+   "core": 5,
+   "core_n": 42,
+   "core_fields": [
+    0,
+    0,
+    0,
+    42
+   ],
+   "mean_k": 4.153061224489796,
+   "top": [
+    [
+     "David Baltimore",
+     18.77,
+     26
+    ],
+    [
+     "Kenneth J. Arrow",
+     15.04,
+     27
+    ],
+    [
+     "Fritz Lipmann",
+     10.45,
+     11
+    ],
+    [
+     "Isidor Isaac Rabi",
+     9.77,
+     13
+    ],
+    [
+     "Hans Bethe",
+     9.69,
+     15
+    ],
+    [
+     "Philip W. Anderson",
+     9.37,
+     9
+    ],
+    [
+     "Linus Pauling",
+     6.88,
+     12
+    ],
+    [
+     "Otto Meyerhof",
+     6.74,
+     5
+    ],
+    [
+     "John C. Polanyi",
+     6.68,
+     8
+    ],
+    [
+     "Vladimir Prelog",
+     5.7,
+     7
+    ],
+    [
+     "Aaron Ciechanover",
+     5.41,
+     13
+    ],
+    [
+     "Martin L. Perl",
+     5.17,
+     13
+    ]
+   ],
+   "t": 1,
+   "ranks": {
+    "David Baltimore": 1,
+    "Kenneth J. Arrow": 2,
+    "Fritz Lipmann": 3,
+    "Isidor Isaac Rabi": 4,
+    "Hans Bethe": 5,
+    "Philip W. Anderson": 6,
+    "Linus Pauling": 7,
+    "Otto Meyerhof": 8
+   },
+   "econ_in_giant": 92,
+   "econ_link_ties": 17
+  },
+  {
+   "ties": 523,
+   "weight": 6075,
+   "connected": 461,
+   "isolated": 296,
+   "components": 68,
+   "giant": 199,
+   "giant_fields": [
+    63,
+    69,
+    67,
+    0
+   ],
+   "second": 74,
+   "second_fields": [
+    1,
+    0,
+    0,
+    73
+   ],
+   "clustering": 0.2672709470822678,
+   "n_k2": 265,
+   "distance": 7.880158367595554,
+   "diameter": 20,
+   "deg_assort": 0.27822054018362236,
+   "field_r": 0.8035977731554523,
+   "cross": 0.14722753346080306,
+   "n_cross": 77,
+   "core": 4,
+   "core_n": 15,
+   "core_fields": [
+    2,
+    1,
+    2,
+    10
+   ],
+   "mean_k": 2.2689804772234274,
+   "top": [
+    [
+     "Isidor Isaac Rabi",
+     45.35,
+     6
+    ],
+    [
+     "David Baltimore",
+     41.78,
+     14
+    ],
+    [
+     "Polykarp Kusch",
+     37.16,
+     5
+    ],
+    [
+     "Daniel Nathans",
+     15.21,
+     7
+    ],
+    [
+     "Thomas C. Südhof",
+     14.97,
+     7
+    ],
+    [
+     "John C. Kendrew",
+     14.54,
+     5
+    ],
+    [
+     "Kurt Wüthrich",
+     14.33,
+     4
+    ],
+    [
+     "Martin L. Perl",
+     13.98,
+     5
+    ],
+    [
+     "Norman F. Ramsey",
+     12.44,
+     3
+    ],
+    [
+     "Paul J. Flory",
+     12.22,
+     5
+    ],
+    [
+     "Julian Schwinger",
+     12.22,
+     3
+    ],
+    [
+     "Victor Ambros",
+     12.14,
+     3
+    ]
+   ],
+   "t": 2,
+   "ranks": {
+    "David Baltimore": 2,
+    "Kenneth J. Arrow": 0,
+    "Fritz Lipmann": 57,
+    "Isidor Isaac Rabi": 1,
+    "Hans Bethe": 49,
+    "Philip W. Anderson": 68,
+    "Linus Pauling": 101,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 0,
+   "econ_link_ties": 3
+  },
+  {
+   "ties": 327,
+   "weight": 5683,
+   "connected": 363,
+   "isolated": 394,
+   "components": 85,
+   "giant": 52,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    52
+   ],
+   "second": 40,
+   "second_fields": [
+    3,
+    24,
+    13,
+    0
+   ],
+   "clustering": 0.31462519497201574,
+   "n_k2": 173,
+   "distance": 4.072398190045249,
+   "diameter": 9,
+   "deg_assort": 0.3530538004977987,
+   "field_r": 0.853093314198359,
+   "cross": 0.11009174311926606,
+   "n_cross": 36,
+   "core": 3,
+   "core_n": 17,
+   "core_fields": [
+    4,
+    1,
+    3,
+    9
+   ],
+   "mean_k": 1.8016528925619835,
+   "top": [
+    [
+     "Kenneth J. Arrow",
+     37.4,
+     8
+    ],
+    [
+     "Robert M. Solow",
+     33.47,
+     9
+    ],
+    [
+     "Joseph E. Stiglitz",
+     27.31,
+     6
+    ],
+    [
+     "Eric S. Maskin",
+     21.21,
+     5
+    ],
+    [
+     "Philippe Aghion",
+     20.88,
+     6
+    ],
+    [
+     "Franco Modigliani",
+     18.47,
+     7
+    ],
+    [
+     "Thomas C. Schelling",
+     16.38,
+     5
+    ],
+    [
+     "William D. Nordhaus",
+     15.98,
+     6
+    ],
+    [
+     "Christopher A. Sims",
+     12.81,
+     3
+    ],
+    [
+     "Paul A. Samuelson",
+     11.29,
+     3
+    ],
+    [
+     "Thomas J. Sargent",
+     10.64,
+     3
+    ],
+    [
+     "Robert J. Shiller",
+     10.6,
+     4
+    ]
+   ],
+   "t": 3,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 1,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 52,
+   "econ_link_ties": 0
+  },
+  {
+   "ties": 244,
+   "weight": 5434,
+   "connected": 312,
+   "isolated": 445,
+   "components": 92,
+   "giant": 42,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    42
+   ],
+   "second": 13,
+   "second_fields": [
+    0,
+    2,
+    11,
+    0
+   ],
+   "clustering": 0.2766081871345029,
+   "n_k2": 114,
+   "distance": 4.365853658536586,
+   "diameter": 9,
+   "deg_assort": 0.34669474122020266,
+   "field_r": 0.8960200065043568,
+   "cross": 0.0778688524590164,
+   "n_cross": 19,
+   "core": 3,
+   "core_n": 4,
+   "core_fields": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "mean_k": 1.564102564102564,
+   "top": [
+    [
+     "Kenneth J. Arrow",
+     51.67,
+     7
+    ],
+    [
+     "Robert M. Solow",
+     33.7,
+     6
+    ],
+    [
+     "Joseph E. Stiglitz",
+     25.47,
+     4
+    ],
+    [
+     "Eric S. Maskin",
+     24.94,
+     3
+    ],
+    [
+     "Philippe Aghion",
+     23.9,
+     5
+    ],
+    [
+     "William D. Nordhaus",
+     23.13,
+     5
+    ],
+    [
+     "Thomas C. Schelling",
+     22.44,
+     4
+    ],
+    [
+     "Michael Kremer",
+     15.26,
+     3
+    ],
+    [
+     "Christopher A. Sims",
+     14.15,
+     3
+    ],
+    [
+     "Paul A. Samuelson",
+     13.9,
+     3
+    ],
+    [
+     "Daron Acemoglu",
+     12.6,
+     4
+    ],
+    [
+     "Jean Tirole",
+     9.55,
+     4
+    ]
+   ],
+   "t": 4,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 1,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 42,
+   "econ_link_ties": 0
+  },
+  {
+   "ties": 198,
+   "weight": 5250,
+   "connected": 288,
+   "isolated": 469,
+   "components": 100,
+   "giant": 25,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    25
+   ],
+   "second": 12,
+   "second_fields": [
+    0,
+    1,
+    11,
+    0
+   ],
+   "clustering": 0.23015873015873015,
+   "n_k2": 84,
+   "distance": 4.816666666666666,
+   "diameter": 12,
+   "deg_assort": 0.34122509018316877,
+   "field_r": 0.9121486714790356,
+   "cross": 0.06565656565656566,
+   "n_cross": 13,
+   "core": 2,
+   "core_n": 31,
+   "core_fields": [
+    13,
+    0,
+    6,
+    12
+   ],
+   "mean_k": 1.375,
+   "top": [
+    [
+     "Jean Tirole",
+     55.43,
+     3
+    ],
+    [
+     "Philippe Aghion",
+     53.99,
+     4
+    ],
+    [
+     "Kenneth J. Arrow",
+     51.81,
+     3
+    ],
+    [
+     "Eric S. Maskin",
+     50.72,
+     2
+    ],
+    [
+     "Daron Acemoglu",
+     46.74,
+     4
+    ],
+    [
+     "Robert M. Solow",
+     46.74,
+     4
+    ],
+    [
+     "Joshua D. Angrist",
+     30.07,
+     3
+    ],
+    [
+     "Michael Kremer",
+     15.94,
+     2
+    ],
+    [
+     "Paul A. Samuelson",
+     15.94,
+     3
+    ],
+    [
+     "Bengt Holmström",
+     10.51,
+     3
+    ],
+    [
+     "Esther Duflo",
+     8.33,
+     2
+    ],
+    [
+     "William D. Nordhaus",
+     8.33,
+     3
+    ]
+   ],
+   "t": 5,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 3,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 25,
+   "econ_link_ties": 0
+  },
+  {
+   "ties": 164,
+   "weight": 5080,
+   "connected": 254,
+   "isolated": 503,
+   "components": 98,
+   "giant": 15,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "second": 8,
+   "second_fields": [
+    0,
+    0,
+    8,
+    0
+   ],
+   "clustering": 0.325,
+   "n_k2": 60,
+   "distance": 3.4761904761904763,
+   "diameter": 8,
+   "deg_assort": 0.29182779066769765,
+   "field_r": 0.9100585815779633,
+   "cross": 0.06707317073170732,
+   "n_cross": 11,
+   "core": 2,
+   "core_n": 22,
+   "core_fields": [
+    13,
+    0,
+    6,
+    3
+   ],
+   "mean_k": 1.2913385826771653,
+   "top": [
+    [
+     "Daron Acemoglu",
+     61.54,
+     4
+    ],
+    [
+     "Philippe Aghion",
+     60.44,
+     3
+    ],
+    [
+     "Jean Tirole",
+     56.04,
+     3
+    ],
+    [
+     "Joshua D. Angrist",
+     38.46,
+     3
+    ],
+    [
+     "Eric S. Maskin",
+     26.37,
+     2
+    ],
+    [
+     "Bengt Holmström",
+     14.29,
+     2
+    ],
+    [
+     "Michael Kremer",
+     14.29,
+     2
+    ],
+    [
+     "Kenneth J. Arrow",
+     14.29,
+     2
+    ],
+    [
+     "Ferenc Krausz",
+     0.0,
+     0
+    ],
+    [
+     "Anne L’Huillier",
+     0.0,
+     0
+    ],
+    [
+     "Moungi Bawendi",
+     0.0,
+     1
+    ],
+    [
+     "Louis Brus",
+     0.0,
+     1
+    ]
+   ],
+   "t": 6,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 6,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 15,
+   "econ_link_ties": 0
+  },
+  {
+   "ties": 146,
+   "weight": 4972,
+   "connected": 238,
+   "isolated": 519,
+   "components": 99,
+   "giant": 11,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    11
+   ],
+   "second": 4,
+   "second_fields": [
+    12,
+    8,
+    4,
+    0
+   ],
+   "clustering": 0.400709219858156,
+   "n_k2": 47,
+   "distance": 2.7818181818181817,
+   "diameter": 6,
+   "deg_assort": 0.3298360655737708,
+   "field_r": 0.9356443436919492,
+   "cross": 0.04794520547945205,
+   "n_cross": 7,
+   "core": 2,
+   "core_n": 21,
+   "core_fields": [
+    12,
+    0,
+    6,
+    3
+   ],
+   "mean_k": 1.226890756302521,
+   "top": [
+    [
+     "Philippe Aghion",
+     64.44,
+     3
+    ],
+    [
+     "Daron Acemoglu",
+     62.22,
+     4
+    ],
+    [
+     "Jean Tirole",
+     51.11,
+     3
+    ],
+    [
+     "Bengt Holmström",
+     20.0,
+     2
+    ],
+    [
+     "Joshua D. Angrist",
+     20.0,
+     2
+    ],
+    [
+     "Ferenc Krausz",
+     0.0,
+     0
+    ],
+    [
+     "Anne L’Huillier",
+     0.0,
+     0
+    ],
+    [
+     "Moungi Bawendi",
+     0.0,
+     1
+    ],
+    [
+     "Louis Brus",
+     0.0,
+     1
+    ],
+    [
+     "Claudia Goldin",
+     0.0,
+     0
+    ],
+    [
+     "Victor Ambros",
+     0.0,
+     1
+    ],
+    [
+     "Gary Ruvkun",
+     0.0,
+     0
+    ]
+   ],
+   "t": 7,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 0,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 11,
+   "econ_link_ties": 0
+  },
+  {
+   "ties": 130,
+   "weight": 4860,
+   "connected": 218,
+   "isolated": 539,
+   "components": 95,
+   "giant": 8,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    8
+   ],
+   "second": 4,
+   "second_fields": [
+    8,
+    4,
+    4,
+    0
+   ],
+   "clustering": 0.5315315315315314,
+   "n_k2": 37,
+   "distance": 2.2857142857142856,
+   "diameter": 4,
+   "deg_assort": 0.4001025465732354,
+   "field_r": 0.9482504677361572,
+   "cross": 0.038461538461538464,
+   "n_cross": 5,
+   "core": 2,
+   "core_n": 21,
+   "core_fields": [
+    12,
+    0,
+    6,
+    3
+   ],
+   "mean_k": 1.1926605504587156,
+   "top": [
+    [
+     "Philippe Aghion",
+     71.43,
+     3
+    ],
+    [
+     "Jean Tirole",
+     52.38,
+     3
+    ],
+    [
+     "Daron Acemoglu",
+     47.62,
+     3
+    ],
+    [
+     "Ferenc Krausz",
+     0.0,
+     0
+    ],
+    [
+     "Anne L’Huillier",
+     0.0,
+     0
+    ],
+    [
+     "Moungi Bawendi",
+     0.0,
+     1
+    ],
+    [
+     "Louis Brus",
+     0.0,
+     1
+    ],
+    [
+     "Claudia Goldin",
+     0.0,
+     0
+    ],
+    [
+     "Victor Ambros",
+     0.0,
+     1
+    ],
+    [
+     "Gary Ruvkun",
+     0.0,
+     0
+    ],
+    [
+     "John J. Hopfield",
+     0.0,
+     0
+    ],
+    [
+     "Anton Zeilinger",
+     0.0,
+     1
+    ]
+   ],
+   "t": 8,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 0,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 8,
+   "econ_link_ties": 0
+  },
+  {
+   "ties": 115,
+   "weight": 4740,
+   "connected": 196,
+   "isolated": 561,
+   "components": 88,
+   "giant": 8,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    8
+   ],
+   "second": 4,
+   "second_fields": [
+    8,
+    0,
+    0,
+    0
+   ],
+   "clustering": 0.6555555555555554,
+   "n_k2": 30,
+   "distance": 2.2857142857142856,
+   "diameter": 4,
+   "deg_assort": 0.5726892707849514,
+   "field_r": 0.9649977172424288,
+   "cross": 0.02608695652173913,
+   "n_cross": 3,
+   "core": 2,
+   "core_n": 21,
+   "core_fields": [
+    12,
+    0,
+    6,
+    3
+   ],
+   "mean_k": 1.1734693877551021,
+   "top": [
+    [
+     "Philippe Aghion",
+     71.43,
+     3
+    ],
+    [
+     "Jean Tirole",
+     52.38,
+     3
+    ],
+    [
+     "Daron Acemoglu",
+     47.62,
+     3
+    ],
+    [
+     "Ferenc Krausz",
+     0.0,
+     0
+    ],
+    [
+     "Anne L’Huillier",
+     0.0,
+     0
+    ],
+    [
+     "Moungi Bawendi",
+     0.0,
+     1
+    ],
+    [
+     "Louis Brus",
+     0.0,
+     1
+    ],
+    [
+     "Claudia Goldin",
+     0.0,
+     0
+    ],
+    [
+     "Victor Ambros",
+     0.0,
+     0
+    ],
+    [
+     "Gary Ruvkun",
+     0.0,
+     0
+    ],
+    [
+     "John J. Hopfield",
+     0.0,
+     0
+    ],
+    [
+     "Anton Zeilinger",
+     0.0,
+     0
+    ]
+   ],
+   "t": 9,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 0,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 8,
+   "econ_link_ties": 0
+  },
+  {
+   "ties": 106,
+   "weight": 4659,
+   "connected": 184,
+   "isolated": 573,
+   "components": 83,
+   "giant": 8,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    8
+   ],
+   "second": 4,
+   "second_fields": [
+    8,
+    0,
+    0,
+    0
+   ],
+   "clustering": 0.5694444444444443,
+   "n_k2": 24,
+   "distance": 2.2857142857142856,
+   "diameter": 4,
+   "deg_assort": 0.5340659340659363,
+   "field_r": 0.9618040958500993,
+   "cross": 0.02830188679245283,
+   "n_cross": 3,
+   "core": 2,
+   "core_n": 15,
+   "core_fields": [
+    12,
+    0,
+    0,
+    3
+   ],
+   "mean_k": 1.1521739130434783,
+   "top": [
+    [
+     "Philippe Aghion",
+     71.43,
+     3
+    ],
+    [
+     "Jean Tirole",
+     52.38,
+     3
+    ],
+    [
+     "Daron Acemoglu",
+     47.62,
+     3
+    ],
+    [
+     "Ferenc Krausz",
+     0.0,
+     0
+    ],
+    [
+     "Anne L’Huillier",
+     0.0,
+     0
+    ],
+    [
+     "Moungi Bawendi",
+     0.0,
+     1
+    ],
+    [
+     "Louis Brus",
+     0.0,
+     1
+    ],
+    [
+     "Claudia Goldin",
+     0.0,
+     0
+    ],
+    [
+     "Victor Ambros",
+     0.0,
+     0
+    ],
+    [
+     "Gary Ruvkun",
+     0.0,
+     0
+    ],
+    [
+     "John J. Hopfield",
+     0.0,
+     0
+    ],
+    [
+     "Anton Zeilinger",
+     0.0,
+     0
+    ]
+   ],
+   "t": 10,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 0,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 8,
+   "econ_link_ties": 0
+  },
+  {
+   "ties": 95,
+   "weight": 4549,
+   "connected": 167,
+   "isolated": 590,
+   "components": 76,
+   "giant": 8,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    8
+   ],
+   "second": 4,
+   "second_fields": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "clustering": 0.5614035087719298,
+   "n_k2": 19,
+   "distance": 2.2857142857142856,
+   "diameter": 4,
+   "deg_assort": 0.5211693548387094,
+   "field_r": 0.9573831775700936,
+   "cross": 0.031578947368421054,
+   "n_cross": 3,
+   "core": 2,
+   "core_n": 12,
+   "core_fields": [
+    9,
+    0,
+    0,
+    3
+   ],
+   "mean_k": 1.1377245508982037,
+   "top": [
+    [
+     "Philippe Aghion",
+     71.43,
+     3
+    ],
+    [
+     "Jean Tirole",
+     52.38,
+     3
+    ],
+    [
+     "Daron Acemoglu",
+     47.62,
+     3
+    ],
+    [
+     "Ferenc Krausz",
+     0.0,
+     0
+    ],
+    [
+     "Anne L’Huillier",
+     0.0,
+     0
+    ],
+    [
+     "Moungi Bawendi",
+     0.0,
+     1
+    ],
+    [
+     "Louis Brus",
+     0.0,
+     1
+    ],
+    [
+     "Claudia Goldin",
+     0.0,
+     0
+    ],
+    [
+     "Victor Ambros",
+     0.0,
+     0
+    ],
+    [
+     "Gary Ruvkun",
+     0.0,
+     0
+    ],
+    [
+     "John J. Hopfield",
+     0.0,
+     0
+    ],
+    [
+     "Anton Zeilinger",
+     0.0,
+     0
+    ]
+   ],
+   "t": 11,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 0,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 8,
+   "econ_link_ties": 0
+  },
+  {
+   "ties": 86,
+   "weight": 4450,
+   "connected": 153,
+   "isolated": 604,
+   "components": 69,
+   "giant": 8,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    8
+   ],
+   "second": 4,
+   "second_fields": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "clustering": 0.3555555555555555,
+   "n_k2": 15,
+   "distance": 2.2857142857142856,
+   "diameter": 4,
+   "deg_assort": 0.3413945989520346,
+   "field_r": 0.9688292859731786,
+   "cross": 0.023255813953488372,
+   "n_cross": 2,
+   "core": 2,
+   "core_n": 6,
+   "core_fields": [
+    3,
+    0,
+    0,
+    3
+   ],
+   "mean_k": 1.1241830065359477,
+   "top": [
+    [
+     "Philippe Aghion",
+     71.43,
+     3
+    ],
+    [
+     "Jean Tirole",
+     52.38,
+     3
+    ],
+    [
+     "Daron Acemoglu",
+     47.62,
+     3
+    ],
+    [
+     "Ferenc Krausz",
+     0.0,
+     0
+    ],
+    [
+     "Anne L’Huillier",
+     0.0,
+     0
+    ],
+    [
+     "Moungi Bawendi",
+     0.0,
+     1
+    ],
+    [
+     "Louis Brus",
+     0.0,
+     1
+    ],
+    [
+     "Claudia Goldin",
+     0.0,
+     0
+    ],
+    [
+     "Victor Ambros",
+     0.0,
+     0
+    ],
+    [
+     "Gary Ruvkun",
+     0.0,
+     0
+    ],
+    [
+     "John J. Hopfield",
+     0.0,
+     0
+    ],
+    [
+     "Anton Zeilinger",
+     0.0,
+     0
+    ]
+   ],
+   "t": 12,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 0,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 8,
+   "econ_link_ties": 0
+  },
+  {
+   "ties": 77,
+   "weight": 4342,
+   "connected": 138,
+   "isolated": 619,
+   "components": 63,
+   "giant": 8,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    8
+   ],
+   "second": 4,
+   "second_fields": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "clustering": 0.4444444444444444,
+   "n_k2": 12,
+   "distance": 2.2857142857142856,
+   "diameter": 4,
+   "deg_assort": 0.4031007751937986,
+   "field_r": 0.965,
+   "cross": 0.025974025974025976,
+   "n_cross": 2,
+   "core": 2,
+   "core_n": 6,
+   "core_fields": [
+    3,
+    0,
+    0,
+    3
+   ],
+   "mean_k": 1.1159420289855073,
+   "top": [
+    [
+     "Philippe Aghion",
+     71.43,
+     3
+    ],
+    [
+     "Jean Tirole",
+     52.38,
+     3
+    ],
+    [
+     "Daron Acemoglu",
+     47.62,
+     3
+    ],
+    [
+     "Ferenc Krausz",
+     0.0,
+     0
+    ],
+    [
+     "Anne L’Huillier",
+     0.0,
+     0
+    ],
+    [
+     "Moungi Bawendi",
+     0.0,
+     0
+    ],
+    [
+     "Louis Brus",
+     0.0,
+     0
+    ],
+    [
+     "Claudia Goldin",
+     0.0,
+     0
+    ],
+    [
+     "Victor Ambros",
+     0.0,
+     0
+    ],
+    [
+     "Gary Ruvkun",
+     0.0,
+     0
+    ],
+    [
+     "John J. Hopfield",
+     0.0,
+     0
+    ],
+    [
+     "Anton Zeilinger",
+     0.0,
+     0
+    ]
+   ],
+   "t": 13,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 0,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 8,
+   "econ_link_ties": 0
+  },
+  {
+   "ties": 75,
+   "weight": 4316,
+   "connected": 136,
+   "isolated": 621,
+   "components": 63,
+   "giant": 5,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    5
+   ],
+   "second": 4,
+   "second_fields": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "clustering": 0.4444444444444444,
+   "n_k2": 12,
+   "distance": 1.7,
+   "diameter": 3,
+   "deg_assort": 0.35437589670014347,
+   "field_r": 0.9820079165167325,
+   "cross": 0.013333333333333334,
+   "n_cross": 1,
+   "core": 2,
+   "core_n": 6,
+   "core_fields": [
+    3,
+    0,
+    0,
+    3
+   ],
+   "mean_k": 1.1029411764705883,
+   "top": [
+    [
+     "Daron Acemoglu",
+     66.67,
+     3
+    ],
+    [
+     "Philippe Aghion",
+     50.0,
+     2
+    ],
+    [
+     "Ferenc Krausz",
+     0.0,
+     0
+    ],
+    [
+     "Anne L’Huillier",
+     0.0,
+     0
+    ],
+    [
+     "Moungi Bawendi",
+     0.0,
+     0
+    ],
+    [
+     "Louis Brus",
+     0.0,
+     0
+    ],
+    [
+     "Claudia Goldin",
+     0.0,
+     0
+    ],
+    [
+     "Victor Ambros",
+     0.0,
+     0
+    ],
+    [
+     "Gary Ruvkun",
+     0.0,
+     0
+    ],
+    [
+     "John J. Hopfield",
+     0.0,
+     0
+    ],
+    [
+     "Anton Zeilinger",
+     0.0,
+     0
+    ],
+    [
+     "Carolyn Bertozzi",
+     0.0,
+     0
+    ]
+   ],
+   "t": 14,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 0,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 5,
+   "econ_link_ties": 0
+  },
+  {
+   "ties": 67,
+   "weight": 4204,
+   "connected": 120,
+   "isolated": 637,
+   "components": 55,
+   "giant": 5,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    5
+   ],
+   "second": 4,
+   "second_fields": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "clustering": 0.4444444444444444,
+   "n_k2": 12,
+   "distance": 1.7,
+   "diameter": 3,
+   "deg_assort": 0.33990147783251173,
+   "field_r": 1.0,
+   "cross": 0.0,
+   "n_cross": 0,
+   "core": 2,
+   "core_n": 6,
+   "core_fields": [
+    3,
+    0,
+    0,
+    3
+   ],
+   "mean_k": 1.1166666666666667,
+   "top": [
+    [
+     "Daron Acemoglu",
+     66.67,
+     3
+    ],
+    [
+     "Philippe Aghion",
+     50.0,
+     2
+    ],
+    [
+     "Ferenc Krausz",
+     0.0,
+     0
+    ],
+    [
+     "Anne L’Huillier",
+     0.0,
+     0
+    ],
+    [
+     "Moungi Bawendi",
+     0.0,
+     0
+    ],
+    [
+     "Louis Brus",
+     0.0,
+     0
+    ],
+    [
+     "Claudia Goldin",
+     0.0,
+     0
+    ],
+    [
+     "Victor Ambros",
+     0.0,
+     0
+    ],
+    [
+     "Gary Ruvkun",
+     0.0,
+     0
+    ],
+    [
+     "John J. Hopfield",
+     0.0,
+     0
+    ],
+    [
+     "Anton Zeilinger",
+     0.0,
+     0
+    ],
+    [
+     "Carolyn Bertozzi",
+     0.0,
+     0
+    ]
+   ],
+   "t": 15,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 0,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 5,
+   "econ_link_ties": 0
+  },
+  {
+   "ties": 62,
+   "weight": 4129,
+   "connected": 112,
+   "isolated": 645,
+   "components": 52,
+   "giant": 5,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    5
+   ],
+   "second": 4,
+   "second_fields": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "clustering": 0.5333333333333333,
+   "n_k2": 10,
+   "distance": 1.7,
+   "diameter": 3,
+   "deg_assort": 0.40613026819923437,
+   "field_r": 1.0,
+   "cross": 0.0,
+   "n_cross": 0,
+   "core": 2,
+   "core_n": 6,
+   "core_fields": [
+    3,
+    0,
+    0,
+    3
+   ],
+   "mean_k": 1.1071428571428572,
+   "top": [
+    [
+     "Daron Acemoglu",
+     66.67,
+     3
+    ],
+    [
+     "Philippe Aghion",
+     50.0,
+     2
+    ],
+    [
+     "Ferenc Krausz",
+     0.0,
+     0
+    ],
+    [
+     "Anne L’Huillier",
+     0.0,
+     0
+    ],
+    [
+     "Moungi Bawendi",
+     0.0,
+     0
+    ],
+    [
+     "Louis Brus",
+     0.0,
+     0
+    ],
+    [
+     "Claudia Goldin",
+     0.0,
+     0
+    ],
+    [
+     "Victor Ambros",
+     0.0,
+     0
+    ],
+    [
+     "Gary Ruvkun",
+     0.0,
+     0
+    ],
+    [
+     "John J. Hopfield",
+     0.0,
+     0
+    ],
+    [
+     "Anton Zeilinger",
+     0.0,
+     0
+    ],
+    [
+     "Carolyn Bertozzi",
+     0.0,
+     0
+    ]
+   ],
+   "t": 16,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 0,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 5,
+   "econ_link_ties": 0
+  },
+  {
+   "ties": 59,
+   "weight": 4081,
+   "connected": 107,
+   "isolated": 650,
+   "components": 50,
+   "giant": 5,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    5
+   ],
+   "second": 4,
+   "second_fields": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "clustering": 0.5925925925925926,
+   "n_k2": 9,
+   "distance": 1.7,
+   "diameter": 3,
+   "deg_assort": 0.4422268907563018,
+   "field_r": 1.0,
+   "cross": 0.0,
+   "n_cross": 0,
+   "core": 2,
+   "core_n": 6,
+   "core_fields": [
+    3,
+    0,
+    0,
+    3
+   ],
+   "mean_k": 1.102803738317757,
+   "top": [
+    [
+     "Daron Acemoglu",
+     66.67,
+     3
+    ],
+    [
+     "Philippe Aghion",
+     50.0,
+     2
+    ],
+    [
+     "Ferenc Krausz",
+     0.0,
+     0
+    ],
+    [
+     "Anne L’Huillier",
+     0.0,
+     0
+    ],
+    [
+     "Moungi Bawendi",
+     0.0,
+     0
+    ],
+    [
+     "Louis Brus",
+     0.0,
+     0
+    ],
+    [
+     "Claudia Goldin",
+     0.0,
+     0
+    ],
+    [
+     "Victor Ambros",
+     0.0,
+     0
+    ],
+    [
+     "Gary Ruvkun",
+     0.0,
+     0
+    ],
+    [
+     "John J. Hopfield",
+     0.0,
+     0
+    ],
+    [
+     "Anton Zeilinger",
+     0.0,
+     0
+    ],
+    [
+     "Carolyn Bertozzi",
+     0.0,
+     0
+    ]
+   ],
+   "t": 17,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 0,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 5,
+   "econ_link_ties": 0
+  },
+  {
+   "ties": 57,
+   "weight": 4047,
+   "connected": 103,
+   "isolated": 654,
+   "components": 48,
+   "giant": 5,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    5
+   ],
+   "second": 4,
+   "second_fields": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "clustering": 0.5925925925925926,
+   "n_k2": 9,
+   "distance": 1.7,
+   "diameter": 3,
+   "deg_assort": 0.43873085339168477,
+   "field_r": 1.0,
+   "cross": 0.0,
+   "n_cross": 0,
+   "core": 2,
+   "core_n": 6,
+   "core_fields": [
+    3,
+    0,
+    0,
+    3
+   ],
+   "mean_k": 1.1067961165048543,
+   "top": [
+    [
+     "Daron Acemoglu",
+     66.67,
+     3
+    ],
+    [
+     "Philippe Aghion",
+     50.0,
+     2
+    ],
+    [
+     "Ferenc Krausz",
+     0.0,
+     0
+    ],
+    [
+     "Anne L’Huillier",
+     0.0,
+     0
+    ],
+    [
+     "Moungi Bawendi",
+     0.0,
+     0
+    ],
+    [
+     "Louis Brus",
+     0.0,
+     0
+    ],
+    [
+     "Claudia Goldin",
+     0.0,
+     0
+    ],
+    [
+     "Victor Ambros",
+     0.0,
+     0
+    ],
+    [
+     "Gary Ruvkun",
+     0.0,
+     0
+    ],
+    [
+     "John J. Hopfield",
+     0.0,
+     0
+    ],
+    [
+     "Anton Zeilinger",
+     0.0,
+     0
+    ],
+    [
+     "Carolyn Bertozzi",
+     0.0,
+     0
+    ]
+   ],
+   "t": 18,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 0,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 5,
+   "econ_link_ties": 0
+  },
+  {
+   "ties": 55,
+   "weight": 4011,
+   "connected": 99,
+   "isolated": 658,
+   "components": 46,
+   "giant": 5,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    5
+   ],
+   "second": 4,
+   "second_fields": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "clustering": 0.5925925925925926,
+   "n_k2": 9,
+   "distance": 1.7,
+   "diameter": 3,
+   "deg_assort": 0.4349315068493137,
+   "field_r": 1.0,
+   "cross": 0.0,
+   "n_cross": 0,
+   "core": 2,
+   "core_n": 6,
+   "core_fields": [
+    3,
+    0,
+    0,
+    3
+   ],
+   "mean_k": 1.1111111111111112,
+   "top": [
+    [
+     "Daron Acemoglu",
+     66.67,
+     3
+    ],
+    [
+     "Philippe Aghion",
+     50.0,
+     2
+    ],
+    [
+     "Ferenc Krausz",
+     0.0,
+     0
+    ],
+    [
+     "Anne L’Huillier",
+     0.0,
+     0
+    ],
+    [
+     "Moungi Bawendi",
+     0.0,
+     0
+    ],
+    [
+     "Louis Brus",
+     0.0,
+     0
+    ],
+    [
+     "Claudia Goldin",
+     0.0,
+     0
+    ],
+    [
+     "Victor Ambros",
+     0.0,
+     0
+    ],
+    [
+     "Gary Ruvkun",
+     0.0,
+     0
+    ],
+    [
+     "John J. Hopfield",
+     0.0,
+     0
+    ],
+    [
+     "Anton Zeilinger",
+     0.0,
+     0
+    ],
+    [
+     "Carolyn Bertozzi",
+     0.0,
+     0
+    ]
+   ],
+   "t": 19,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 0,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 5,
+   "econ_link_ties": 0
+  },
+  {
+   "ties": 54,
+   "weight": 3992,
+   "connected": 99,
+   "isolated": 658,
+   "components": 46,
+   "giant": 5,
+   "giant_fields": [
+    0,
+    0,
+    0,
+    5
+   ],
+   "second": 4,
+   "second_fields": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "clustering": 0.3333333333333333,
+   "n_k2": 7,
+   "distance": 1.7,
+   "diameter": 3,
+   "deg_assort": 0.3224592220828114,
+   "field_r": 1.0,
+   "cross": 0.0,
+   "n_cross": 0,
+   "core": 2,
+   "core_n": 3,
+   "core_fields": [
+    0,
+    0,
+    0,
+    3
+   ],
+   "mean_k": 1.0909090909090908,
+   "top": [
+    [
+     "Daron Acemoglu",
+     66.67,
+     3
+    ],
+    [
+     "Philippe Aghion",
+     50.0,
+     2
+    ],
+    [
+     "Ferenc Krausz",
+     0.0,
+     0
+    ],
+    [
+     "Anne L’Huillier",
+     0.0,
+     0
+    ],
+    [
+     "Moungi Bawendi",
+     0.0,
+     0
+    ],
+    [
+     "Louis Brus",
+     0.0,
+     0
+    ],
+    [
+     "Claudia Goldin",
+     0.0,
+     0
+    ],
+    [
+     "Victor Ambros",
+     0.0,
+     0
+    ],
+    [
+     "Gary Ruvkun",
+     0.0,
+     0
+    ],
+    [
+     "John J. Hopfield",
+     0.0,
+     0
+    ],
+    [
+     "Anton Zeilinger",
+     0.0,
+     0
+    ],
+    [
+     "Carolyn Bertozzi",
+     0.0,
+     0
+    ]
+   ],
+   "t": 20,
+   "ranks": {
+    "David Baltimore": 0,
+    "Kenneth J. Arrow": 0,
+    "Fritz Lipmann": 0,
+    "Isidor Isaac Rabi": 0,
+    "Hans Bethe": 0,
+    "Philip W. Anderson": 0,
+    "Linus Pauling": 0,
+    "Otto Meyerhof": 0
+   },
+   "econ_in_giant": 5,
+   "econ_link_ties": 0
+  }
+ ],
+ "threshold_random": {
+  "2": [
+   294.0,
+   330.0,
+   358.025
+  ],
+  "3": [
+   70.0,
+   155.0,
+   211.0
+  ],
+  "4": [
+   39.975,
+   65.0,
+   122.0
+  ],
+  "5": [
+   18.0,
+   41.0,
+   77.0
+  ],
+  "6": [
+   12.0,
+   26.0,
+   50.02499999999998
+  ],
+  "7": [
+   10.0,
+   20.0,
+   39.0
+  ],
+  "8": [
+   8.0,
+   16.0,
+   33.0
+  ],
+  "9": [
+   7.0,
+   12.0,
+   26.0
+  ],
+  "10": [
+   6.0,
+   10.0,
+   22.0
+  ]
+ },
+ "pairs_overlap": 0.8771295351510533,
+ "ties_adult_overlap": 1.0,
+ "brokers": [
+  {
+   "name": "David Baltimore",
+   "field": "Physiology or Medicine",
+   "k": 26,
+   "bt": 18.769409723806408,
+   "ties": [
+    12,
+    12,
+    2
+   ],
+   "main": 1,
+   "all": 1,
+   "repeat": 2,
+   "near20": 2,
+   "overlapping_lives": 1,
+   "boot": [
+    1.0,
+    1.0,
+    4.0
+   ],
+   "boot_top10": 0.9975
+  },
+  {
+   "name": "Kenneth J. Arrow",
+   "field": "Economic Sciences",
+   "k": 27,
+   "bt": 15.04317236637896,
+   "ties": [
+    13,
+    11,
+    3
+   ],
+   "main": 2,
+   "all": 2,
+   "repeat": 0,
+   "near20": 5,
+   "overlapping_lives": 2,
+   "boot": [
+    1.0,
+    2.0,
+    26.0
+   ],
+   "boot_top10": 0.924
+  },
+  {
+   "name": "Fritz Lipmann",
+   "field": "Physiology or Medicine",
+   "k": 11,
+   "bt": 10.447480572482691,
+   "ties": [
+    9,
+    2,
+    0
+   ],
+   "main": 3,
+   "all": 7,
+   "repeat": 57,
+   "near20": 119,
+   "overlapping_lives": 6,
+   "boot": [
+    2.0,
+    7.0,
+    69.02499999999986
+   ],
+   "boot_top10": 0.6295
+  },
+  {
+   "name": "Isidor Isaac Rabi",
+   "field": "Physics",
+   "k": 13,
+   "bt": 9.766899602878624,
+   "ties": [
+    7,
+    5,
+    1
+   ],
+   "main": 4,
+   "all": 6,
+   "repeat": 1,
+   "near20": 17,
+   "overlapping_lives": 5,
+   "boot": [
+    1.9750000000000014,
+    3.0,
+    13.0
+   ],
+   "boot_top10": 0.954
+  },
+  {
+   "name": "Hans Bethe",
+   "field": "Physics",
+   "k": 15,
+   "bt": 9.690447311554221,
+   "ties": [
+    9,
+    6,
+    0
+   ],
+   "main": 5,
+   "all": 4,
+   "repeat": 49,
+   "near20": 94,
+   "overlapping_lives": 4,
+   "boot": [
+    3.0,
+    7.0,
+    41.0
+   ],
+   "boot_top10": 0.676
+  },
+  {
+   "name": "Philip W. Anderson",
+   "field": "Physics",
+   "k": 9,
+   "bt": 9.365567329578782,
+   "ties": [
+    6,
+    2,
+    1
+   ],
+   "main": 6,
+   "all": 3,
+   "repeat": 68,
+   "near20": 34,
+   "overlapping_lives": 3,
+   "boot": [
+    2.0,
+    9.0,
+    73.0
+   ],
+   "boot_top10": 0.535
+  },
+  {
+   "name": "Linus Pauling",
+   "field": "Chemistry",
+   "k": 12,
+   "bt": 6.881672042535235,
+   "ties": [
+    10,
+    2,
+    0
+   ],
+   "main": 7,
+   "all": 10,
+   "repeat": 101,
+   "near20": 53,
+   "overlapping_lives": 9,
+   "boot": [
+    4.0,
+    15.0,
+    84.04999999999973
+   ],
+   "boot_top10": 0.33
+  },
+  {
+   "name": "Otto Meyerhof",
+   "field": "Physiology or Medicine",
+   "k": 5,
+   "bt": 6.738518544985935,
+   "ties": [
+    4,
+    1,
+    0
+   ],
+   "main": 8,
+   "all": 22,
+   "repeat": 0,
+   "near20": 134,
+   "overlapping_lives": 23,
+   "boot": [
+    6.0,
+    31.0,
+    356.0
+   ],
+   "boot_top10": 0.1455
+  }
+ ],
+ "broker_rank_corr": {
+  "all": 0.9516090404285608,
+  "repeat": 0.4673130081778654,
+  "near20": 0.7607424537533714,
+  "overlapping_lives": 0.9936792094311867
+ },
+ "cumulative": [
+  {
+   "year": 1939,
+   "laureates": 127,
+   "ties": 61,
+   "giant": 39,
+   "share": 0.30708661417322836,
+   "cross": 0.4426229508196721,
+   "clustering": 0.352014652014652,
+   "top": [
+    [
+     "Sir Frederick Hopkins",
+     49.2
+    ],
+    [
+     "Francis W. Aston",
+     43.8
+    ],
+    [
+     "Otto Meyerhof",
+     43.7
+    ]
+   ]
+  },
+  {
+   "year": 1949,
+   "laureates": 157,
+   "ties": 88,
+   "giant": 56,
+   "share": 0.35668789808917195,
+   "cross": 0.4090909090909091,
+   "clustering": 0.31242740998838564,
+   "top": [
+    [
+     "Francis W. Aston",
+     50.4
+    ],
+    [
+     "Niels Bohr",
+     47.7
+    ],
+    [
+     "Sir Frederick Hopkins",
+     44.5
+    ]
+   ]
+  },
+  {
+   "year": 1959,
+   "laureates": 211,
+   "ties": 138,
+   "giant": 81,
+   "share": 0.38388625592417064,
+   "cross": 0.36231884057971014,
+   "clustering": 0.32109187109187104,
+   "top": [
+    [
+     "Otto Meyerhof",
+     39.8
+    ],
+    [
+     "Linus Pauling",
+     32.2
+    ],
+    [
+     "Fritz Lipmann",
+     31.8
+    ]
+   ]
+  },
+  {
+   "year": 1969,
+   "laureates": 270,
+   "ties": 218,
+   "giant": 129,
+   "share": 0.4777777777777778,
+   "cross": 0.3944954128440367,
+   "clustering": 0.3345333804517478,
+   "top": [
+    [
+     "Fritz Lipmann",
+     31.0
+    ],
+    [
+     "Otto Meyerhof",
+     27.9
+    ],
+    [
+     "Hans Bethe",
+     26.7
+    ]
+   ]
+  },
+  {
+   "year": 1979,
+   "laureates": 349,
+   "ties": 306,
+   "giant": 174,
+   "share": 0.498567335243553,
+   "cross": 0.3627450980392157,
+   "clustering": 0.27602389440624736,
+   "top": [
+    [
+     "Fritz Lipmann",
+     23.3
+    ],
+    [
+     "Isidor Isaac Rabi",
+     20.2
+    ],
+    [
+     "Otto Meyerhof",
+     20.1
+    ]
+   ]
+  },
+  {
+   "year": 1989,
+   "laureates": 424,
+   "ties": 422,
+   "giant": 226,
+   "share": 0.5330188679245284,
+   "cross": 0.31516587677725116,
+   "clustering": 0.29235781854829473,
+   "top": [
+    [
+     "Isidor Isaac Rabi",
+     23.7
+    ],
+    [
+     "Fritz Lipmann",
+     20.5
+    ],
+    [
+     "Otto Meyerhof",
+     15.7
+    ]
+   ]
+  },
+  {
+   "year": 1999,
+   "laureates": 501,
+   "ties": 569,
+   "giant": 305,
+   "share": 0.6087824351297405,
+   "cross": 0.2759226713532513,
+   "clustering": 0.2877456089794683,
+   "top": [
+    [
+     "Fritz Lipmann",
+     21.9
+    ],
+    [
+     "Isidor Isaac Rabi",
+     18.0
+    ],
+    [
+     "David Baltimore",
+     17.0
+    ]
+   ]
+  },
+  {
+   "year": 2009,
+   "laureates": 600,
+   "ties": 801,
+   "giant": 405,
+   "share": 0.675,
+   "cross": 0.2421972534332085,
+   "clustering": 0.2878012649704853,
+   "top": [
+    [
+     "David Baltimore",
+     18.8
+    ],
+    [
+     "Fritz Lipmann",
+     16.8
+    ],
+    [
+     "Kenneth J. Arrow",
+     14.6
+    ]
+   ]
+  },
+  {
+   "year": 2019,
+   "laureates": 697,
+   "ties": 1052,
+   "giant": 501,
+   "share": 0.7187948350071736,
+   "cross": 0.22718631178707224,
+   "clustering": 0.2857471001044609,
+   "top": [
+    [
+     "David Baltimore",
+     17.2
+    ],
+    [
+     "Kenneth J. Arrow",
+     14.1
+    ],
+    [
+     "Fritz Lipmann",
+     11.9
+    ]
+   ]
+  },
+  {
+   "year": 2025,
+   "laureates": 757,
+   "ties": 1221,
+   "giant": 557,
+   "share": 0.7357992073976222,
+   "cross": 0.20802620802620803,
+   "clustering": 0.2908579578210814,
+   "top": [
+    [
+     "David Baltimore",
+     18.8
+    ],
+    [
+     "Kenneth J. Arrow",
+     15.0
+    ],
+    [
+     "Fritz Lipmann",
+     10.4
+    ]
+   ]
+  }
+ ],
+ "communities": {
+  "Q": 0.7403888140988875,
+  "n": 26,
+  "nmi": 0.3522833902055957,
+  "Q_range": [
+   0.7263135371243474,
+   0.7403888140988875
+  ],
+  "n_range": [
+   25,
+   30
+  ],
+  "nmi_range": [
+   0.33245706603700176,
+   0.3768606695866784
+  ],
+  "agree": [
+   0.8066178326283933,
+   0.8547566346580211
+  ],
+  "leiden": {
+   "Q": 0.7454366361000265,
+   "n": 28,
+   "nmi": 0.3743757248052494,
+   "nmi_range": [
+    0.34714144232397876,
+    0.3839551131667219
+   ],
+   "agree": 0.8416166500002511
+  },
+  "table": [
+   [
+    88,
+    1.1,
+    0.0,
+    0.0,
+    98.9
+   ],
+   [
+    80,
+    6.2,
+    38.8,
+    53.8,
+    1.2
+   ],
+   [
+    62,
+    87.1,
+    8.1,
+    1.6,
+    3.2
+   ],
+   [
+    54,
+    13.0,
+    66.7,
+    20.4,
+    0.0
+   ],
+   [
+    53,
+    37.7,
+    22.6,
+    37.7,
+    1.9
+   ],
+   [
+    52,
+    61.5,
+    30.8,
+    7.7,
+    0.0
+   ],
+   [
+    34,
+    11.8,
+    8.8,
+    79.4,
+    0.0
+   ],
+   [
+    33,
+    9.1,
+    24.2,
+    66.7,
+    0.0
+   ],
+   [
+    32,
+    6.2,
+    37.5,
+    56.2,
+    0.0
+   ],
+   [
+    32,
+    81.2,
+    15.6,
+    3.1,
+    0.0
+   ],
+   [
+    31,
+    6.5,
+    41.9,
+    48.4,
+    3.2
+   ]
+  ],
+  "repeat_Q": null
+ },
+ "null": {
+  "observed": {
+   "clustering": 0.2908579578210814,
+   "deg_assort": 0.22460460978116528,
+   "deg_assort_noecon": 0.1778106701806581,
+   "field_r": 0.7225160144211433,
+   "cross": 0.20802620802620803,
+   "Q": 0.7403888140988875,
+   "nmi": 0.3522833902055957,
+   "giant": 557.0,
+   "distance": 5.706308202988776,
+   "max_bt": 18.769409723806408,
+   "top8_bt": 86.70316749420084,
+   "bt_David Baltimore": 18.769409723806408,
+   "bt_Kenneth J. Arrow": 15.04317236637896,
+   "bt_Fritz Lipmann": 10.447480572482691,
+   "bt_Isidor Isaac Rabi": 9.766899602878624,
+   "bt_Hans Bethe": 9.690447311554221,
+   "bt_Philip W. Anderson": 9.365567329578782,
+   "bt_Linus Pauling": 6.881672042535235,
+   "bt_Otto Meyerhof": 6.738518544985935,
+   "core": 5.0
+  },
+  "degrees": {
+   "clustering": {
+    "mean": 0.015955230137940358,
+    "lo": 0.00941124061501757,
+    "hi": 0.024405073969527843,
+    "z": 71.20953086976488,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "deg_assort": {
+    "mean": -0.01893172382186917,
+    "lo": -0.06704910154128485,
+    "hi": 0.03035826094790239,
+    "z": 9.496720491649539,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "deg_assort_noecon": {
+    "mean": -0.01567708635284968,
+    "lo": -0.08353271336759396,
+    "hi": 0.05433159009248191,
+    "z": 5.623021874099133,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "field_r": {
+    "mean": -0.003323099194794161,
+    "lo": -0.03346397778582035,
+    "hi": 0.03101827516217968,
+    "z": 43.59473927222491,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "cross": {
+    "mean": 0.7521785421785421,
+    "lo": 0.7264332514332514,
+    "hi": 0.7747747747747747,
+    "z": -43.5947392722249,
+    "p_hi": 1.0,
+    "p_lo": 0.000999000999000999
+   },
+   "Q": {
+    "mean": 0.5048581706566964,
+    "lo": 0.4960301350043364,
+    "hi": 0.5135631163886692,
+    "z": 52.080733949078436,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "nmi": {
+    "mean": 0.02365440199043765,
+    "lo": 0.015225677169206774,
+    "hi": 0.03419985739768105,
+    "z": 65.68378787353933,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "giant": {
+    "mean": 580.615,
+    "lo": 572.0,
+    "hi": 586.0,
+    "z": -6.001164068239506,
+    "p_hi": 1.0,
+    "p_lo": 0.000999000999000999
+   },
+   "distance": {
+    "mean": 4.27955206597352,
+    "lo": 4.227767722423577,
+    "hi": 4.341439281234503,
+    "z": 48.46615720534427,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "max_bt": {
+    "mean": 9.829965124863996,
+    "lo": 8.261609701183273,
+    "hi": 11.738414124837504,
+    "z": 10.013590153077535,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "top8_bt": {
+    "mean": 51.307743701238465,
+    "lo": 47.18001806027476,
+    "hi": 55.657490804271404,
+    "z": 16.62170782620936,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "bt_David Baltimore": {
+    "mean": 8.730347570657552,
+    "lo": 6.803881391792042,
+    "hi": 11.100413722436382,
+    "z": 9.38005239860304,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "bt_Kenneth J. Arrow": {
+    "mean": 9.177949895726776,
+    "lo": 7.251560106120934,
+    "hi": 11.313062096236079,
+    "z": 5.562939743387631,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "bt_Fritz Lipmann": {
+    "mean": 2.203627605479355,
+    "lo": 1.4915824249302263,
+    "hi": 3.1234485007764317,
+    "z": 18.847492059029673,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "bt_Isidor Isaac Rabi": {
+    "mean": 2.9142925868100185,
+    "lo": 2.037531371518014,
+    "hi": 3.9543334140251067,
+    "z": 13.559304215557345,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "bt_Hans Bethe": {
+    "mean": 3.63982687043776,
+    "lo": 2.638330853337166,
+    "hi": 4.9270458258898175,
+    "z": 10.066649807228119,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "bt_Philip W. Anderson": {
+    "mean": 1.5638697798008556,
+    "lo": 0.955466562326408,
+    "hi": 2.337595612962694,
+    "z": 21.859151906101783,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "bt_Linus Pauling": {
+    "mean": 2.538000476369855,
+    "lo": 1.726410800790962,
+    "hi": 3.706507508457827,
+    "z": 9.041511925323768,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "bt_Otto Meyerhof": {
+    "mean": 0.5662118978628797,
+    "lo": 0.24747114621063612,
+    "hi": 1.102731906835313,
+    "z": 27.268141814984197,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "core": {
+    "mean": 3.274,
+    "lo": 3.0,
+    "hi": 4.0,
+    "z": 3.8698773384055674,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "changed": 0.9764512694512696,
+   "swaps_per_tie": 47.101960687960684
+  },
+  "degrees+period": {
+   "clustering": {
+    "mean": 0.021893951438615212,
+    "lo": 0.013434759492960973,
+    "hi": 0.03157150157119852,
+    "z": 56.94274366915498,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "deg_assort": {
+    "mean": -0.004421812123702122,
+    "lo": -0.05242047525362428,
+    "hi": 0.046669570243507874,
+    "z": 9.15665647806101,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "deg_assort_noecon": {
+    "mean": 0.0025813684227114237,
+    "lo": -0.06101635478848521,
+    "hi": 0.07063289754170572,
+    "z": 5.100229684674606,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "field_r": {
+    "mean": 0.019429495166035936,
+    "lo": -0.012707301699212947,
+    "hi": 0.051747639832883614,
+    "z": 43.27474060541977,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "cross": {
+    "mean": 0.7351212121212123,
+    "lo": 0.7108927108927109,
+    "hi": 0.7592137592137592,
+    "z": -43.27474060541978,
+    "p_hi": 1.0,
+    "p_lo": 0.000999000999000999
+   },
+   "Q": {
+    "mean": 0.518007715108452,
+    "lo": 0.5080141091504726,
+    "hi": 0.527937779749819,
+    "z": 44.253713525621635,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "nmi": {
+    "mean": 0.03318182450001187,
+    "lo": 0.022628437076098486,
+    "hi": 0.04404045926235001,
+    "z": 57.74016977878476,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "giant": {
+    "mean": 579.221,
+    "lo": 571.0,
+    "hi": 586.0,
+    "z": -5.60804608741315,
+    "p_hi": 1.0,
+    "p_lo": 0.000999000999000999
+   },
+   "distance": {
+    "mean": 4.378130724435096,
+    "lo": 4.312322847232743,
+    "hi": 4.45125443501962,
+    "z": 37.48380749867714,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "max_bt": {
+    "mean": 11.081925150350031,
+    "lo": 9.098768145204613,
+    "hi": 13.746138469054749,
+    "z": 6.39711728934729,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "top8_bt": {
+    "mean": 53.22495671891978,
+    "lo": 48.46019565687772,
+    "hi": 58.36281060192515,
+    "z": 13.192315874379323,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "bt_David Baltimore": {
+    "mean": 9.92714098376027,
+    "lo": 7.545250964583918,
+    "hi": 12.935168699799085,
+    "z": 6.348717906512457,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "bt_Kenneth J. Arrow": {
+    "mean": 10.421481777669724,
+    "lo": 7.873502004953467,
+    "hi": 13.52849925253359,
+    "z": 3.313622901686896,
+    "p_hi": 0.001998001998001998,
+    "p_lo": 0.999000999000999
+   },
+   "bt_Fritz Lipmann": {
+    "mean": 2.895680279879085,
+    "lo": 1.8403838565125779,
+    "hi": 4.678260595157325,
+    "z": 10.761206464179137,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "bt_Isidor Isaac Rabi": {
+    "mean": 3.7805006067281703,
+    "lo": 2.4216258670113198,
+    "hi": 5.6529870030855625,
+    "z": 7.304380263891848,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "bt_Hans Bethe": {
+    "mean": 4.193501531269037,
+    "lo": 2.844112422717326,
+    "hi": 6.118559682000337,
+    "z": 6.667032131706132,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "bt_Philip W. Anderson": {
+    "mean": 1.7859018878996744,
+    "lo": 1.0581738319615988,
+    "hi": 2.9237361564626276,
+    "z": 15.671293815562366,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "bt_Linus Pauling": {
+    "mean": 3.325669069681179,
+    "lo": 2.0610566415176583,
+    "hi": 4.910052492602187,
+    "z": 4.728749542280245,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "bt_Otto Meyerhof": {
+    "mean": 0.8679645199898206,
+    "lo": 0.31982450705464993,
+    "hi": 1.8680039505823811,
+    "z": 15.029486945423894,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "core": {
+    "mean": 3.726,
+    "lo": 3.0,
+    "hi": 4.0,
+    "z": 2.856444802507933,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "changed": 0.9635069615069615,
+   "swaps_per_tie": 111.98987223587223
+  },
+  "degrees+field+period": {
+   "clustering": {
+    "mean": 0.0550397696819459,
+    "lo": 0.04318875741671454,
+    "hi": 0.06735045855283191,
+    "z": 37.86957896698649,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "deg_assort": {
+    "mean": 0.09173877203830699,
+    "lo": 0.052102087717093126,
+    "hi": 0.13375493231906932,
+    "z": 6.351873726524803,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "deg_assort_noecon": {
+    "mean": -0.007007926917813725,
+    "lo": -0.06441729648994568,
+    "hi": 0.05185707044581026,
+    "z": 6.333686644503271,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "field_r": {
+    "mean": 0.7225160144211435,
+    "lo": 0.7225160144211433,
+    "hi": 0.7225160144211433,
+    "z": -1.0,
+    "p_hi": 1.0,
+    "p_lo": 1.0
+   },
+   "cross": {
+    "mean": 0.20802620802620805,
+    "lo": 0.20802620802620803,
+    "hi": 0.20802620802620803,
+    "z": -1.0,
+    "p_hi": 1.0,
+    "p_lo": 1.0
+   },
+   "Q": {
+    "mean": 0.6429929637030372,
+    "lo": 0.6315461206124595,
+    "hi": 0.6552655849953146,
+    "z": 16.232598578667897,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "nmi": {
+    "mean": 0.38599702743953207,
+    "lo": 0.34117293051472225,
+    "hi": 0.4333534823348051,
+    "z": -1.4537670270472933,
+    "p_hi": 0.932067932067932,
+    "p_lo": 0.06893106893106893
+   },
+   "giant": {
+    "mean": 577.718,
+    "lo": 568.0,
+    "hi": 586.0,
+    "z": -4.6583215102860684,
+    "p_hi": 1.0,
+    "p_lo": 0.000999000999000999
+   },
+   "distance": {
+    "mean": 4.866312199534516,
+    "lo": 4.768355269025056,
+    "hi": 4.9664578873799865,
+    "z": 16.473995431399654,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "max_bt": {
+    "mean": 14.230666641954796,
+    "lo": 9.625054843268316,
+    "hi": 21.453630405368415,
+    "z": 1.534177763599614,
+    "p_hi": 0.08191808191808192,
+    "p_lo": 0.919080919080919
+   },
+   "top8_bt": {
+    "mean": 59.71900862852347,
+    "lo": 50.372689004546075,
+    "hi": 72.55512888322717,
+    "z": 4.710696783993888,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "bt_David Baltimore": {
+    "mean": 14.071392207441397,
+    "lo": 9.35394938382582,
+    "hi": 21.453630405368415,
+    "z": 1.5341327310395056,
+    "p_hi": 0.08191808191808192,
+    "p_lo": 0.919080919080919
+   },
+   "bt_Kenneth J. Arrow": {
+    "mean": 7.635964576566601,
+    "lo": 3.210448933894423,
+    "hi": 14.307382423974348,
+    "z": 2.503597821903367,
+    "p_hi": 0.015984015984015984,
+    "p_lo": 0.985014985014985
+   },
+   "bt_Fritz Lipmann": {
+    "mean": 3.9515138864676427,
+    "lo": 2.178506235513223,
+    "hi": 7.478470883363364,
+    "z": 4.7486650051061154,
+    "p_hi": 0.001998001998001998,
+    "p_lo": 0.999000999000999
+   },
+   "bt_Isidor Isaac Rabi": {
+    "mean": 5.275465189389903,
+    "lo": 3.066554766753776,
+    "hi": 9.395894306883074,
+    "z": 2.7652413676737506,
+    "p_hi": 0.022977022977022976,
+    "p_lo": 0.978021978021978
+   },
+   "bt_Hans Bethe": {
+    "mean": 7.088458544605153,
+    "lo": 4.183026946367025,
+    "hi": 12.507380911790678,
+    "z": 1.1903700909930652,
+    "p_hi": 0.11488511488511488,
+    "p_lo": 0.8861138861138861
+   },
+   "bt_Philip W. Anderson": {
+    "mean": 3.074732885685682,
+    "lo": 1.6062300346341294,
+    "hi": 6.481406751949162,
+    "z": 5.227024409187855,
+    "p_hi": 0.001998001998001998,
+    "p_lo": 0.999000999000999
+   },
+   "bt_Linus Pauling": {
+    "mean": 4.288515323083146,
+    "lo": 2.816487470172525,
+    "hi": 6.34824323141042,
+    "z": 2.7322793910927445,
+    "p_hi": 0.013986013986013986,
+    "p_lo": 0.987012987012987
+   },
+   "bt_Otto Meyerhof": {
+    "mean": 1.1689293240518963,
+    "lo": 0.477421919202657,
+    "hi": 2.605479489573566,
+    "z": 9.840560793870168,
+    "p_hi": 0.000999000999000999,
+    "p_lo": 1.0
+   },
+   "core": {
+    "mean": 5.035,
+    "lo": 5.0,
+    "hi": 6.0,
+    "z": -0.19044534662683085,
+    "p_hi": 1.0,
+    "p_lo": 0.965034965034965
+   },
+   "changed": 0.9031809991809991,
+   "swaps_per_tie": 26.83818263718264
+  },
+  "labels_within_decade": {
+   "field_r": {
+    "mean": 0.004802517103218169,
+    "hi": 0.03896036869965576,
+    "max": 0.08524042902078444,
+    "z": 41.60042007118502
+   },
+   "nmi": {
+    "mean": 0.04364933089726392,
+    "max": 0.06330760147951009
+   }
+  }
+ },
+ "multi": {
+  "excess_names": 341,
+  "excess_pairs": 748
+ }
+}

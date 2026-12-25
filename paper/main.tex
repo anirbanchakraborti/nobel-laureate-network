@@ -1,0 +1,634 @@
+% Generic preprint version for arXiv (standard article class).
+% Compile: pdflatex main (three times). The bibliography is included in this file.
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,array,booktabs,microtype,authblk}
+\usepackage[compress]{cite}
+\usepackage[font=small,labelfont=bf,labelsep=period]{caption}
+\usepackage[colorlinks=true,allcolors=blue!55!black]{hyperref}
+\usepackage{xcolor}
+% commands shared with the journal version
+\newcommand{\tbl}[2]{\caption{#1}\centering #2}
+\newcommand{\colrule}{\midrule}
+\newcommand{\botrule}{\bottomrule}
+\newlength{\figw}\setlength{\figw}{\textwidth}
+\setlength{\abovecaptionskip}{6pt}\setlength{\belowcaptionskip}{6pt}
+\renewcommand{\topfraction}{.9}\renewcommand{\textfraction}{.08}\renewcommand{\floatpagefraction}{.75}
+\hypersetup{pdftitle={Collaboration Patterns and Scientific Prosopography of Nobel Laureates},pdfauthor={Parth Sharma, Anuradha Rajput, Rajesh Dey, Hirdesh K. Pharasi, Anirban Chakraborti}}
+\title{\Large\bfseries Collaboration Patterns and Scientific Prosopography\\ of Nobel Laureates}
+\author[1]{Parth Sharma}
+\author[2]{Anuradha Rajput}
+\author[3]{Rajesh Dey}
+\author[1]{Hirdesh K. Pharasi}
+\author[2,3,*]{\mbox{Anirban Chakraborti}}
+\affil[1]{School of Engineering and Technology, BML Munjal University, Gurugram, Haryana 122413, India}
+\affil[2]{School of Computational and Integrative Sciences, Jawaharlal Nehru University, New Delhi 110067, India}
+\affil[3]{Institute for Interdisciplinary Research, New Delhi 110074, India}
+\affil[*]{Corresponding author: \href{mailto:anirban@jnu.ac.in}{anirban@jnu.ac.in}}
+\renewcommand\Affilfont{\footnotesize}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+\noindent Scientific prizes recognize individuals, but most research is carried out in collaboration. How far the individuals recognized by the Nobel Prize are connected with one another through joint research, across disciplines and generations, remains unclear. Here we show that three-quarters of the 757 laureates in physics, chemistry, physiology or medicine, and economic sciences (1901--2025) belong to a single connected network of joint publications. We reconstruct this network from 222,404 publications and find 1,221 collaborating pairs. The network is much more clustered, and much more strongly divided by discipline, than random networks in which every laureate has the same number of partners. Collaboration is distributed very unequally: most pairs published together only once, whereas a few share hundreds of works. The connections are also fragile. Without the pairs that have a single joint work, the largest connected group decreases from 557 to 199 laureates, although about 330 would remain by chance. Two-thirds of the pairs had published together before both were laureates, and connected laureates often worked in the same country. These results indicate that recognized scientific achievement is embedded in a structure of collaboration that largely precedes the recognition, and that this structure depends on many single, non-repeated collaborations.
+
+\medskip\noindent\textbf{Keywords:} complex adaptive systems; coauthorship networks; Nobel laureates; random networks; power-law distributions; prosopography
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+Scientific knowledge is produced by many researchers who choose their collaborators, repeat some collaborations and abandon others. No central authority designs the resulting structure. In this sense science can be studied as a complex adaptive system, that is, a system of many interacting agents whose local decisions lead to order at a larger scale \cite{holland1992}. Coauthorship networks provide the data for such studies \cite{newman2001,barabasi2002}. They have been described as self-organizing \cite{wagner2005}, and simple models of team formation reproduce part of their structure \cite{guimera2005}.
+
+This chapter applies the approach to Nobel laureates. The population is small, clearly defined and well documented, which makes it suitable for comparing mathematical models with data. It is also of interest in itself. The Nobel Prize recognizes individuals, whereas most research is now carried out by teams \cite{wuchty2007}. The network of joint publications shows how far the recognized individuals are connected to one another.
+
+We combine the network approach with prosopography, the study of a group through the common characteristics of its members' lives \cite{stone1971}. Prosopography is an established method in the history of science \cite{shapin1974}. Zuckerman used a related approach for American laureates and found that many were linked by training and shared laboratories \cite{zuckerman1967,zuckerman1977}. The network describes the structure of the system. The prosopographic data describe who its members are and which characteristics connected members share.
+
+Previous studies have examined the careers of laureates \cite{li2020elite}, their collaborations with all coauthors \cite{wagner2015,chan2015change,yang2025repeat}, the laureates of a single field \cite{molina2021}, and networks based on mentions in Wikipedia \cite{janosov2023} or on doctoral supervision \cite{tol2024}. A related study by one of the authors examines scientific breakthroughs at the level of disciplines and countries \cite{raghuvanshi2025}. The present chapter considers the level of individuals and their collaborations. We are not aware of a study that constructs the coauthorship network among the laureates of all four scientific prizes and compares it with mathematical models.
+
+The chapter addresses four questions.
+\begin{enumerate}
+\item What is the structure of the network, and how does it differ from random networks with the same numbers of partners?
+\item How are the number of partners and the number of joint works distributed?
+\item How sensitive are the results to the definition of a tie, in particular to ties with a single joint work?
+\item What are the personal and institutional characteristics of the laureates, and do connected laureates share them?
+\end{enumerate}
+
+Section~\ref{sec:data} describes the data and Sec.~\ref{sec:framework} the mathematical framework. Sections~\ref{sec:structure} to~\ref{sec:prosopography} present the results, Sec.~\ref{sec:discussion} discusses them, and Sec.~\ref{sec:conclusion} concludes.
+
+\section{Data}\label{sec:data}
+
+\subsection{Laureates and publications}
+
+We use the public dataset of Jiang \emph{et al.}\ \cite{jiang2025dataset}, which links Nobel laureates to publication records from OpenAlex \cite{priem2022}. It covers the 757 individuals who received the prize in Physics (229), Chemistry (197), Physiology or Medicine (232) or Economic Sciences (99) between 1901 and 2025. Laureates honored twice are assigned to the field and year of the first award. The prize in Economic Sciences was established in 1968 and is not one of the original prizes. It is included here as a comparison case from the social sciences. We write Medicine and Economics for the last two fields. The publication record ends in 2024. Two laureates have no author profile in OpenAlex and are therefore isolated in the network by construction.
+
+Award years, gender, dates of birth and death, countries, and the institution at the time of the award come from a public list of prizes up to 2016 \cite{tidytuesday2019}. For the 92 laureates first honored from 2017 to 2025, award year, gender and year of birth were added by hand. Country names were converted to present-day states. The merged table reproduces the number of laureates in every field and decade of the main dataset.
+
+\subsection{Selection of works and construction of ties}
+
+The raw records contain 245,523 distinct works. Some of them, such as open letters with many signatories and books about laureates, are not joint research. We kept works classified as article, book chapter, preprint or review, and removed nine further works after manual inspection. This leaves 222,404 works, of which 6,236 have at least two laureates among their authors.
+
+Two laureates are connected by a tie if they are authors of at least one common work. The weight of the tie is the number of common works. The 6,236 joint works give 1,288 ties with a total weight of 6,984. A work with $m$ laureates adds $m(m-1)/2$ to the total weight. From the total weight and the 12,813 author entries of laureates on joint works, it follows that between 275 and 330 works (4.4\% to 5.3\%) have three or more laureates.
+
+\subsection{Records with inconsistent dates}
+
+Automatic matching of authors produces errors. For 67 of the 1,288 pairs, all joint works are dated before one laureate was 15 years old or after one laureate had died. An example is a set of 19 works that connect Kenneth Arrow with Paul Ehrlich, who died in 1915. We excluded all works with such dates. The remaining 1,221 ties have a total weight of 6,773 and form the network analyzed below. The exclusion also removes a few real collaborations whose only indexed works are later reprints.
+
+Every remaining tie connects two laureates who were alive and at least 25 years old in a common year. The 18 pairs with 50 or more joint works are all documented collaborations. Errors with plausible dates may remain. In particular, the ties between the economist Arthur Lewis and the scientists John Cockcroft and Charles Sherrington are unlikely and have not been verified.
+
+\section{Mathematical Framework}\label{sec:framework}
+
+\subsection{Network definitions}\label{subsec:definitions}
+
+Let $L_x$ be the set of laureates among the authors of work $x$. The weight of the tie between laureates $i$ and $j$ is
+\begin{equation}
+w_{ij}=\left|\{x : i\in L_x,\ j\in L_x\}\right|,\qquad i\neq j,
+\label{eq:weight}
+\end{equation}
+and the two are connected if $w_{ij}\geq1$. The number of partners of laureate $i$ is the degree $k_i=|\{j:w_{ij}\geq1\}|$, and the total number of joint works, counted over all partners, is $s_i=\sum_j w_{ij}$. A component is a maximal set of laureates connected by paths of ties.
+
+The local clustering coefficient of a laureate with $k_i\geq2$ is $C_i=2t_i/[k_i(k_i-1)]$, where $t_i$ is the number of ties among the partners of $i$ \cite{watts1998}. Mixing between fields is measured by the assortativity coefficient \cite{newman2003}
+\begin{equation}
+r=\frac{\sum_a e_{aa}-\sum_a q_a^{2}}{1-\sum_a q_a^{2}},\qquad q_a=\sum_b e_{ab},
+\label{eq:assort}
+\end{equation}
+where $e_{ab}$ is the fraction of tie ends that connect fields $a$ and $b$. It is 0 if ties are independent of fields and 1 if all ties are within fields. Communities are determined by maximizing the modularity $Q$ \cite{newmangirvan2004} with the Louvain method \cite{blondel2008}, using the best of 100 runs. The betweenness of a laureate is the percentage of pairs of other laureates in the largest component whose shortest paths pass through that laureate \cite{freeman1977}. Paths are not weighted.
+
+\subsection{Random reference networks}\label{subsec:null}
+
+Some clustering and some ties between fields occur in any network. To decide whether the observed values are remarkable, we need a reference. We use 1,000 random networks with the same laureates, the same number of ties and the same number of partners $k_i$ for every laureate. They are generated by repeatedly exchanging the partners of two randomly chosen ties \cite{maslov2002}. A second, stricter reference also keeps the number of ties between any two groups of laureates defined by field and 20-year period of award. A property that exceeds the second reference is not explained by the tendency to collaborate within the own field and generation. We report means and central 95\% ranges.
+
+\subsection{Fitting of distributions}\label{subsec:distmethods}
+
+Distributions are analyzed with the method of Clauset, Shalizi and Newman \cite{clauset2009}. The discrete power law is
+\begin{equation}
+P(x)=\frac{x^{-\alpha}}{\zeta(\alpha,x_{\min})},\qquad x\geq x_{\min},
+\label{eq:pl}
+\end{equation}
+where $\zeta$ is the Hurwitz zeta function. For a sample $x_1,\dots,x_n$ the exponent is estimated by maximizing the log-likelihood
+\begin{equation}
+\ell(\alpha)=-n\ln\zeta(\alpha,x_{\min})-\alpha\sum_{i=1}^{n}\ln x_i ,
+\label{eq:lik}
+\end{equation}
+and $x_{\min}$ is the value that minimizes the Kolmogorov--Smirnov distance $D$ between the data and the fitted distribution. The goodness of fit is assessed with 10,000 samples drawn from the fitted distribution. All parameters are re-estimated for each sample, and the $p$-value is the fraction of samples with a distance of at least $D$. A small $p$ rejects the model. The same procedure is applied to an exponential distribution, a discretized lognormal distribution and a power law with exponential cutoff. Models are compared by the Akaike information criterion (AIC) and by likelihood-ratio tests \cite{vuong1989}. Standard errors come from 2,000 bootstrap samples. The power-law fit was confirmed with an independent implementation \cite{alstott2014}.
+
+\section{Structure of the Network}\label{sec:structure}
+
+\subsection{Laureates and their coauthors}\label{subsec:ego}
+
+Figure~\ref{fig:ego} shows the laureates together with all their coauthors. The selected works connect the 757 laureates with 265,749 other authors. Of these, 232,156 (87\%) are connected with only one laureate, and 33,593 (13\%) with two or more. On average a laureate has 414 coauthors who are not laureates, 307 of whom have no other laureate as a coauthor. Locally the network has a hub-and-spoke structure: each laureate is the center of a large group of coauthors who are linked to the rest of the laureate population mainly through that laureate.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\figw]{figs/fig_ego_network.pdf}
+\caption{Laureates and their coauthors. Colored dots are the 757 laureates, by field. Gray dots are the 265,749 other authors who have published with them. Pale dots are coauthors of a single laureate and are placed around that laureate. Darker dots are coauthors of two or more laureates. Colored lines join laureates who have published together, and line width increases with the number of joint works. The outer arcs contain laureates without a joint work with another laureate. The figure includes all 1,288 recorded ties, also the 67 excluded from the later analysis. Position and distance have no quantitative meaning.}
+\label{fig:ego}
+\end{figure}
+
+Two limitations apply to this observation. The data do not include links among the coauthors, so the hub-and-spoke pattern partly follows from the way the data were collected. In addition, a few works with very long author lists contribute many coauthors to individual laureates.
+
+\subsection{The network among laureates}\label{subsec:network}
+
+The remaining analysis concerns the 1,221 ties between laureates. They connect 588 of the 757 laureates (77.7\%). The largest component contains 557 laureates (73.6\%), and 31 others form 14 components of two or three (Fig.~\ref{fig:network}). The other 169 laureates have no tie.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\figw]{figs/fig_laureate_network.pdf}
+\caption{The network among laureates. All 757 laureates are shown, each as one dot, and all 1,221 ties. \emph{Colors:} a dot has the color of the field of the first award. A line has the color of the field if both laureates belong to it, and is magenta if they belong to two fields. \emph{Dot area} increases with the number of laureate partners (1 to 27) and \emph{line width} with the logarithm of the number of shared works (1 to 637); the keys give examples. \emph{Center:} the 557 laureates of the largest component, all of whom can be reached from one another through ties. \emph{Outer ring:} the 169 isolated laureates (hollow dots, with numbers by field) and the 31 laureates in groups of two or three (filled dots). \emph{Position:} the center was laid out so that laureates few steps apart lie close together, and dots were then moved slightly to avoid overlap. Direction, distance from the center and the order on the ring have no meaning. \emph{Names} (gold outlines) mark the five laureates with the most partners and one member of each of the three pairs with the most shared works.}
+\label{fig:network}
+\end{figure}
+
+Table~\ref{tab:null} compares the network with the random networks. The mean clustering coefficient is 0.29, against 0.016 for the same numbers of partners and 0.055 if field and period are also kept. The modularity is 0.74, against 0.50 and 0.64. Laureates with many partners tend to be connected with one another. This also holds when Economics is left out, so it is not caused by that field alone. The mean distance is larger than in the random networks, because many ties are used within local groups. Works with three or more laureates contribute to the clustering, but they make up at most 5.3\% of the joint works. Since the list of pairs does not identify them, their contribution cannot be calculated.
+
+\begin{table}[tbp]
+\tbl{Observed properties and two types of random networks (1,000 each). The first keeps the number of partners of every laureate, the second also the ties between groups defined by field and 20-year period of award. Entries are means with central 95\% ranges. NMI is the normalized mutual information \cite{danon2005} between communities and prize fields.\label{tab:null}}
+{\small\begin{tabular}{@{}lccc@{}}\toprule
+ & & \multicolumn{2}{c}{Random networks that keep}\\ \cmidrule(l){3-4}
+Measure & Observed & partners & partners, field, period\\ \colrule
+Mean clustering coefficient & 0.291 & 0.016 (0.009, 0.024) & 0.055 (0.043, 0.067)\\
+Degree assortativity & 0.225 & $-0.02$ ($-0.07$, 0.03) & 0.09 (0.05, 0.13)\\
+\quad without Economics & 0.178 & $-0.02$ ($-0.08$, 0.05) & $-0.01$ ($-0.06$, 0.05)\\
+Field assortativity $r$ & 0.723 & $-0.00$ ($-0.03$, 0.03) & (preserved)\\
+Modularity $Q$ & 0.740 & 0.505 (0.496, 0.514) & 0.643 (0.631, 0.655)\\
+NMI of communities and fields & 0.352 & 0.024 (0.015, 0.034) & 0.386 (0.341, 0.433)\\
+Largest component & 557 & 581 (572, 586) & 578 (568, 586)\\
+Mean distance & 5.71 & 4.28 (4.23, 4.34) & 4.87 (4.77, 4.97)\\
+Betweenness of top eight (\%) & 86.7 & 51.3 (47.2, 55.7) & 59.7 (50.4, 72.6)\\ \botrule
+\end{tabular}}
+\end{table}
+
+\subsection{Ties within and between fields}\label{subsec:mixing}
+
+Of all ties, 967 (79.2\%) are within fields (Fig.~\ref{fig:mixing}). In random networks with the same numbers of partners the mean share is 24.8\%. The assortativity coefficient is $r=0.72$, and it is close to zero in these networks. The preference for the own field therefore cannot be explained by the numbers of partners.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=.6\figw]{figs/fig_mixing.pdf}
+\caption{Mixing between prize fields. Cells give the number of laureate pairs with at least one joint work, and darker cells mean more ties. The matrix is symmetric, so each cross-field number appears twice.}
+\label{fig:mixing}
+\end{figure}
+
+The fields differ considerably (Table~\ref{tab:fields}). Economics has the highest internal density, more than six times that of any other field, and only 17 ties to other fields. Chemistry has the highest share of ties to other fields (35\%), mainly to Medicine and Physics. A similar intermediate position of Chemistry has been reported for citations to prize-winning papers \cite{szell2018}.
+
+\begin{table}[tbp]
+\tbl{Summary by field of first award. Density is the number of within-field ties divided by the number of possible pairs in the field, including isolated laureates. The cross-field share is the percentage of a field's tie ends that lead to another field.\label{tab:fields}}
+{\small\begin{tabular}{@{}lcccccc@{}}\toprule
+Field & Laureates & Isolated & Within-field & Ties to & Density & Cross-field\\
+ & & (\%) & ties & other fields & & share (\%)\\ \colrule
+Physics & 229 & 25.8 & 235 & 115 & 0.0090 & 19.7\\
+Chemistry & 197 & 22.3 & 192 & 210 & 0.0099 & 35.4\\
+Physiology or Medicine & 232 & 25.4 & 230 & 166 & 0.0086 & 26.5\\
+Economic Sciences & \phantom{1}99 & \phantom{2}7.1 & 310 & \phantom{1}17 & 0.0639 & \phantom{1}2.7\\ \botrule
+\end{tabular}}
+\end{table}
+
+\subsection{Development over time}\label{subsec:growth}
+
+Figure~\ref{fig:growth} shows the network of all laureates honored up to a given year. The share of laureates in the largest component increased from 31\% in 1939 to 74\% in 2025. The share of ties between fields decreased from 44\% to 21\%. The addition of Economics explains part of this decrease, but it had begun earlier. The clustering coefficient changed little.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\figw]{figs/fig_growth.pdf}
+\caption{The network among laureates honored up to the end of each decade. (a) All laureates and those in the largest component, with the percentage in the component. (b) Percentage of ties that cross fields, and mean clustering coefficient.}
+\label{fig:growth}
+\end{figure}
+
+The network combines ties from more than a century, and a path in it may connect laureates who never lived at the same time. This applies to 12\% of the pairs in the largest component. If only ties between laureates honored within 20 years of each other are retained, 924 ties remain and the largest component still contains 468 laureates.
+
+\section{Distribution of Partners and Joint Works}\label{sec:distributions}
+
+\subsection{Number of partners}\label{subsec:degree}
+
+The 588 connected laureates have 4.15 partners on average, with a median of three. The largest numbers are those of Kenneth Arrow (27), David Baltimore and Robert Solow (26 each). A power law is rejected (Table~\ref{tab:fits}). It predicts 265 laureates with one partner, whereas 127 are observed. An exponential distribution with a decay constant of 3.6 partners is consistent with the data (Fig.~\ref{fig:degree}). The network among laureates therefore does not contain the extremely connected nodes that are typical of scale-free networks \cite{barabasi1999}. A likely reason is the limited number of possible partners. A laureate can be connected with at most 756 others, most of whom work in a different field or belong to a different generation.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\figw]{figs/fig_degree.pdf}
+\caption{Distribution of the number of laureate partners among the 588 connected laureates. (a) Number of laureates with $k$ partners. (b) Fraction of laureates with at least $k$ partners, on logarithmic axes. The dashed line in both panels is the exponential distribution fitted to all values by maximum likelihood.}
+\label{fig:degree}
+\end{figure}
+
+\begin{table}[tbp]
+\tbl{Models fitted to all values ($x_{\min}=1$). Parameters with bootstrap standard errors in parentheses, Kolmogorov--Smirnov distance $D$, $p$-value from 10,000 simulated samples, and AIC difference from the best model. A small $p$ rejects the model.\label{tab:fits}}
+{\small\begin{tabular}{@{}llccc@{}}\toprule
+Model & Parameters & $D$ & $p$ & $\Delta$AIC\\ \colrule
+\multicolumn{5}{@{}l}{\emph{Partners per laureate} ($n=588$)}\\
+Power law & $\alpha=1.63$ (0.01) & 0.235 & $<0.001$ & 384.0\\
+Exponential & $\lambda=0.275$ (0.011) & 0.031 & 0.11 & 0.7\\
+Lognormal & $\mu=1.08$ (0.04), $\sigma=0.83$ (0.03) & 0.026 & 0.06 & 8.4\\
+Power law with cutoff & $\alpha=-0.20$ (0.14), $\lambda=0.316$ (0.033) & 0.016 & 0.49 & 0.0\\[3pt]
+\multicolumn{5}{@{}l}{\emph{Shared works per pair} ($n=1{,}221$)}\\
+Power law & $\alpha=1.91$ (0.03) & 0.006 & 0.93 & 0.7\\
+Exponential & $\lambda=0.199$ (0.032) & 0.404 & $<0.001$ & 1988.8\\
+Lognormal & $\mu=-8.7$ (7.0), $\sigma=3.5$ (0.8) & 0.009 & 0.56 & 1.5\\
+Power law with cutoff & $\alpha=1.89$ (0.03), $\lambda=0.001$ (0.001) & 0.007 & 0.82 & 0.0\\ \botrule
+\end{tabular}}
+\end{table}
+
+\subsection{Number of joint works per pair}\label{subsec:pairs}
+
+The number of joint works per pair has a much broader distribution (Fig.~\ref{fig:pairs}). The mean is 5.5 and the median one. Of the 1,221 pairs, 698 (57.2\%) have one joint work, and 18 have 50 or more. The largest values are 637 (Isamu Akasaki and Hiroshi Amano), 419 (Michel Mayor and Didier Queloz) and 351 (Michael Brown and Joseph Goldstein).
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\figw]{figs/fig_pairs.pdf}
+\caption{Distribution of joint works over the 1,221 pairs of laureates. (a) Pairs ranked by their number of joint works. (b) Fraction of pairs with at least $w$ joint works. Both axes are logarithmic. The dashed line in both panels is the same discrete power law, fitted by maximum likelihood with the method of Clauset \emph{et al.}; it is not a regression line through the points. The shaded area contains 95\% of 4,000 samples of the same size drawn from the fitted law. $\hat\alpha$: exponent with 95\% bootstrap interval; $\hat{x}_{\min}$: estimated starting point; $D$: Kolmogorov--Smirnov distance; $p$: goodness of fit from 10,000 simulated samples, where a small value would reject the law.}
+\label{fig:pairs}
+\end{figure}
+
+A power law with exponent $\hat\alpha=1.91$ (95\% interval 1.87 to 1.97) is consistent with the data ($D=0.006$, $p=0.93$). The estimated lower bound is $\hat{x}_{\min}=1$, so the fit includes all pairs. A lognormal distribution fits comparably well ($p=0.63$ in the likelihood-ratio test), and the data do not decide between the two. The exponential distribution is rejected.
+
+The form of the distribution does not identify the process behind it. A common explanation is cumulative advantage \cite{merton1968,price1976}: a pair that has published together often is more likely to do so again. In the process of Simon \cite{simon1955}, new joint works are assigned to existing pairs in proportion to their previous joint works. We simulated this process 10,000 times with the observed numbers of pairs and joint works. It gives a similar share of pairs with one joint work (54.9\%, against 57.2\%), but too few pairs with ten or more (6.7\%, 95\% range 5.5 to 7.9, against 8.7\%) and too large a maximum (median 1,593, range 716 to 2,551, against 637). It also implies that the earliest pairs have the most joint works (rank correlation of $-0.63$ between order of appearance and number of works). The correlation with the earlier award year of the pair, which is only a rough substitute for the start of the collaboration, is weakly positive (0.13). Moreover, the same expected distribution follows without any cumulative advantage if pairs simply differ in their constant probability of continuing. We therefore do not interpret the heavy tail as evidence for cumulative advantage. A direct test would require the dates of all joint works.
+
+\section{Sensitivity to the Definition of a Tie}\label{sec:robustness}
+
+\subsection{Ties with few joint works}\label{subsec:threshold}
+
+The results of the previous sections count every pair with at least one joint work. Figure~\ref{fig:threshold} shows the largest component when only ties with at least $\theta$ joint works are retained. For $\theta=2$ it decreases from 557 to 199 laureates, and for $\theta=3$ to 52.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\figw]{figs/fig_threshold.pdf}
+\caption{The network when a tie requires a minimum number of shared works. (a) Size of the largest component (solid line, with values) and size after shuffling the joint works over all ties (dashed line: median; band: central 95\% of 5,000 shuffles). Dotted line: median when they are shuffled only among ties between the same two fields. (b) Laureates by field in the largest component (left bar, full color) and in the second largest (right bar, pale) for minimum values of 1 to 4. For a minimum of 1 the second component has only three members and is not shown.}
+\label{fig:threshold}
+\end{figure}
+
+Part of this decrease is unavoidable, because 57\% of the ties are removed for $\theta=2$. As a reference we shuffle the numbers of joint works 5,000 times over the ties. This keeps the network and the distribution of joint works, but removes any relation between the two. The largest component then retains 330 laureates (95\% range 295 to 359). The observed value of 199 is clearly smaller. Ties with a single joint work are thus more important for connectivity than an equal number of randomly chosen ties. For $\theta=3$ the difference remains (52, against 162 with a range of 73 to 212). For $\theta\geq4$ the observed values lie within the range of the shuffled networks, and no conclusion is possible.
+
+It would be natural to explain this by the ties between fields, which are weaker than average: 25\% of the ties with one joint work connect different fields, compared with 8\% of the ties with four or more. This explanation is not sufficient. If the joint works are shuffled only among ties between the same two fields, the largest component for $\theta=2$ still has 328 laureates (238 to 356).
+
+A part of the effect depends on very few ties. Economics is connected to the other fields by 17 ties, of which 14 consist of one joint work and three of two. For $\theta=2$ the remaining three do not link its main group, 73 economists and one physicist, to the largest component. Without Economics the largest component decreases from 464 to 199 laureates, against 249 (214 to 277) after shuffling. The effect is smaller but still present in the natural sciences.
+
+The direction of the result agrees with the hypothesis of Granovetter that weak ties connect otherwise separate groups \cite{granovetter1973}, and with observations on mobile-phone networks \cite{onnela2007}. The comparison has limits. A weak tie in this chapter is a pair with a single joint publication, which says little about the personal relation between the two authors and may result from a paper with many authors. For this chapter the main consequence is methodological: the size of the largest component depends strongly on whether a single joint work is accepted as a tie.
+
+\subsection{Stability of betweenness rankings}\label{subsec:brokers}
+
+Betweenness is often used to identify individuals who connect parts of a network \cite{burt2004}. The highest values are those of David Baltimore (18.8\%) and Kenneth Arrow (15.0\%). To examine the reliability of the ranking, we recalculated it under five modified conditions (Fig.~\ref{fig:brokers}). Of the eight highest-ranked laureates, only Baltimore remains among the first ten under all of them. The ranking depends strongly on the definition of a tie and on individual works, and it should not be used to identify particular persons as important for the network.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\figw]{figs/fig_brokers.pdf}
+\caption{Betweenness and the stability of ranks. (a) Betweenness against number of partners for the 557 laureates of the largest component. The eight highest-ranked laureates are named. (b) Rank of the same eight by betweenness in the network analyzed here (``Main network''); with the 67 excluded ties included; when only pairs of laureates with overlapping adult lives are counted; when tied laureates must have been honored within 20 years; and when a tie needs at least two joint works. The last column gives the central 95\% of ranks over 2,000 resamples of the shared works. Shaded cells lie in the top ten. ``Outside'' means that the laureate is not in the largest component of that version.}
+\label{fig:brokers}
+\end{figure}
+
+\section{Prosopography of the Laureates}\label{sec:prosopography}
+
+\subsection{Gender, age and isolation}\label{subsec:profile}
+
+Table~\ref{tab:profile} summarizes the population. Of the 757 laureates, 29 are women (3.8\%), and 19 of these were first honored after 2000. The mean age at the first award was about 50 years before 1940 and 68 years after 2000. The increase is also found when Economics is excluded.
+
+\begin{table}[tbp]
+\tbl{Profile of the 757 laureates by period and field of first award. Isolated laureates have no tie. The mean number of partners includes them.\label{tab:profile}}
+{\begin{tabular}{@{}lccccc@{}}\toprule
+ & Laureates & Women & Mean age & Isolated & Mean number\\
+ & & & at award & (\%) & of partners\\ \colrule
+1901--1920 & \phantom{2}59 & \phantom{1}1 & 50.8 & 69.5 & 0.7\\
+1921--1940 & \phantom{2}68 & \phantom{1}1 & 48.8 & 30.9 & 2.1\\
+1941--1960 & \phantom{2}88 & \phantom{1}1 & 52.3 & 28.4 & 2.4\\
+1961--1980 & 142 & \phantom{1}3 & 57.1 & 25.4 & 3.3\\
+1981--2000 & 155 & \phantom{1}4 & 61.8 & 13.5 & 3.9\\
+2001--2025 & 245 & 19 & 67.6 & 10.2 & 4.0\\[3pt]
+Physics & 229 & \phantom{1}5 & 57.7 & 25.8 & 2.6\\
+Chemistry & 197 & \phantom{1}7 & 59.2 & 22.3 & 3.0\\
+Physiology or Medicine & 232 & 14 & 58.9 & 25.4 & 2.7\\
+Economic Sciences & \phantom{2}99 & \phantom{1}3 & 67.0 & \phantom{1}7.1 & 6.4\\[3pt]
+All & 757 & 29 & 59.7 & 22.3 & 3.2\\ \botrule
+\end{tabular}}
+\end{table}
+
+The share of laureates without a tie to another laureate decreased from 70\% for awards before 1920 to 10\% for awards between 1990 and 2019 (Fig.~\ref{fig:isolation}; Cochran--Armitage test for trend \cite{armitage1955}, $z=-9.3$). Possible reasons are the growth of research teams, the larger number of laureates available as partners, and the better coverage of recent publications. The data do not allow these reasons to be separated.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\figw]{figs/fig_isolation.pdf}
+\caption{Laureates who share no work with another laureate. (a) Percentage isolated by decade of first award, with Wilson 95\% intervals and counts; the 2020s (hatched) are incomplete. (b) Number isolated by field and decade, with field totals in parentheses. (c) Percentage isolated by field with 95\% intervals. The first prize in Economic Sciences was awarded in 1969.}
+\label{fig:isolation}
+\end{figure}
+
+\subsection{Places of study and migration}\label{subsec:places}
+
+Places of study could be determined for 641 laureates, who studied at 233 institutions (Fig.~\ref{fig:education}). Six universities (Harvard, Cambridge, MIT, Columbia, Berkeley and Chicago) account for 29\% of the 992 links between laureates and institutions. Names in languages other than English were matched less often, so continental European universities are probably underrepresented. The concentration is also visible at the time of the award, when 26\% of the laureates honored up to 2016 worked at one of ten institutions. Similar results have been reported for the places of prize-winning research \cite{schlagberger2016,heinze2019,heinze2022}.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=.95\figw]{figs/fig_education.pdf}
+\caption{The 25 institutions at which most laureates studied, by field of first award. Laureates who studied at several institutions are counted at each. Segments of one or two laureates are not labeled.}
+\label{fig:education}
+\end{figure}
+
+Of 749 laureates with known countries, 245 (32.7\%) received the prize in a country other than their country of birth (Fig.~\ref{fig:migration}). The United States was the destination in 137 cases (55.9\%). At least 16 cases reflect changes of borders or names of states rather than migration.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=.95\figw]{figs/fig_migration.pdf}
+\caption{Laureates who received the prize outside their country of birth. (a) All 117 routes, from country of birth to country of first award, on a map in the Equal Earth projection \cite{savric2019}, whose use for comparing continents is encouraged by a United Nations resolution \cite{un2026map}. Line width increases with the number of laureates, arrowheads mark the country of the award, and the curvature is only for legibility. National borders are not shown. (b) The eight largest routes.}
+\label{fig:migration}
+\end{figure}
+
+\subsection{Joint work before and after the prize}\label{subsec:timing}
+
+Of all 1,288 recorded pairs, 874 (67.9\%) had published together before both were laureates. Of the 12,813 author entries of laureates on joint works, 74.1\% are dated up to the year of the laureate's first award. Per 100 person-years, counted from age 25, there are 35 entries before the award and 21 after it. The difference cannot be interpreted as an effect of the prize, because laureates are older after the award. It shows that most of the network was formed before the prize.
+
+\subsection{Characteristics shared by connected laureates}\label{subsec:dyadresults}
+
+Institutions and countries at the time of the award are known for laureates honored up to 2016. We exclude pairs who shared a prize, because the prize often recognized their joint work. Of the remaining 814 ties, 64\% connect laureates who worked in the same country, and 9\% laureates who worked at the same institution. In the stricter random networks of Sec.~\ref{subsec:null} the shares are 50\% and 3\%. Collaboration thus has a geographical component that is not explained by field and period. This is an association. A common location can be the result of a collaboration as well as its cause, and 91\% of the ties connect laureates without a common institution.
+
+\section{Discussion}\label{sec:discussion}
+
+\subsection{Knowledge production as a complex adaptive system}\label{subsec:cas}
+
+The results can be summarized in terms of the concepts used for complex systems. The network has several levels of organization: laureates with their groups of coauthors, clusters of laureates within fields, and one large component that connects the clusters. Clustering and separation by field are much stronger than in random networks with the same numbers of partners. This order arises from individual decisions and not from central planning.
+
+The system is nearly decomposable in the sense of Simon \cite{simon1962}. Interactions within the parts are frequent and repeated, and interactions between the parts are few and mostly occur once. The largest component therefore depends on many ties that rest on a single joint work, more than expected by chance. The separation of fields contributes to this, in particular in Economics, but does not explain it completely.
+
+The two distributions differ in form. The number of partners is approximately exponential, and the number of joint works per pair has a heavy tail. A possible reason is that the number of laureates available as partners is limited, while a collaboration can continue for decades. The heavy tail is compatible with cumulative advantage, but also with lasting differences between pairs, for example between fields or laboratories with different publication rates.
+
+The adaptive aspect of the system is not observed directly. The data show the accumulated result of decisions, not the decisions themselves. To observe adaptation, one would need the dates of all joint works, which would show whether past joint work increases the probability of further joint work.
+
+\subsection{Social composition of the system}\label{subsec:social}
+
+The prosopographic data show that the agents of this system are a selected and relatively homogeneous group. Most laureates are men, a large share studied and worked at a small number of institutions, and connected laureates share field, country and institution more often than expected by chance. This agrees with Zuckerman's description of the scientific elite \cite{zuckerman1977} and with the finding that almost all laureates belong to a single tree of academic descent \cite{tol2024}.
+
+Two-thirds of the connected pairs had worked together before both were laureates. The prize was thus often given to individuals who already belonged to the network. This does not imply that connections increase the chance of receiving a prize. Shared prizes often recognize joint work, and successful scientists may choose each other as partners.
+
+The two approaches complement each other. The comparison with random networks shows which structures are not a consequence of the numbers of partners alone. The prosopographic variables show which common characteristics accompany the ties.
+
+\subsection{Relation to breakthroughs in disciplines and countries}\label{subsec:breakthroughs}
+
+Raghuvanshi \emph{et al.} \cite{raghuvanshi2025} studied the same general question, the unequal distribution of scientific achievement, at a larger scale. They used about 60 million articles in the physical sciences, identified breakthroughs from citations, and ranked countries and subfields by a measure of complexity obtained from the bipartite network that connects them. They found lasting advantages of the United States, Israel and several European countries, together with later gains of emerging countries, among them China, Korea and Singapore.
+
+The two studies are complementary. Their breakthroughs are identified by citations, ours by the decisions of prize committees. Their nodes are countries and subfields, ours are persons. The prizes are also concentrated in few countries, but the leading country has changed. Among the laureates honored up to 1945, 15\% worked in the United States and 28\% in Germany at the time of the award. Among those honored from 2001 to 2016, the shares are 63\% and 3\%. The gains of emerging countries are hardly visible in the prizes up to 2016, which include one laureate working in China and none in Korea or Singapore. This is expected if prizes follow the recognized work after a long delay, but the number of cases is too small for a test.
+
+The network among laureates adds a possible link between the two levels. Connected laureates worked in the same country more often than expected (Sec.~\ref{subsec:dyadresults}), so the concentration of achievement in few countries is accompanied by a concentration of collaboration within them. Whether such ties contribute to the lasting advantage of a country, or result from it, cannot be decided with either data set. A joint analysis could assign the works of the laureates to the subfields of Ref.~\cite{raghuvanshi2025} and examine whether laureate collaborations are more frequent in subfields of high complexity. The comparison has limits, since that study does not include medicine and economics and counts articles rather than persons.
+
+\subsection{Limitations}\label{subsec:limitations}
+
+Joint publication is an incomplete measure of collaboration \cite{katz1997}. It does not record advice or supervision, and works with many authors may connect persons who had little contact. Errors in author matching cannot be excluded, and the error rate has not been measured on a verified sample. The result for Economics is sensitive to such errors, since it depends on only 17 ties.
+
+The list of pairs does not contain the number of authors of each work, so ties could not be weighted by team size. If works with more than ten authors are excluded, the largest component contains 504 laureates instead of 580 (both values including ties with inconsistent dates). Large teams are therefore not the main source of connectivity.
+
+The network is compared with random networks, but not with a control group of scientists who did not receive the prize. The results therefore do not show whether laureates differ from other leading scientists.
+
+\section{Conclusion}\label{sec:conclusion}
+
+We constructed the network of joint publications among 757 Nobel laureates and compared it with random networks. The largest component contains 74\% of the laureates. Clustering and separation by field are far stronger than in random networks with the same numbers of partners. The number of partners is approximately exponentially distributed, whereas the number of joint works per pair is heavy-tailed and consistent with a power law with exponent 1.91. The form of this distribution does not show whether successful collaborations reinforce themselves or whether pairs differ from the beginning.
+
+The connectivity of the network depends on the definition of a tie. If at least two joint works are required, the largest component decreases to 199 laureates, compared with about 330 expected by chance, and Economics is separated from the other fields. Rankings of individual laureates by betweenness are equally sensitive and should not be used to identify important persons. The strong clustering and the separation by field do not depend on such a choice in the same way, since the separation by field increases when weak ties are removed.
+
+The prosopographic data show a predominantly male group that studied and worked at a small number of institutions. Connected laureates worked in the same country more often than their fields and periods explain, and two-thirds of the pairs had published together before both received the prize. The network thus existed to a large extent before the recognition of its members. Three extensions would be useful: an analysis of dated joint works, which would allow a direct test of cumulative advantage, a comparison with a matched group of scientists without a prize, and a connection with the breakthroughs of disciplines and countries.
+
+\section*{Data and code availability}
+
+The code, the list of ties, the table of laureate characteristics and the numerical results are available at \url{https://github.com/anirbanchakraborti/nobel-laureate-network}. The original dataset is available at \url{https://doi.org/10.6084/m9.figshare.26963326}.
+
+\section*{Competing interests}
+
+The authors declare that they have no competing interests.
+
+\section*{Acknowledgement}
+
+The authors thank Priyanshu Raj and Parul Shukla for help in preparing the codes for the GitHub repository. AI usage: We used Claude (Anthropic) and ChatGPT (OpenAI) to assist with writing codes and editing the text. The authors reviewed all output and take full responsibility for the content.
+
+\begin{thebibliography}{10}
+\providecommand{\urlprefix}{}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi:\discretionary{}{}{}#1}\else
+  \providecommand{\doi}{doi:\discretionary{}{}{}\begingroup
+  \urlstyle{rm}\Url}\fi
+
+\bibitem{alstott2014}
+Alstott, J., Bullmore, E., and Plenz, D., powerlaw: a {P}ython package for
+  analysis of heavy-tailed distributions, \emph{PLoS ONE} \textbf{9} (2014)
+  e85777, \doi{10.1371/journal.pone.0085777}.
+
+\bibitem{armitage1955}
+Armitage, P., Tests for linear trends in proportions and frequencies,
+  \emph{Biometrics} \textbf{11} (1955) 375--386, \doi{10.2307/3001775}.
+
+\bibitem{barabasi1999}
+Barab{\'a}si, A.-L. and Albert, R., Emergence of scaling in random networks,
+  \emph{Science} \textbf{286} (1999) 509--512,
+  \doi{10.1126/science.286.5439.509}.
+
+\bibitem{barabasi2002}
+Barab{\'a}si, A.-L., Jeong, H., N{\'e}da, Z., Ravasz, E., Schubert, A., and
+  Vicsek, T., Evolution of the social network of scientific collaborations,
+  \emph{Physica A} \textbf{311} (2002) 590--614,
+  \doi{10.1016/S0378-4371(02)00736-7}.
+
+\bibitem{blondel2008}
+Blondel, V.~D., Guillaume, J.-L., Lambiotte, R., and Lefebvre, E., Fast
+  unfolding of communities in large networks, \emph{J. Stat. Mech.}
+  \textbf{2008} (2008) P10008, \doi{10.1088/1742-5468/2008/10/P10008}.
+
+\bibitem{burt2004}
+Burt, R.~S., Structural holes and good ideas, \emph{Am. J. Sociol.}
+  \textbf{110} (2004) 349--399, \doi{10.1086/421787}.
+
+\bibitem{chan2015change}
+Chan, H.~F., {\"O}nder, A.~S., and Torgler, B., Do {N}obel laureates change
+  their patterns of collaboration following prize reception?,
+  \emph{Scientometrics} \textbf{105} (2015) 2215--2235,
+  \doi{10.1007/s11192-015-1738-8}.
+
+\bibitem{clauset2009}
+Clauset, A., Shalizi, C.~R., and Newman, M. E.~J., Power-law distributions in
+  empirical data, \emph{SIAM Rev.} \textbf{51} (2009) 661--703,
+  \doi{10.1137/070710111}.
+
+\bibitem{danon2005}
+Danon, L., D{\'i}az-Guilera, A., Duch, J., and Arenas, A., Comparing community
+  structure identification, \emph{J. Stat. Mech.} \textbf{2005} (2005) P09008,
+  \doi{10.1088/1742-5468/2005/09/P09008}.
+
+\bibitem{freeman1977}
+Freeman, L.~C., A set of measures of centrality based on betweenness,
+  \emph{Sociometry} \textbf{40} (1977) 35--41, \doi{10.2307/3033543}.
+
+\bibitem{granovetter1973}
+Granovetter, M.~S., The strength of weak ties, \emph{Am. J. Sociol.}
+  \textbf{78} (1973) 1360--1380, \doi{10.1086/225469}.
+
+\bibitem{guimera2005}
+Guimer{\`a}, R., Uzzi, B., Spiro, J., and Amaral, L. A.~N., Team assembly
+  mechanisms determine collaboration network structure and team performance,
+  \emph{Science} \textbf{308} (2005) 697--702, \doi{10.1126/science.1106340}.
+
+\bibitem{heinze2022}
+Heinze, T. and Fuchs, J.~E., National and organizational patterns of {N}obel
+  laureate careers in physiology/medicine, physics, and chemistry,
+  \emph{Scientometrics} \textbf{127} (2022) 7273--7288,
+  \doi{10.1007/s11192-021-04250-0}.
+
+\bibitem{heinze2019}
+Heinze, T., Jappe, A., and Pithan, D., From {N}orth {A}merican hegemony to
+  global competition for scientific leadership? {I}nsights from the {N}obel
+  population, \emph{PLoS ONE} \textbf{14} (2019) e0213916,
+  \doi{10.1371/journal.pone.0213916}.
+
+\bibitem{holland1992}
+Holland, J.~H., Complex adaptive systems, \emph{Daedalus} \textbf{121} (1992)
+  17--30.
+
+\bibitem{janosov2023}
+Janosov, M., Genius cliques: mapping out the {N}obel network, arXiv:2309.15610
+  (2023), \doi{10.48550/arXiv.2309.15610}.
+
+\bibitem{jiang2025dataset}
+Jiang, T., Zhao, Y., Bu, Y., Li, I., Kim, D., Jang, S.~H., and Zhu, Y., A
+  comprehensive dataset for {N}obel laureates in the scientific and economic
+  categories, figshare (2025), \doi{10.6084/m9.figshare.26963326}, dataset,
+  posted 3 December 2025.
+
+\bibitem{katz1997}
+Katz, J.~S. and Martin, B.~R., What is research collaboration?, \emph{Res.
+  Policy} \textbf{26} (1997) 1--18, \doi{10.1016/S0048-7333(96)00917-1}.
+
+\bibitem{li2020elite}
+Li, J., Yin, Y., Fortunato, S., and Wang, D., Scientific elite revisited:
+  patterns of productivity, collaboration, authorship and impact, \emph{J. R.
+  Soc. Interface} \textbf{17} (2020) 20200135, \doi{10.1098/rsif.2020.0135}.
+
+\bibitem{maslov2002}
+Maslov, S. and Sneppen, K., Specificity and stability in topology of protein
+  networks, \emph{Science} \textbf{296} (2002) 910--913,
+  \doi{10.1126/science.1065103}.
+
+\bibitem{merton1968}
+Merton, R.~K., The {M}atthew effect in science, \emph{Science} \textbf{159}
+  (1968) 56--63, \doi{10.1126/science.159.3810.56}.
+
+\bibitem{molina2021}
+Molina, J.~A., I{\~n}iguez, D., Ruiz, G., and Taranc{\'o}n, A., Leaders among
+  the leaders in {E}conomics: a network analysis of the {N}obel {P}rize
+  laureates, \emph{Appl. Econ. Lett.} \textbf{28} (2021) 584--589,
+  \doi{10.1080/13504851.2020.1764478}.
+
+\bibitem{newman2001}
+Newman, M. E.~J., The structure of scientific collaboration networks,
+  \emph{Proc. Natl. Acad. Sci. USA} \textbf{98} (2001) 404--409,
+  \doi{10.1073/pnas.021544898}.
+
+\bibitem{newman2003}
+Newman, M. E.~J., Mixing patterns in networks, \emph{Phys. Rev. E} \textbf{67}
+  (2003) 026126, \doi{10.1103/PhysRevE.67.026126}.
+
+\bibitem{newmangirvan2004}
+Newman, M. E.~J. and Girvan, M., Finding and evaluating community structure in
+  networks, \emph{Phys. Rev. E} \textbf{69} (2004) 026113,
+  \doi{10.1103/PhysRevE.69.026113}.
+
+\bibitem{onnela2007}
+Onnela, J.-P., Saram{\"a}ki, J., Hyv{\"o}nen, J., Szab{\'o}, G., Lazer, D.,
+  Kaski, K., Kert{\'e}sz, J., and Barab{\'a}si, A.-L., Structure and tie
+  strengths in mobile communication networks, \emph{Proc. Natl. Acad. Sci. USA}
+  \textbf{104} (2007) 7332--7336, \doi{10.1073/pnas.0610245104}.
+
+\bibitem{price1976}
+Price, D. d.~S., A general theory of bibliometric and other cumulative
+  advantage processes, \emph{J. Am. Soc. Inf. Sci.} \textbf{27} (1976)
+  292--306, \doi{10.1002/asi.4630270505}.
+
+\bibitem{priem2022}
+Priem, J., Piwowar, H., and Orr, R., {OpenAlex}: {A} fully-open index of
+  scholarly works, authors, venues, institutions, and concepts,
+  arXiv:2205.01833 (2022), \doi{10.48550/arXiv.2205.01833}.
+
+\bibitem{raghuvanshi2025}
+Raghuvanshi, A., Unni, H., Vinayak, and Chakraborti, A., Breakthrough
+  asymmetries across disciplines and countries: a network approach to
+  structural complexity of scientific progress, arXiv:2506.18804 (2025),
+  \doi{10.48550/arXiv.2506.18804}.
+
+\bibitem{tidytuesday2019}
+{R for Data Science Community}, {TidyTuesday}: {N}obel laureate winners, 14
+  {M}ay 2019, \url{https://github.com/rfordatascience/tidytuesday} (2019).
+
+\bibitem{savric2019}
+{\v S}avri{\v c}, B., Patterson, T., and Jenny, B., The {Equal Earth} map
+  projection, \emph{Int. J. Geogr. Inf. Sci.} \textbf{33} (2019) 454--465,
+  \doi{10.1080/13658816.2018.1504949}.
+
+\bibitem{schlagberger2016}
+Schlagberger, E.~M., Bornmann, L., and Bauer, J., At what institutions did
+  {N}obel laureates do their prize-winning work? {A}n analysis of biographical
+  information on {N}obel laureates from 1994 to 2014, \emph{Scientometrics}
+  \textbf{109} (2016) 723--767, \doi{10.1007/s11192-016-2059-2}.
+
+\bibitem{shapin1974}
+Shapin, S. and Thackray, A., Prosopography as a research tool in history of
+  science: the {B}ritish scientific community 1700--1900, \emph{Hist. Sci.}
+  \textbf{12} (1974) 1--28.
+
+\bibitem{simon1955}
+Simon, H.~A., On a class of skew distribution functions, \emph{Biometrika}
+  \textbf{42} (1955) 425--440, \doi{10.1093/biomet/42.3-4.425}.
+
+\bibitem{simon1962}
+Simon, H.~A., The architecture of complexity, \emph{Proc. Am. Philos. Soc.}
+  \textbf{106} (1962) 467--482.
+
+\bibitem{stone1971}
+Stone, L., Prosopography, \emph{Daedalus} \textbf{100} (1971) 46--79.
+
+\bibitem{szell2018}
+Szell, M., Ma, Y., and Sinatra, R., A {N}obel opportunity for
+  interdisciplinarity, \emph{Nat. Phys.} \textbf{14} (2018) 1075--1078,
+  \doi{10.1038/s41567-018-0314-6}.
+
+\bibitem{tol2024}
+Tol, R. S.~J., The {N}obel family, \emph{Scientometrics} \textbf{129} (2024)
+  1329--1346, \doi{10.1007/s11192-024-04936-1}.
+
+\bibitem{un2026map}
+{United Nations General Assembly}, Correct the map: rebalancing global
+  cartographic representation and promoting equitable representation of the
+  world's regions, particularly {A}frica, Resolution A/RES/80/307, adopted 4
+  September 2026 (2026).
+
+\bibitem{vuong1989}
+Vuong, Q.~H., Likelihood ratio tests for model selection and non-nested
+  hypotheses, \emph{Econometrica} \textbf{57} (1989) 307--333,
+  \doi{10.2307/1912557}.
+
+\bibitem{wagner2015}
+Wagner, C.~S., Horlings, E., Whetsell, T.~A., Mattsson, P., and Nordqvist, K.,
+  Do {N}obel laureates create prize-winning networks? {A}n analysis of
+  collaborative research in physiology or medicine, \emph{PLoS ONE} \textbf{10}
+  (2015) e0134164, \doi{10.1371/journal.pone.0134164}.
+
+\bibitem{wagner2005}
+Wagner, C.~S. and Leydesdorff, L., Network structure, self-organization, and
+  the growth of international collaboration in science, \emph{Res. Policy}
+  \textbf{34} (2005) 1608--1618, \doi{10.1016/j.respol.2005.08.002}.
+
+\bibitem{watts1998}
+Watts, D.~J. and Strogatz, S.~H., Collective dynamics of `small-world'
+  networks, \emph{Nature} \textbf{393} (1998) 440--442, \doi{10.1038/30918}.
+
+\bibitem{wuchty2007}
+Wuchty, S., Jones, B.~F., and Uzzi, B., The increasing dominance of teams in
+  production of knowledge, \emph{Science} \textbf{316} (2007) 1036--1039,
+  \doi{10.1126/science.1136099}.
+
+\bibitem{yang2025repeat}
+Yang, A.~J., Guo, J., Shi, Y., Deng, S., and Zhao, S.~X., Repeat collaboration
+  and scientific innovation: evidence from dynamic ego networks of {N}obel
+  laureates, \emph{Humanit. Soc. Sci. Commun.} \textbf{12} (2025) 1620,
+  \doi{10.1057/s41599-025-05887-5}.
+
+\bibitem{zuckerman1967}
+Zuckerman, H., Nobel laureates in science: patterns of productivity,
+  collaboration, and authorship, \emph{Am. Sociol. Rev.} \textbf{32} (1967)
+  391--403, \doi{10.2307/2091086}.
+
+\bibitem{zuckerman1977}
+Zuckerman, H., \emph{Scientific Elite: {N}obel Laureates in the {U}nited
+  {S}tates} (Free Press, New York, 1977).
+
+\end{thebibliography}
+
+\end{document}

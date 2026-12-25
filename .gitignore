@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+figs_600dpi/
+.DS_Store
+.ipynb_checkpoints/
+paper/*.aux
+paper/*.log
+paper/*.out
+raw/
+derived/

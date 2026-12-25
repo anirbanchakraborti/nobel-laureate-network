@@ -1,0 +1,758 @@
+id,name,field,gender,award_year,birth_year,death_year,birth_country,award_institution,award_country,source
+1,Wilhelm Conrad Röntgen,Physics,Male,1901,1845.0,1923.0,Germany,Munich University (Munich),Germany,open list
+2,Hendrik Antoon Lorentz,Physics,Male,1902,1853.0,1928.0,Netherlands,Leiden University (Leiden),Netherlands,open list
+3,Pieter Zeeman,Physics,Male,1902,1865.0,1943.0,Netherlands,Amsterdam University (Amsterdam),Netherlands,open list
+4,Antoine Henri Becquerel,Physics,Male,1903,1852.0,1908.0,France,École Polytechnique (Paris),France,open list
+5,Pierre Curie,Physics,Male,1903,1859.0,1906.0,France,École municipale de physique et de chimie industrielles (Municipal School of Industrial Physics and Chemistry) (Paris),France,open list
+6,"Marie Curie, née Sklodowska",Physics,Female,1903,1867.0,1934.0,Poland,,,open list
+8,Lord Rayleigh (John William Strutt),Physics,Male,1904,1842.0,1919.0,United Kingdom,Royal Institution of Great Britain (London),United Kingdom,open list
+9,Philipp Eduard Anton von Lenard,Physics,Male,1905,1862.0,1947.0,Slovakia,Kiel University (Kiel),Germany,open list
+10,Joseph John Thomson,Physics,Male,1906,1856.0,1940.0,United Kingdom,University of Cambridge (Cambridge),United Kingdom,open list
+11,Albert Abraham Michelson,Physics,Male,1907,1852.0,1931.0,Poland,"University of Chicago (Chicago, IL)",United States of America,open list
+12,Gabriel Lippmann,Physics,Male,1908,1845.0,1921.0,Luxembourg,Sorbonne University (Paris),France,open list
+13,Guglielmo Marconi,Physics,Male,1909,1874.0,1937.0,Italy,Marconi Wireless Telegraph Co. Ltd. (London),United Kingdom,open list
+14,Karl Ferdinand Braun,Physics,Male,1909,1850.0,1918.0,Germany,Strasbourg University (Strasbourg),"then Germany, now France",open list
+15,Johannes Diderik van der Waals,Physics,Male,1910,1837.0,1923.0,Netherlands,Amsterdam University (Amsterdam),Netherlands,open list
+16,Wilhelm Wien,Physics,Male,1911,1864.0,1928.0,Russia,Würzburg University (Würzburg),Germany,open list
+17,Nils Gustaf Dalén,Physics,Male,1912,1869.0,1937.0,Sweden,Swedish Gas-Accumulator Co. (Lidingö-Stockholm),Sweden,open list
+18,Heike Kamerlingh Onnes,Physics,Male,1913,1853.0,1926.0,Netherlands,Leiden University (Leiden),Netherlands,open list
+19,Max von Laue,Physics,Male,1914,1879.0,1960.0,Germany,Frankfurt-on-the-Main University (Frankfurt-on-the-Main),Germany,open list
+20,Sir William Henry Bragg,Physics,Male,1915,1862.0,1942.0,United Kingdom,University College (London),United Kingdom,open list
+21,William Lawrence Bragg,Physics,Male,1915,1890.0,1971.0,Australia,Victoria University (Manchester),United Kingdom,open list
+22,Charles Glover Barkla,Physics,Male,1917,1877.0,1944.0,United Kingdom,Edinburgh University (Edinburgh),United Kingdom,open list
+23,Max Karl Ernst Ludwig Planck,Physics,Male,1918,1858.0,1947.0,Germany,Berlin University (Berlin),Germany,open list
+24,Johannes Stark,Physics,Male,1919,1874.0,1957.0,Germany,Greifswald University (Greifswald),Germany,open list
+25,Charles Edouard Guillaume,Physics,Male,1920,1861.0,1938.0,Switzerland,Bureau International des Poids et Mesures (International Bureau of Weights and Measures) (Sèvres),France,open list
+26,Albert Einstein,Physics,Male,1921,1879.0,1955.0,Germany,Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Physik (Berlin),Germany,open list
+27,Niels Henrik David Bohr,Physics,Male,1922,1885.0,1962.0,Denmark,Copenhagen University (Copenhagen),Denmark,open list
+28,Robert Andrews Millikan,Physics,Male,1923,1868.0,1953.0,United States of America,"California Institute of Technology (Caltech) (Pasadena, CA)",United States of America,open list
+29,Karl Manne Georg Siegbahn,Physics,Male,1924,1886.0,1978.0,Sweden,Uppsala University (Uppsala),Sweden,open list
+30,James Franck,Physics,Male,1925,1882.0,1964.0,Germany,Goettingen University (Göttingen),Germany,open list
+31,Gustav Ludwig Hertz,Physics,Male,1925,1887.0,1975.0,Germany,Halle University (Halle),Germany,open list
+32,Jean Baptiste Perrin,Physics,Male,1926,1870.0,1942.0,France,Sorbonne University (Paris),France,open list
+33,Arthur Holly Compton,Physics,Male,1927,1892.0,1962.0,United States of America,"University of Chicago (Chicago, IL)",United States of America,open list
+34,Charles Thomson Rees Wilson,Physics,Male,1927,1869.0,1959.0,United Kingdom,University of Cambridge (Cambridge),United Kingdom,open list
+35,Owen Willans Richardson,Physics,Male,1928,1879.0,1959.0,United Kingdom,London University (London),United Kingdom,open list
+36,Prince Louis-Victor Pierre Raymond de Broglie,Physics,Male,1929,1892.0,1987.0,France,"Sorbonne University, Institut Henri Poincaré (Paris)",France,open list
+37,Sir Chandrasekhara Venkata Raman,Physics,Male,1930,1888.0,1970.0,India,Calcutta University (Calcutta),India,open list
+38,Werner Karl Heisenberg,Physics,Male,1932,1901.0,1976.0,Germany,Leipzig University (Leipzig),Germany,open list
+39,Erwin Schrödinger,Physics,Male,1933,1887.0,1961.0,Austria,Berlin University (Berlin),Germany,open list
+40,Paul Adrien Maurice Dirac,Physics,Male,1933,1902.0,1984.0,United Kingdom,University of Cambridge (Cambridge),United Kingdom,open list
+41,James Chadwick,Physics,Male,1935,1891.0,1974.0,United Kingdom,Liverpool University (Liverpool),United Kingdom,open list
+42,Victor Franz Hess,Physics,Male,1936,1883.0,1964.0,Austria,Innsbruck University (Innsbruck),Austria,open list
+43,Carl David Anderson,Physics,Male,1936,1905.0,1991.0,United States of America,"California Institute of Technology (Caltech) (Pasadena, CA)",United States of America,open list
+44,Clinton Joseph Davisson,Physics,Male,1937,1881.0,1958.0,United States of America,"Bell Telephone Laboratories (New York, NY)",United States of America,open list
+45,George Paget Thomson,Physics,Male,1937,1892.0,1975.0,United Kingdom,London University (London),United Kingdom,open list
+46,Enrico Fermi,Physics,Male,1938,1901.0,1954.0,Italy,Rome University (Rome),Italy,open list
+47,Ernest Orlando Lawrence,Physics,Male,1939,1901.0,1958.0,United States of America,"University of California (Berkeley, CA)",United States of America,open list
+48,Otto Stern,Physics,Male,1943,1888.0,1969.0,Poland,"Carnegie Institute of Technology (Pittsburgh, PA)",United States of America,open list
+49,Isidor Isaac Rabi,Physics,Male,1944,1898.0,1988.0,Poland,"Columbia University (New York, NY)",United States of America,open list
+50,Wolfgang Pauli,Physics,Male,1945,1900.0,1958.0,Austria,"Princeton University (Princeton, NJ)",United States of America,open list
+51,Percy Williams Bridgman,Physics,Male,1946,1882.0,1961.0,United States of America,"Harvard University (Cambridge, MA)",United States of America,open list
+52,Sir Edward Victor Appleton,Physics,Male,1947,1892.0,1965.0,United Kingdom,Department of Scientific and Industrial Research (London),United Kingdom,open list
+53,Patrick Maynard Stuart Blackett,Physics,Male,1948,1897.0,1974.0,United Kingdom,Victoria University (Manchester),United Kingdom,open list
+54,Hideki Yukawa,Physics,Male,1949,1907.0,1981.0,Japan,"Columbia University (New York, NY)|Kyoto Imperial University (Kyoto)",Japan,open list
+55,Cecil Frank Powell,Physics,Male,1950,1903.0,1969.0,United Kingdom,Bristol University (Bristol),United Kingdom,open list
+56,Sir John Douglas Cockcroft,Physics,Male,1951,1897.0,1967.0,United Kingdom,"Atomic Energy Research Establishment (Harwell, Berkshire)",United Kingdom,open list
+57,Ernest Thomas Sinton Walton,Physics,Male,1951,1903.0,1995.0,Ireland,Trinity College (Dublin),Ireland,open list
+58,Felix Bloch,Physics,Male,1952,1905.0,1983.0,Switzerland,"Stanford University (Stanford, CA)",United States of America,open list
+59,Edward Mills Purcell,Physics,Male,1952,1912.0,1997.0,United States of America,"Harvard University (Cambridge, MA)",United States of America,open list
+60,Frits Zernike,Physics,Male,1953,1888.0,1966.0,Netherlands,Groningen University (Groningen),Netherlands,open list
+61,Max Born,Physics,Male,1954,1882.0,1970.0,Poland,Edinburgh University (Edinburgh),United Kingdom,open list
+62,Walther Bothe,Physics,Male,1954,1891.0,1957.0,Germany,Max-Planck-Institut für medizinische Forschung (Heidelberg)|University of Heidelberg (Heidelberg),Germany,open list
+63,Willis Eugene Lamb,Physics,Male,1955,1913.0,2008.0,United States of America,"Stanford University (Stanford, CA)",United States of America,open list
+64,Polykarp Kusch,Physics,Male,1955,1911.0,1993.0,Germany,"Columbia University (New York, NY)",United States of America,open list
+65,William Bradford Shockley,Physics,Male,1956,1910.0,1989.0,United Kingdom,"Semiconductor Laboratory of Beckman Instruments, Inc. (Mountain View, CA)",United States of America,open list
+66,John Bardeen,Physics,Male,1956,1908.0,1991.0,United States of America,"University of Illinois (Urbana, IL)",United States of America,open list
+67,Walter Houser Brattain,Physics,Male,1956,1902.0,1987.0,China,"Bell Telephone Laboratories (Murray Hill, NJ)",United States of America,open list
+68,Chen Ning Yang,Physics,Male,1957,1922.0,,China,"Institute for Advanced Study (Princeton, NJ)",United States of America,open list
+69,Tsung-Dao (T.D.) Lee,Physics,Male,1957,1926.0,,China,"Columbia University (New York, NY)",United States of America,open list
+70,Pavel Alekseyevich Cherenkov,Physics,Male,1958,1904.0,1990.0,Russia,P.N. Lebedev Physical Institute (Moscow),Russia,open list
+71,Igor Yevgenyevich Tamm,Physics,Male,1958,1895.0,1971.0,Russia,P.N. Lebedev Physical Institute (Moscow)|University of Moscow (Moscow),Russia,open list
+72,Emilio Gino Segrè,Physics,Male,1959,1905.0,1989.0,Italy,"University of California (Berkeley, CA)",United States of America,open list
+73,Owen Chamberlain,Physics,Male,1959,1920.0,2006.0,United States of America,"University of California (Berkeley, CA)",United States of America,open list
+74,Donald Arthur Glaser,Physics,Male,1960,1926.0,2013.0,United States of America,"University of California (Berkeley, CA)",United States of America,open list
+75,Robert Hofstadter,Physics,Male,1961,1915.0,1990.0,United States of America,"Stanford University (Stanford, CA)",United States of America,open list
+76,Rudolf Ludwig Mössbauer,Physics,Male,1961,1929.0,2011.0,Germany,"California Institute of Technology (Caltech) (Pasadena, CA)|Technical University (Munich)",Germany,open list
+77,Lev Davidovich Landau,Physics,Male,1962,1908.0,1968.0,Azerbaijan,Academy of Sciences (Moscow),Russia,open list
+78,Eugene Paul Wigner,Physics,Male,1963,1902.0,1995.0,Hungary,"Princeton University (Princeton, NJ)",United States of America,open list
+79,Maria Goeppert Mayer,Physics,Female,1963,1906.0,1972.0,Poland,"University of California (San Diego, CA)",United States of America,open list
+80,J. Hans D. Jensen,Physics,Male,1963,1907.0,1973.0,Germany,University of Heidelberg (Heidelberg),Germany,open list
+81,Charles Hard Townes,Physics,Male,1964,1915.0,2015.0,United States of America,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+82,Nicolay Gennadiyevich Basov,Physics,Male,1964,1922.0,2001.0,Russia,P.N. Lebedev Physical Institute (Moscow),Russia,open list
+83,Aleksandr Mikhailovich Prokhorov,Physics,Male,1964,1916.0,2002.0,Australia,P.N. Lebedev Physical Institute (Moscow),Russia,open list
+84,Sin-Itiro Tomonaga,Physics,Male,1965,1906.0,1979.0,Japan,Tokyo University of Education (Tokyo),Japan,open list
+85,Julian Schwinger,Physics,Male,1965,1918.0,1994.0,United States of America,"Harvard University (Cambridge, MA)",United States of America,open list
+86,Richard P. Feynman,Physics,Male,1965,1918.0,1988.0,United States of America,"California Institute of Technology (Caltech) (Pasadena, CA)",United States of America,open list
+87,Alfred Kastler,Physics,Male,1966,1902.0,1984.0,France,École Normale Supérieure (Paris),France,open list
+88,Hans Albrecht Bethe,Physics,Male,1967,1906.0,2005.0,France,"Cornell University (Ithaca, NY)",United States of America,open list
+89,Luis Walter Alvarez,Physics,Male,1968,1911.0,1988.0,United States of America,"University of California (Berkeley, CA)",United States of America,open list
+90,Murray Gell-Mann,Physics,Male,1969,1929.0,,United States of America,"California Institute of Technology (Caltech) (Pasadena, CA)",United States of America,open list
+91,Hannes Olof Gösta Alfvén,Physics,Male,1970,1908.0,1995.0,Sweden,Royal Institute of Technology (Stockholm),Sweden,open list
+92,Louis Eugène Félix Néel,Physics,Male,1970,1904.0,2000.0,France,University of Grenoble (Grenoble),France,open list
+93,Dennis Gabor,Physics,Male,1971,1900.0,1979.0,Hungary,Imperial College (London),United Kingdom,open list
+95,Leon Neil Cooper,Physics,Male,1972,1930.0,,United States of America,"Brown University (Providence, RI)",United States of America,open list
+96,John Robert Schrieffer,Physics,Male,1972,1931.0,,United States of America,"University of Pennsylvania (Philadelphia, PA)",United States of America,open list
+97,Leo Esaki,Physics,Male,1973,1925.0,,Japan,"IBM Thomas J. Watson Research Center (Yorktown Heights, NY)",United States of America,open list
+98,Ivar Giaever,Physics,Male,1973,1929.0,,Norway,"General Electric Company (Schenectady, NY)",United States of America,open list
+99,Brian David Josephson,Physics,Male,1973,1940.0,,United Kingdom,University of Cambridge (Cambridge),United Kingdom,open list
+100,Sir Martin Ryle,Physics,Male,1974,1918.0,1984.0,United Kingdom,University of Cambridge (Cambridge),United Kingdom,open list
+101,Antony Hewish,Physics,Male,1974,1924.0,,United Kingdom,University of Cambridge (Cambridge),United Kingdom,open list
+102,Aage Niels Bohr,Physics,Male,1975,1922.0,2009.0,Denmark,Niels Bohr Institute (Copenhagen),Denmark,open list
+103,Ben Roy Mottelson,Physics,Male,1975,1926.0,,United States of America,Nordita (Copenhagen),Denmark,open list
+104,Leo James Rainwater,Physics,Male,1975,1917.0,1986.0,United States of America,"Columbia University (New York, NY)",United States of America,open list
+105,Burton Richter,Physics,Male,1976,1931.0,,United States of America,"Stanford Linear Accelerator Center (Stanford, CA)",United States of America,open list
+106,Samuel Chao Chung Ting,Physics,Male,1976,1936.0,,United States of America,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+107,Philip Warren Anderson,Physics,Male,1977,1923.0,,United States of America,"Bell Telephone Laboratories (Murray Hill, NJ)",United States of America,open list
+108,Sir Nevill Francis Mott,Physics,Male,1977,1905.0,1996.0,United Kingdom,University of Cambridge (Cambridge),United Kingdom,open list
+109,John Hasbrouck van Vleck,Physics,Male,1977,1899.0,1980.0,United States of America,"Harvard University (Cambridge, MA)",United States of America,open list
+110,Pyotr Leonidovich Kapitsa,Physics,Male,1978,1894.0,1984.0,Russia,Academy of Sciences (Moscow),Russia,open list
+111,Arno Allan Penzias,Physics,Male,1978,1933.0,,Germany,"Bell Laboratories (Holmdel, NJ)",United States of America,open list
+112,Robert Woodrow Wilson,Physics,Male,1978,1936.0,,United States of America,"Bell Laboratories (Holmdel, NJ)",United States of America,open list
+113,Sheldon Lee Glashow,Physics,Male,1979,1932.0,,United States of America,"Harvard University, Lyman Laboratory (Cambridge, MA)",United States of America,open list
+114,Abdus Salam,Physics,Male,1979,1926.0,1996.0,Pakistan,Imperial College (London)|International Centre for Theoretical Physics (Trieste),Italy,open list
+115,Steven Weinberg,Physics,Male,1979,1933.0,,United States of America,"Harvard University (Cambridge, MA)",United States of America,open list
+116,James Watson Cronin,Physics,Male,1980,1931.0,2016.0,United States of America,"University of Chicago (Chicago, IL)",United States of America,open list
+117,Val Logsdon Fitch,Physics,Male,1980,1923.0,2015.0,United States of America,"Princeton University (Princeton, NJ)",United States of America,open list
+118,Nicolaas Bloembergen,Physics,Male,1981,1920.0,,Netherlands,"Harvard University (Cambridge, MA)",United States of America,open list
+119,Arthur Leonard Schawlow,Physics,Male,1981,1921.0,1999.0,United States of America,"Stanford University (Stanford, CA)",United States of America,open list
+120,Kai M. Siegbahn,Physics,Male,1981,1918.0,2007.0,Sweden,Uppsala University (Uppsala),Sweden,open list
+121,Kenneth G. Wilson,Physics,Male,1982,1936.0,2013.0,United States of America,"Cornell University (Ithaca, NY)",United States of America,open list
+122,Subramanyan Chandrasekhar,Physics,Male,1983,1910.0,1995.0,Pakistan,"University of Chicago (Chicago, IL)",United States of America,open list
+123,William Alfred Fowler,Physics,Male,1983,1911.0,1995.0,United States of America,"California Institute of Technology (Caltech) (Pasadena, CA)",United States of America,open list
+124,Carlo Rubbia,Physics,Male,1984,1934.0,,Italy,CERN (Geneva),Switzerland,open list
+125,Simon van der Meer,Physics,Male,1984,1925.0,2011.0,Netherlands,CERN (Geneva),Switzerland,open list
+126,Klaus von Klitzing,Physics,Male,1985,1943.0,,Poland,Max-Planck-Institut für Festkörperforschung (Stuttgart),Germany,open list
+127,Ernst Ruska,Physics,Male,1986,1906.0,1988.0,Germany,Fritz-Haber-Institut der Max-Planck-Gesellschaft (Berlin),Germany,open list
+128,Gerd Binnig,Physics,Male,1986,1947.0,,Germany,IBM Zurich Research Laboratory (Rüschlikon),Switzerland,open list
+129,Heinrich Rohrer,Physics,Male,1986,1933.0,2013.0,Switzerland,IBM Zurich Research Laboratory (Rüschlikon),Switzerland,open list
+130,J. Georg Bednorz,Physics,Male,1987,1950.0,,Germany,IBM Zurich Research Laboratory (Rüschlikon),Switzerland,open list
+131,K. Alexander Müller,Physics,Male,1987,1927.0,,Switzerland,IBM Zurich Research Laboratory (Rüschlikon),Switzerland,open list
+132,Leon M. Lederman,Physics,Male,1988,1922.0,,United States of America,"Fermi National Accelerator Laboratory (Batavia, IL)",United States of America,open list
+133,Melvin Schwartz,Physics,Male,1988,1932.0,2006.0,United States of America,"Digital Pathways, Inc. (Mountain View, CA)",United States of America,open list
+134,Jack Steinberger,Physics,Male,1988,1921.0,,Germany,CERN (Geneva),Switzerland,open list
+135,Norman F. Ramsey,Physics,Male,1989,1915.0,2011.0,United States of America,"Harvard University (Cambridge, MA)",United States of America,open list
+136,Hans G. Dehmelt,Physics,Male,1989,1922.0,,Germany,"University of Washington (Seattle, WA)",United States of America,open list
+137,Wolfgang Paul,Physics,Male,1989,1913.0,1993.0,Germany,University of Bonn (Bonn),Germany,open list
+138,Jerome I. Friedman,Physics,Male,1990,1930.0,,United States of America,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+139,Henry W. Kendall,Physics,Male,1990,1926.0,1999.0,United States of America,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+140,Richard E. Taylor,Physics,Male,1990,1929.0,,Canada,"Stanford University (Stanford, CA)",United States of America,open list
+141,Pierre-Gilles de Gennes,Physics,Male,1991,1932.0,2007.0,France,Collège de France (Paris),France,open list
+142,Georges Charpak,Physics,Male,1992,1924.0,2010.0,Poland,CERN (Geneva)|École Supérieure de Physique et Chimie (Paris),France,open list
+143,Russell A. Hulse,Physics,Male,1993,1950.0,,United States of America,"Princeton University (Princeton, NJ)",United States of America,open list
+144,Joseph H. Taylor Jr.,Physics,Male,1993,1941.0,,United States of America,"Princeton University (Princeton, NJ)",United States of America,open list
+145,Bertram N. Brockhouse,Physics,Male,1994,1918.0,2003.0,Canada,"McMaster University (Hamilton, Ontario)",Canada,open list
+146,Clifford G. Shull,Physics,Male,1994,1915.0,2001.0,United States of America,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+147,Martin L. Perl,Physics,Male,1995,1927.0,2014.0,United States of America,"Stanford University (Stanford, CA)",United States of America,open list
+148,Frederick Reines,Physics,Male,1995,1918.0,1998.0,United States of America,"University of California (Irvine, CA)",United States of America,open list
+149,David M. Lee,Physics,Male,1996,1931.0,,United States of America,"Cornell University (Ithaca, NY)",United States of America,open list
+150,Douglas D. Osheroff,Physics,Male,1996,1945.0,,United States of America,"Stanford University (Stanford, CA)",United States of America,open list
+151,Robert C. Richardson,Physics,Male,1996,1937.0,2013.0,United States of America,"Cornell University (Ithaca, NY)",United States of America,open list
+152,Steven Chu,Physics,Male,1997,1948.0,,United States of America,"Stanford University (Stanford, CA)",United States of America,open list
+153,Claude Cohen-Tannoudji,Physics,Male,1997,1933.0,,Algeria,Collège de France (Paris)|École Normale Supérieure (Paris),France,open list
+154,William D. Phillips,Physics,Male,1997,1948.0,,United States of America,"National Institute of Standards and Technology (Gaithersburg, MD)",United States of America,open list
+155,Robert B. Laughlin,Physics,Male,1998,1950.0,,United States of America,"Stanford University (Stanford, CA)",United States of America,open list
+156,Horst L. Störmer,Physics,Male,1998,1949.0,,Germany,"Columbia University (New York, NY)",United States of America,open list
+157,Daniel C. Tsui,Physics,Male,1998,1939.0,,China,"Princeton University (Princeton, NJ)",United States of America,open list
+158,Gerardus 't Hooft,Physics,Male,1999,1946.0,,Netherlands,Utrecht University (Utrecht),Netherlands,open list
+159,Martinus J.G. Veltman,Physics,Male,1999,1931.0,,Netherlands,,Netherlands,open list
+160,Jacobus Henricus van 't Hoff,Chemistry,Male,1901,1852.0,1911.0,Netherlands,Berlin University (Berlin),Germany,open list
+161,Hermann Emil Fischer,Chemistry,Male,1902,1852.0,1919.0,Germany,Berlin University (Berlin),Germany,open list
+162,Svante August Arrhenius,Chemistry,Male,1903,1859.0,1927.0,Sweden,Stockholm University (Stockholm),Sweden,open list
+163,Sir William Ramsay,Chemistry,Male,1904,1852.0,1916.0,United Kingdom,University College (London),United Kingdom,open list
+164,Johann Friedrich Wilhelm Adolf von Baeyer,Chemistry,Male,1905,1835.0,1917.0,Germany,Munich University (Munich),Germany,open list
+165,Henri Moissan,Chemistry,Male,1906,1852.0,1907.0,France,Sorbonne University (Paris),France,open list
+166,Eduard Buchner,Chemistry,Male,1907,1860.0,1917.0,Germany,Landwirtschaftliche Hochschule (Agricultural College) (Berlin),Germany,open list
+167,Ernest Rutherford,Chemistry,Male,1908,1871.0,1937.0,New Zealand,Victoria University (Manchester),United Kingdom,open list
+168,Wilhelm Ostwald,Chemistry,Male,1909,1853.0,1932.0,Latvia,Leipzig University (Leipzig),Germany,open list
+169,Otto Wallach,Chemistry,Male,1910,1847.0,1931.0,Russia,Goettingen University (Göttingen),Germany,open list
+172,Victor Grignard,Chemistry,Male,1912,1871.0,1935.0,France,Nancy University (Nancy),France,open list
+173,Paul Sabatier,Chemistry,Male,1912,1854.0,1941.0,France,Toulouse University (Toulouse),France,open list
+174,Alfred Werner,Chemistry,Male,1913,1866.0,1919.0,France,University of Zurich (Zurich),Switzerland,open list
+175,Theodore William Richards,Chemistry,Male,1914,1868.0,1928.0,United States of America,"Harvard University (Cambridge, MA)",United States of America,open list
+176,Richard Martin Willstätter,Chemistry,Male,1915,1872.0,1942.0,Germany,Munich University (Munich),Germany,open list
+177,Fritz Haber,Chemistry,Male,1918,1868.0,1934.0,Poland,Kaiser-Wilhelm-Institut (now Fritz-Haber-Institut) für physikalische Chemie und Electrochemie (Berlin-Dahlem),Germany,open list
+178,Walther Hermann Nernst,Chemistry,Male,1920,1864.0,1941.0,Germany,Berlin University (Berlin),Germany,open list
+179,Frederick Soddy,Chemistry,Male,1921,1877.0,1956.0,United Kingdom,University of Oxford (Oxford),United Kingdom,open list
+180,Francis William Aston,Chemistry,Male,1922,1877.0,1945.0,United Kingdom,University of Cambridge (Cambridge),United Kingdom,open list
+181,Fritz Pregl,Chemistry,Male,1923,1869.0,1930.0,Slovenia,Graz University (Graz),Austria,open list
+182,Richard Adolf Zsigmondy,Chemistry,Male,1925,1865.0,1929.0,Austria,Goettingen University (Göttingen),Germany,open list
+183,The (Theodor) Svedberg,Chemistry,Male,1926,1884.0,1971.0,Sweden,Uppsala University (Uppsala),Sweden,open list
+184,Heinrich Otto Wieland,Chemistry,Male,1927,1877.0,1957.0,Germany,Munich University (Munich),Germany,open list
+185,Adolf Otto Reinhold Windaus,Chemistry,Male,1928,1876.0,1959.0,Germany,Goettingen University (Göttingen),Germany,open list
+186,Arthur Harden,Chemistry,Male,1929,1865.0,1940.0,United Kingdom,London University (London),United Kingdom,open list
+187,Hans Karl August Simon von Euler-Chelpin,Chemistry,Male,1929,1873.0,1964.0,Germany,Stockholm University (Stockholm),Sweden,open list
+188,Hans Fischer,Chemistry,Male,1930,1881.0,1945.0,Germany,Technische Hochschule (Institute of Technology) (Munich),Germany,open list
+189,Carl Bosch,Chemistry,Male,1931,1874.0,1940.0,Germany,I.G. Farbenindustrie A.G. (Heidelberg)|University of Heidelberg (Heidelberg),Germany,open list
+190,Friedrich Bergius,Chemistry,Male,1931,1884.0,1949.0,Poland,I.G. Farbenindustrie A.G. (Mannheim-Rheinau)|University of Heidelberg (Heidelberg),Germany,open list
+191,Irving Langmuir,Chemistry,Male,1932,1881.0,1957.0,United States of America,"General Electric Company (Schenectady, NY)",United States of America,open list
+192,Harold Clayton Urey,Chemistry,Male,1934,1893.0,1981.0,United States of America,"Columbia University (New York, NY)",United States of America,open list
+193,Frédéric Joliot,Chemistry,Male,1935,1900.0,1958.0,France,Institut du Radium (Paris),France,open list
+194,Irène Joliot-Curie,Chemistry,Female,1935,1897.0,1956.0,France,Institut du Radium (Paris),France,open list
+195,Petrus (Peter) Josephus Wilhelmus Debye,Chemistry,Male,1936,1884.0,1966.0,Netherlands,Berlin University (Berlin)|Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Physik (Berlin),Germany,open list
+196,Walter Norman Haworth,Chemistry,Male,1937,1883.0,1950.0,United Kingdom,Birmingham University (Birmingham),United Kingdom,open list
+197,Paul Karrer,Chemistry,Male,1937,1889.0,1971.0,Russia,University of Zurich (Zurich),Switzerland,open list
+198,Richard Kuhn,Chemistry,Male,1938,1900.0,1967.0,Austria,Kaiser-Wilhelm-Institut (now Max-Planck Institut) für Medizinische Forschung (Heidelberg)|University of Heidelberg (Heidelberg),Germany,open list
+199,Adolf Friedrich Johann Butenandt,Chemistry,Male,1939,1903.0,1995.0,Germany,Berlin University (Berlin)|Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Biochemie (Berlin-Dahlem),Germany,open list
+200,Leopold Ruzicka,Chemistry,Male,1939,1887.0,1976.0,Croatia,Eidgenössische Technische Hochschule (Swiss Federal Institute of Technology) (Zurich),Switzerland,open list
+201,George de Hevesy,Chemistry,Male,1943,1885.0,1966.0,Hungary,Stockholm University (Stockholm),Sweden,open list
+202,Otto Hahn,Chemistry,Male,1944,1879.0,1968.0,Germany,Kaiser-Wilhelm-Institut (now Max-Planck Institut) für Chemie (Berlin-Dahlem),Germany,open list
+203,Artturi Ilmari Virtanen,Chemistry,Male,1945,1895.0,1973.0,Finland,University of Helsinki (Helsinki),Finland,open list
+204,James Batcheller Sumner,Chemistry,Male,1946,1887.0,1955.0,United States of America,"Cornell University (Ithaca, NY)",United States of America,open list
+205,John Howard Northrop,Chemistry,Male,1946,1891.0,1987.0,United States of America,"Rockefeller Institute for Medical Research (Princeton, NJ)",United States of America,open list
+206,Wendell Meredith Stanley,Chemistry,Male,1946,1904.0,1971.0,United States of America,"Rockefeller Institute for Medical Research (Princeton, NJ)",United States of America,open list
+207,Sir Robert Robinson,Chemistry,Male,1947,1886.0,1975.0,United Kingdom,University of Oxford (Oxford),United Kingdom,open list
+208,Arne Wilhelm Kaurin Tiselius,Chemistry,Male,1948,1902.0,1971.0,Sweden,Uppsala University (Uppsala),Sweden,open list
+209,William Francis Giauque,Chemistry,Male,1949,1895.0,1982.0,Canada,"University of California (Berkeley, CA)",United States of America,open list
+210,Otto Paul Hermann Diels,Chemistry,Male,1950,1876.0,1954.0,Germany,Kiel University (Kiel),Germany,open list
+211,Kurt Alder,Chemistry,Male,1950,1902.0,1958.0,Poland,Cologne University (Cologne),Germany,open list
+212,Edwin Mattison McMillan,Chemistry,Male,1951,1907.0,1991.0,United States of America,"University of California (Berkeley, CA)",United States of America,open list
+213,Glenn Theodore Seaborg,Chemistry,Male,1951,1912.0,1999.0,United States of America,"University of California (Berkeley, CA)",United States of America,open list
+214,Archer John Porter Martin,Chemistry,Male,1952,1910.0,2002.0,United Kingdom,National Institute for Medical Research (London),United Kingdom,open list
+215,Richard Laurence Millington Synge,Chemistry,Male,1952,1914.0,1994.0,United Kingdom,Rowett Research Institute (Bucksburn (Scotland)),United Kingdom,open list
+216,Hermann Staudinger,Chemistry,Male,1953,1881.0,1965.0,Germany,"Staatliches Institut für makromolekulare Chemie (State Research Institute for Macromolecular Chemistry), Freiburg (Breisgau)|University of Freiburg (Breisgau)",Germany,open list
+217,Linus Carl Pauling,Chemistry,Male,1954,1901.0,1994.0,United States of America,"California Institute of Technology (Caltech) (Pasadena, CA)",United States of America,open list
+218,Vincent du Vigneaud,Chemistry,Male,1955,1901.0,1978.0,United States of America,"Cornell University (Ithaca, NY)",United States of America,open list
+219,Sir Cyril Norman Hinshelwood,Chemistry,Male,1956,1897.0,1967.0,United Kingdom,University of Oxford (Oxford),United Kingdom,open list
+220,Nikolay Nikolaevich Semenov,Chemistry,Male,1956,1896.0,1986.0,Russia,Institute for Chemical Physics of the Academy of Sciences of the USSR (Moscow),Russia,open list
+221,Lord (Alexander R.) Todd,Chemistry,Male,1957,1907.0,1997.0,United Kingdom,University of Cambridge (Cambridge),United Kingdom,open list
+222,Frederick Sanger,Chemistry,Male,1958,1918.0,2013.0,United Kingdom,University of Cambridge (Cambridge),United Kingdom,open list
+223,Jaroslav Heyrovsky,Chemistry,Male,1959,1890.0,1967.0,Czech Republic,Polarographic Institute of the Czechoslovak Academy of Science (Prague),Czech Republic,open list
+224,Willard Frank Libby,Chemistry,Male,1960,1908.0,1980.0,United States of America,"University of California (Los Angeles, CA)",United States of America,open list
+225,Melvin Calvin,Chemistry,Male,1961,1911.0,1997.0,United States of America,"University of California (Berkeley, CA)",United States of America,open list
+226,Max Ferdinand Perutz,Chemistry,Male,1962,1914.0,2002.0,Austria,MRC Laboratory of Molecular Biology (Cambridge),United Kingdom,open list
+227,John Cowdery Kendrew,Chemistry,Male,1962,1917.0,1997.0,United Kingdom,MRC Laboratory of Molecular Biology (Cambridge),United Kingdom,open list
+228,Karl Ziegler,Chemistry,Male,1963,1898.0,1973.0,Germany,Max-Planck-Institut für Kohlenforschung (Max-Planck-Institute for Carbon Research) (Mülheim/Ruhr),Germany,open list
+229,Giulio Natta,Chemistry,Male,1963,1903.0,1979.0,Italy,Institute of Technology (Milan),Italy,open list
+230,Dorothy Crowfoot Hodgkin,Chemistry,Female,1964,1910.0,1994.0,Egypt,"University of Oxford, Royal Society (Oxford)",United Kingdom,open list
+231,Robert Burns Woodward,Chemistry,Male,1965,1917.0,1979.0,United States of America,"Harvard University (Cambridge, MA)",United States of America,open list
+232,Robert S. Mulliken,Chemistry,Male,1966,1896.0,1986.0,United States of America,"University of Chicago (Chicago, IL)",United States of America,open list
+233,Manfred Eigen,Chemistry,Male,1967,1927.0,,Germany,Max-Planck-Institut für Physikalische Chemie (Göttingen),Germany,open list
+234,Ronald George Wreyford Norrish,Chemistry,Male,1967,1897.0,1978.0,United Kingdom,Institute of Physical Chemistry (Cambridge),United Kingdom,open list
+235,George Porter,Chemistry,Male,1967,1920.0,2002.0,United Kingdom,Royal Institution of Great Britain (London),United Kingdom,open list
+236,Lars Onsager,Chemistry,Male,1968,1903.0,1976.0,Norway,"Yale University (New Haven, CT)",United States of America,open list
+237,Derek H. R. Barton,Chemistry,Male,1969,1918.0,1998.0,United Kingdom,Imperial College (London),United Kingdom,open list
+238,Odd Hassel,Chemistry,Male,1969,1897.0,1981.0,Norway,University of Oslo (Oslo),Norway,open list
+239,Luis F. Leloir,Chemistry,Male,1970,1906.0,1987.0,France,Institute for Biochemical Research (Buenos Aires),Argentina,open list
+240,Gerhard Herzberg,Chemistry,Male,1971,1904.0,1999.0,Germany,National Research Council of Canada (Ottawa),Canada,open list
+241,Christian B. Anfinsen,Chemistry,Male,1972,1916.0,1995.0,United States of America,"National Institutes of Health (Bethesda, MD)",United States of America,open list
+242,Stanford Moore,Chemistry,Male,1972,1913.0,1982.0,United States of America,"Rockefeller University (New York, NY)",United States of America,open list
+243,William H. Stein,Chemistry,Male,1972,1911.0,1980.0,United States of America,"Rockefeller University (New York, NY)",United States of America,open list
+244,Ernst Otto Fischer,Chemistry,Male,1973,1918.0,2007.0,Germany,Technical University (Munich),Germany,open list
+245,Geoffrey Wilkinson,Chemistry,Male,1973,1921.0,1996.0,United Kingdom,Imperial College (London),United Kingdom,open list
+246,Paul J. Flory,Chemistry,Male,1974,1910.0,1985.0,United States of America,"Stanford University (Stanford, CA)",United States of America,open list
+247,John Warcup Cornforth,Chemistry,Male,1975,1917.0,2013.0,Australia,University of Sussex (Brighton),United Kingdom,open list
+248,Vladimir Prelog,Chemistry,Male,1975,1906.0,1998.0,Bosnia and Herzegovina,Eidgenössische Technische Hochschule (Swiss Federal Institute of Technology) (Zurich),Switzerland,open list
+249,William N. Lipscomb,Chemistry,Male,1976,1919.0,2011.0,United States of America,"Harvard University (Cambridge, MA)",United States of America,open list
+250,Ilya Prigogine,Chemistry,Male,1977,1917.0,2003.0,Russia,"University of Texas (Austin, TX)|Université Libre de Bruxelles (Brussels)",Belgium,open list
+251,Peter D. Mitchell,Chemistry,Male,1978,1920.0,1992.0,United Kingdom,Glynn Research Laboratories (Bodmin),United Kingdom,open list
+252,Herbert C. Brown,Chemistry,Male,1979,1912.0,2004.0,United Kingdom,"Purdue University (West Lafayette, IN)",United States of America,open list
+253,Georg Wittig,Chemistry,Male,1979,1897.0,1987.0,Germany,University of Heidelberg (Heidelberg),Germany,open list
+254,Paul Berg,Chemistry,Male,1980,1926.0,,United States of America,"Stanford University (Stanford, CA)",United States of America,open list
+255,Walter Gilbert,Chemistry,Male,1980,1932.0,,United States of America,"Harvard University, Biological Laboratories (Cambridge, MA)",United States of America,open list
+257,Kenichi Fukui,Chemistry,Male,1981,1918.0,1998.0,Japan,Kyoto University (Kyoto),Japan,open list
+258,Roald Hoffmann,Chemistry,Male,1981,1937.0,,Ukraine,"Cornell University (Ithaca, NY)",United States of America,open list
+259,Aaron Klug,Chemistry,Male,1982,1926.0,,Lithuania,MRC Laboratory of Molecular Biology (Cambridge),United Kingdom,open list
+260,Henry Taube,Chemistry,Male,1983,1915.0,2005.0,Canada,"Stanford University (Stanford, CA)",United States of America,open list
+261,Robert Bruce Merrifield,Chemistry,Male,1984,1921.0,2006.0,United States of America,"Rockefeller University (New York, NY)",United States of America,open list
+262,Herbert A. Hauptman,Chemistry,Male,1985,1917.0,2011.0,United States of America,"The Medical Foundation of Buffalo (Buffalo, NY)",United States of America,open list
+263,Jerome Karle,Chemistry,Male,1985,1918.0,2013.0,United States of America,"US Naval Research Laboratory (Washington, DC)",United States of America,open list
+264,Dudley R. Herschbach,Chemistry,Male,1986,1932.0,,United States of America,"Harvard University (Cambridge, MA)",United States of America,open list
+265,Yuan T. Lee,Chemistry,Male,1986,1936.0,,Taiwan,"University of California (Berkeley, CA)",United States of America,open list
+266,John C. Polanyi,Chemistry,Male,1986,1929.0,,Germany,University of Toronto (Toronto),Canada,open list
+267,Donald J. Cram,Chemistry,Male,1987,1919.0,2001.0,United States of America,"University of California (Los Angeles, CA)",United States of America,open list
+268,Jean-Marie Lehn,Chemistry,Male,1987,1939.0,,France,Collège de France (Paris)|Université Louis Pasteur (Strasbourg),France,open list
+269,Charles J. Pedersen,Chemistry,Male,1987,1904.0,1989.0,South Korea,"Du Pont (Wilmington, DE)",United States of America,open list
+270,Johann Deisenhofer,Chemistry,Male,1988,1943.0,,Germany,"Howard Hughes Medical Institute (nan)|University of Texas Southwestern Medical Center at Dallas (Dallas, TX)",United States of America,open list
+271,Robert Huber,Chemistry,Male,1988,1937.0,,Germany,Max-Planck-Institut für Biochemie (Martinsried),Germany,open list
+272,Hartmut Michel,Chemistry,Male,1988,1948.0,,Germany,Max-Planck-Institut für Biophysik (Frankfurt-on-the-Main),Germany,open list
+273,Sidney Altman,Chemistry,Male,1989,1939.0,,Canada,"Yale University (New Haven, CT)",United States of America,open list
+274,Thomas R. Cech,Chemistry,Male,1989,1947.0,,United States of America,"University of Colorado (Boulder, CO)",United States of America,open list
+275,Elias James Corey,Chemistry,Male,1990,1928.0,,United States of America,"Harvard University (Cambridge, MA)",United States of America,open list
+276,Richard R. Ernst,Chemistry,Male,1991,1933.0,,Switzerland,Eidgenössische Technische Hochschule (Swiss Federal Institute of Technology) (Zurich),Switzerland,open list
+277,Rudolph A. Marcus,Chemistry,Male,1992,1923.0,,Canada,"California Institute of Technology (Caltech) (Pasadena, CA)",United States of America,open list
+278,Kary B. Mullis,Chemistry,Male,1993,1944.0,,United States of America,,United States of America,open list
+279,Michael Smith,Chemistry,Male,1993,1932.0,2000.0,United Kingdom,University of British Columbia (Vancouver),Canada,open list
+280,George A. Olah,Chemistry,Male,1994,1927.0,,Hungary,"University of Southern California (Los Angeles, CA)",United States of America,open list
+281,Paul J. Crutzen,Chemistry,Male,1995,1933.0,,Netherlands,Max-Planck-Institut für Chemie (Mainz),Germany,open list
+282,Mario J. Molina,Chemistry,Male,1995,1943.0,,Mexico,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+283,F. Sherwood Rowland,Chemistry,Male,1995,1927.0,2012.0,United States of America,"University of California (Irvine, CA)",United States of America,open list
+284,Robert F. Curl Jr.,Chemistry,Male,1996,1933.0,,United States of America,"Rice University (Houston, TX)",United States of America,open list
+285,Sir Harold W. Kroto,Chemistry,Male,1996,1939.0,2016.0,United Kingdom,University of Sussex (Brighton),United Kingdom,open list
+286,Richard E. Smalley,Chemistry,Male,1996,1943.0,2005.0,United States of America,"Rice University (Houston, TX)",United States of America,open list
+287,Paul D. Boyer,Chemistry,Male,1997,1918.0,,United States of America,"University of California (Los Angeles, CA)",United States of America,open list
+288,John E. Walker,Chemistry,Male,1997,1941.0,,United Kingdom,MRC Laboratory of Molecular Biology (Cambridge),United Kingdom,open list
+289,Jens C. Skou,Chemistry,Male,1997,1918.0,,Denmark,Aarhus University (Aarhus),Denmark,open list
+290,Walter Kohn,Chemistry,Male,1998,1923.0,2016.0,Austria,"University of California (Santa Barbara, CA)",United States of America,open list
+291,John A. Pople,Chemistry,Male,1998,1925.0,2004.0,United Kingdom,"Northwestern University (Evanston, IL)",United States of America,open list
+292,Ahmed H. Zewail,Chemistry,Male,1999,1946.0,2016.0,Egypt,"California Institute of Technology (Caltech) (Pasadena, CA)",United States of America,open list
+293,Emil Adolf von Behring,Physiology or Medicine,Male,1901,1854.0,1917.0,Poland,Marburg University (Marburg),Germany,open list
+294,Ronald Ross,Physiology or Medicine,Male,1902,1857.0,1932.0,India,University College (Liverpool),United Kingdom,open list
+295,Niels Ryberg Finsen,Physiology or Medicine,Male,1903,1860.0,1904.0,Denmark,Finsen Medical Light Institute (Copenhagen),Denmark,open list
+296,Ivan Petrovich Pavlov,Physiology or Medicine,Male,1904,1849.0,1936.0,Russia,Military Medical Academy (St. Petersburg),Russia,open list
+297,Robert Koch,Physiology or Medicine,Male,1905,1843.0,1910.0,Germany,Institute for Infectious Diseases (Berlin),Germany,open list
+298,Camillo Golgi,Physiology or Medicine,Male,1906,1843.0,1926.0,Italy,Pavia University (Pavia),Italy,open list
+299,Santiago Ramón y Cajal,Physiology or Medicine,Male,1906,1852.0,1934.0,Spain,Madrid University (Madrid),Spain,open list
+300,Charles Louis Alphonse Laveran,Physiology or Medicine,Male,1907,1845.0,1922.0,France,Institut Pasteur (Paris),France,open list
+301,Ilya Ilyich Mechnikov,Physiology or Medicine,Male,1908,1845.0,1916.0,Ukraine,Institut Pasteur (Paris),France,open list
+302,Paul Ehrlich,Physiology or Medicine,Male,1908,1854.0,1915.0,Poland,Goettingen University (Göttingen)|Königliches Institut für experimentelle Therapie (Royal Institute for Experimental Therapy) (Frankfurt-on-the-Main),Germany,open list
+303,Emil Theodor Kocher,Physiology or Medicine,Male,1909,1841.0,1917.0,Switzerland,Berne University (Berne),Switzerland,open list
+304,Albrecht Kossel,Physiology or Medicine,Male,1910,1853.0,1927.0,Germany,University of Heidelberg (Heidelberg),Germany,open list
+305,Allvar Gullstrand,Physiology or Medicine,Male,1911,1862.0,1930.0,Sweden,Uppsala University (Uppsala),Sweden,open list
+306,Alexis Carrel,Physiology or Medicine,Male,1912,1873.0,1944.0,France,"Rockefeller Institute for Medical Research (New York, NY)",United States of America,open list
+307,Charles Robert Richet,Physiology or Medicine,Male,1913,1850.0,1935.0,France,Sorbonne University (Paris),France,open list
+308,Robert Bárány,Physiology or Medicine,Male,1914,1876.0,1936.0,Austria,Vienna University (Vienna),Austria,open list
+309,Jules Bordet,Physiology or Medicine,Male,1919,1870.0,1961.0,Belgium,Brussels University (Brussels),Belgium,open list
+310,Schack August Steenberg Krogh,Physiology or Medicine,Male,1920,1874.0,1949.0,Denmark,Copenhagen University (Copenhagen),Denmark,open list
+311,Archibald Vivian Hill,Physiology or Medicine,Male,1922,1886.0,1977.0,United Kingdom,London University (London),United Kingdom,open list
+312,Otto Fritz Meyerhof,Physiology or Medicine,Male,1922,1884.0,1951.0,Germany,Kiel University (Kiel),Germany,open list
+313,Frederick Grant Banting,Physiology or Medicine,Male,1923,1891.0,1941.0,Canada,University of Toronto (Toronto),Canada,open list
+314,John James Rickard Macleod,Physiology or Medicine,Male,1923,1876.0,1935.0,United Kingdom,University of Toronto (Toronto),Canada,open list
+315,Willem Einthoven,Physiology or Medicine,Male,1924,1860.0,1927.0,Indonesia,Leiden University (Leiden),Netherlands,open list
+316,Johannes Andreas Grib Fibiger,Physiology or Medicine,Male,1926,1867.0,1928.0,Denmark,Copenhagen University (Copenhagen),Denmark,open list
+317,Julius Wagner-Jauregg,Physiology or Medicine,Male,1927,1857.0,1940.0,Austria,Vienna University (Vienna),Austria,open list
+318,Charles Jules Henri Nicolle,Physiology or Medicine,Male,1928,1866.0,1936.0,France,Institut Pasteur (Tunis),,open list
+319,Christiaan Eijkman,Physiology or Medicine,Male,1929,1858.0,1930.0,Netherlands,Utrecht University (Utrecht),Netherlands,open list
+320,Sir Frederick Gowland Hopkins,Physiology or Medicine,Male,1929,1861.0,1947.0,United Kingdom,University of Cambridge (Cambridge),United Kingdom,open list
+321,Karl Landsteiner,Physiology or Medicine,Male,1930,1868.0,1943.0,Austria,"Rockefeller Institute for Medical Research (New York, NY)",United States of America,open list
+322,Otto Heinrich Warburg,Physiology or Medicine,Male,1931,1883.0,1970.0,Germany,Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Biologie (Berlin-Dahlem),Germany,open list
+323,Sir Charles Scott Sherrington,Physiology or Medicine,Male,1932,1857.0,1952.0,United Kingdom,University of Oxford (Oxford),United Kingdom,open list
+324,Edgar Douglas Adrian,Physiology or Medicine,Male,1932,1889.0,1977.0,United Kingdom,University of Cambridge (Cambridge),United Kingdom,open list
+325,Thomas Hunt Morgan,Physiology or Medicine,Male,1933,1866.0,1945.0,United States of America,"California Institute of Technology (Caltech) (Pasadena, CA)",United States of America,open list
+326,George Hoyt Whipple,Physiology or Medicine,Male,1934,1878.0,1976.0,United States of America,"University of Rochester (Rochester, NY)",United States of America,open list
+327,George Richards Minot,Physiology or Medicine,Male,1934,1885.0,1950.0,United States of America,"Harvard University (Cambridge, MA)",United States of America,open list
+328,William Parry Murphy,Physiology or Medicine,Male,1934,1892.0,1987.0,United States of America,"Harvard University (Cambridge, MA)|Peter Brent Brigham Hospital (Boston, MA)",United States of America,open list
+329,Hans Spemann,Physiology or Medicine,Male,1935,1869.0,1941.0,Germany,University of Freiburg im Breisgau (Breisgau),Germany,open list
+330,Sir Henry Hallett Dale,Physiology or Medicine,Male,1936,1875.0,1968.0,United Kingdom,National Institute for Medical Research (London),United Kingdom,open list
+331,Otto Loewi,Physiology or Medicine,Male,1936,1873.0,1961.0,Germany,Graz University (Graz),Austria,open list
+332,Albert von Szent-Györgyi Nagyrápolt,Physiology or Medicine,Male,1937,1893.0,1986.0,Hungary,Szeged University (Szeged),Hungary,open list
+333,Corneille Jean François Heymans,Physiology or Medicine,Male,1938,1892.0,1968.0,Belgium,Ghent University (Ghent),Belgium,open list
+334,Gerhard Domagk,Physiology or Medicine,Male,1939,1895.0,1964.0,Poland,Munster University (Munster),Germany,open list
+335,Henrik Carl Peter Dam,Physiology or Medicine,Male,1943,1895.0,1976.0,Denmark,Polytechnic Institute (Copenhagen),Denmark,open list
+336,Edward Adelbert Doisy,Physiology or Medicine,Male,1943,1893.0,1986.0,United States of America,"Saint Louis University (St. Louis, MO)",United States of America,open list
+337,Joseph Erlanger,Physiology or Medicine,Male,1944,1874.0,1965.0,United States of America,"Washington University (St. Louis, MO)",United States of America,open list
+338,Herbert Spencer Gasser,Physiology or Medicine,Male,1944,1888.0,1963.0,United States of America,"Rockefeller Institute for Medical Research (New York, NY)",United States of America,open list
+339,Sir Alexander Fleming,Physiology or Medicine,Male,1945,1881.0,1955.0,United Kingdom,London University (London),United Kingdom,open list
+340,Ernst Boris Chain,Physiology or Medicine,Male,1945,1906.0,1979.0,Germany,University of Oxford (Oxford),United Kingdom,open list
+341,Sir Howard Walter Florey,Physiology or Medicine,Male,1945,1898.0,1968.0,Australia,University of Oxford (Oxford),United Kingdom,open list
+342,Hermann Joseph Muller,Physiology or Medicine,Male,1946,1890.0,1967.0,United States of America,"Indiana University (Bloomington, IN)",United States of America,open list
+343,Carl Ferdinand Cori,Physiology or Medicine,Male,1947,1896.0,1984.0,Czech Republic,"Washington University (St. Louis, MO)",United States of America,open list
+344,"Gerty Theresa Cori, née Radnitz",Physiology or Medicine,Female,1947,1896.0,1957.0,Czech Republic,"Washington University (St. Louis, MO)",United States of America,open list
+345,Bernardo Alberto Houssay,Physiology or Medicine,Male,1947,1887.0,1971.0,Argentina,Instituto de Biologia y Medicina Experimental (Institute for Biology and Experimental Medicine) (Buenos Aires),Argentina,open list
+346,Paul Hermann Müller,Physiology or Medicine,Male,1948,1899.0,1965.0,Switzerland,Laboratorium der Farben-Fabriken J.R. Geigy A.G. (Laboratory of the J.R. Geigy Dye-Factory Co.) (Basel),Switzerland,open list
+347,Walter Rudolf Hess,Physiology or Medicine,Male,1949,1881.0,1973.0,Switzerland,University of Zurich (Zurich),Switzerland,open list
+348,Antonio Caetano de Abreu Freire Egas Moniz,Physiology or Medicine,Male,1949,1874.0,1955.0,Portugal,Neurological Institute (Lisbon)|University of Lisbon (Lisbon),Portugal,open list
+349,Edward Calvin Kendall,Physiology or Medicine,Male,1950,1886.0,1972.0,United States of America,"Mayo Clinic (Rochester, MN)",United States of America,open list
+350,Tadeus Reichstein,Physiology or Medicine,Male,1950,1897.0,1996.0,Poland,Basel University (Basel),Switzerland,open list
+351,Philip Showalter Hench,Physiology or Medicine,Male,1950,1896.0,1965.0,United States of America,"Mayo Clinic (Rochester, MN)",United States of America,open list
+352,Max Theiler,Physiology or Medicine,Male,1951,1899.0,1972.0,South Africa,"Laboratories of the Division of Medicine and Public Health, Rockefeller Foundation (New York, NY)",United States of America,open list
+353,Selman Abraham Waksman,Physiology or Medicine,Male,1952,1888.0,1973.0,Ukraine,"Rutgers University (New Brunswick, NJ)",United States of America,open list
+354,Hans Adolf Krebs,Physiology or Medicine,Male,1953,1900.0,1981.0,Germany,Sheffield University (Sheffield),United Kingdom,open list
+355,Fritz Albert Lipmann,Physiology or Medicine,Male,1953,1899.0,1986.0,Russia,"Harvard Medical School (Boston, MA)|Massachusetts General Hospital (Boston, MA)",United States of America,open list
+356,John Franklin Enders,Physiology or Medicine,Male,1954,1897.0,1985.0,United States of America,"Harvard Medical School (Boston, MA)|Research Division of Infectious Diseases, Children's Medical Center (Boston, MA)",United States of America,open list
+357,Thomas Huckle Weller,Physiology or Medicine,Male,1954,1915.0,2008.0,United States of America,"Research Division of Infectious Diseases, Children's Medical Center (Boston, MA)",United States of America,open list
+358,Frederick Chapman Robbins,Physiology or Medicine,Male,1954,1916.0,2003.0,United States of America,"Western Reserve University (Cleveland, OH)",United States of America,open list
+359,Axel Hugo Theodor Theorell,Physiology or Medicine,Male,1955,1903.0,1982.0,Sweden,"Karolinska Institutet, Nobel Medical Institute (Stockholm)",Sweden,open list
+360,André Frédéric Cournand,Physiology or Medicine,Male,1956,1895.0,1988.0,France,"Columbia University Division, Cardio-Pulmonary Laboratory, Bellevue Hospital (New York, NY)",United States of America,open list
+361,Werner Forssmann,Physiology or Medicine,Male,1956,1904.0,1979.0,Germany,Mainz University (Mainz),Germany,open list
+362,Dickinson W. Richards,Physiology or Medicine,Male,1956,1895.0,1973.0,United States of America,"Columbia University (New York, NY)",United States of America,open list
+363,Daniel Bovet,Physiology or Medicine,Male,1957,1907.0,1992.0,Switzerland,Istituto Superiore di Sanità (Chief Institute of Public Health) (Rome),Italy,open list
+364,George Wells Beadle,Physiology or Medicine,Male,1958,1903.0,1989.0,United States of America,"California Institute of Technology (Caltech) (Pasadena, CA)",United States of America,open list
+365,Edward Lawrie Tatum,Physiology or Medicine,Male,1958,1909.0,1975.0,United States of America,"Rockefeller Institute for Medical Research (New York, NY)",United States of America,open list
+366,Joshua Lederberg,Physiology or Medicine,Male,1958,1925.0,2008.0,United States of America,"University of Wisconsin (Madison, WI)",United States of America,open list
+367,Severo Ochoa,Physiology or Medicine,Male,1959,1905.0,1993.0,Spain,"New York University, College of Medicine (New York, NY)",United States of America,open list
+368,Arthur Kornberg,Physiology or Medicine,Male,1959,1918.0,2007.0,United States of America,"Stanford University (Stanford, CA)",United States of America,open list
+369,Sir Frank Macfarlane Burnet,Physiology or Medicine,Male,1960,1899.0,1985.0,Australia,Walter and Eliza Hall Institute for Medical Research (Melbourne),Australia,open list
+370,Peter Brian Medawar,Physiology or Medicine,Male,1960,1915.0,1987.0,Brazil,University College (London),United Kingdom,open list
+371,Georg von Békésy,Physiology or Medicine,Male,1961,1899.0,1972.0,Hungary,"Harvard University (Cambridge, MA)",United States of America,open list
+372,Francis Harry Compton Crick,Physiology or Medicine,Male,1962,1916.0,2004.0,United Kingdom,MRC Laboratory of Molecular Biology (Cambridge),United Kingdom,open list
+373,James Dewey Watson,Physiology or Medicine,Male,1962,1928.0,,United States of America,"Harvard University (Cambridge, MA)",United States of America,open list
+374,Maurice Hugh Frederick Wilkins,Physiology or Medicine,Male,1962,1916.0,2004.0,New Zealand,London University (London),United Kingdom,open list
+375,Sir John Carew Eccles,Physiology or Medicine,Male,1963,1903.0,1997.0,Australia,Australian National University (Canberra),Australia,open list
+376,Alan Lloyd Hodgkin,Physiology or Medicine,Male,1963,1914.0,1998.0,United Kingdom,University of Cambridge (Cambridge),United Kingdom,open list
+377,Andrew Fielding Huxley,Physiology or Medicine,Male,1963,1917.0,2012.0,United Kingdom,University College (London),United Kingdom,open list
+378,Konrad Bloch,Physiology or Medicine,Male,1964,1912.0,2000.0,Poland,"Harvard University (Cambridge, MA)",United States of America,open list
+379,Feodor Lynen,Physiology or Medicine,Male,1964,1911.0,1979.0,Germany,Max-Planck-Institut für Zellchemie (Munich),Germany,open list
+380,François Jacob,Physiology or Medicine,Male,1965,1920.0,2013.0,France,Institut Pasteur (Paris),France,open list
+381,André Lwoff,Physiology or Medicine,Male,1965,1902.0,1994.0,France,Institut Pasteur (Paris),France,open list
+382,Jacques Monod,Physiology or Medicine,Male,1965,1910.0,1976.0,France,Institut Pasteur (Paris),France,open list
+383,Peyton Rous,Physiology or Medicine,Male,1966,1879.0,1972.0,United States of America,"Rockefeller University (New York, NY)",United States of America,open list
+384,Charles Brenton Huggins,Physiology or Medicine,Male,1966,1901.0,1997.0,Canada,"University of Chicago, Ben May Laboratory for Cancer Research (Chicago, IL)",United States of America,open list
+385,Ragnar Granit,Physiology or Medicine,Male,1967,1900.0,1991.0,Finland,Karolinska Institutet (Stockholm),Sweden,open list
+386,Haldan Keffer Hartline,Physiology or Medicine,Male,1967,1903.0,1983.0,United States of America,"Rockefeller University (New York, NY)",United States of America,open list
+387,George Wald,Physiology or Medicine,Male,1967,1906.0,1997.0,United States of America,"Harvard University (Cambridge, MA)",United States of America,open list
+388,Robert W. Holley,Physiology or Medicine,Male,1968,1922.0,1993.0,United States of America,"Cornell University (Ithaca, NY)",United States of America,open list
+389,Har Gobind Khorana,Physiology or Medicine,Male,1968,1922.0,2011.0,India,"University of Wisconsin (Madison, WI)",United States of America,open list
+390,Marshall W. Nirenberg,Physiology or Medicine,Male,1968,1927.0,2010.0,United States of America,"National Institutes of Health (Bethesda, MD)",United States of America,open list
+391,Max Delbrück,Physiology or Medicine,Male,1969,1906.0,1981.0,Germany,"California Institute of Technology (Caltech) (Pasadena, CA)",United States of America,open list
+392,Alfred D. Hershey,Physiology or Medicine,Male,1969,1908.0,1997.0,United States of America,"Carnegie Institution of Washington (Long Island, New York, NY)",United States of America,open list
+393,Salvador E. Luria,Physiology or Medicine,Male,1969,1912.0,1991.0,Italy,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+394,Sir Bernard Katz,Physiology or Medicine,Male,1970,1911.0,2003.0,Germany,University College (London),United Kingdom,open list
+395,Ulf von Euler,Physiology or Medicine,Male,1970,1905.0,1983.0,Sweden,Karolinska Institutet (Stockholm),Sweden,open list
+396,Julius Axelrod,Physiology or Medicine,Male,1970,1912.0,2004.0,United States of America,"National Institutes of Health (Bethesda, MD)",United States of America,open list
+397,"Earl W. Sutherland, Jr.",Physiology or Medicine,Male,1971,1915.0,1974.0,United States of America,"Vanderbilt University (Nashville, TN)",United States of America,open list
+398,Gerald M. Edelman,Physiology or Medicine,Male,1972,1929.0,2014.0,United States of America,"Rockefeller University (New York, NY)",United States of America,open list
+399,Rodney R. Porter,Physiology or Medicine,Male,1972,1917.0,1985.0,United Kingdom,University of Oxford (Oxford),United Kingdom,open list
+400,Karl von Frisch,Physiology or Medicine,Male,1973,1886.0,1982.0,Austria,Zoologisches Institut der Universität München (Munich),Germany,open list
+401,Konrad Lorenz,Physiology or Medicine,Male,1973,1903.0,1989.0,Austria,"Konrad-Lorenz-Institut der Österreichischen Akademie der Wissen­schaften, Forschungsstelle für Ethologie (Altenberg; Grünau im Almtal)",Austria,open list
+402,Nikolaas Tinbergen,Physiology or Medicine,Male,1973,1907.0,1988.0,Netherlands,University of Oxford (Oxford),United Kingdom,open list
+403,Albert Claude,Physiology or Medicine,Male,1974,1898.0,1983.0,Belgium,Université Catholique de Louvain (Louvain),Belgium,open list
+404,Christian de Duve,Physiology or Medicine,Male,1974,1917.0,2013.0,United Kingdom,"Rockefeller University (New York, NY)|Université Catholique de Louvain (Louvain)",United States of America,open list
+405,George E. Palade,Physiology or Medicine,Male,1974,1912.0,2008.0,Romania,"Yale University, School of Medicine (New Haven, CT)",United States of America,open list
+406,David Baltimore,Physiology or Medicine,Male,1975,1938.0,,United States of America,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+407,Renato Dulbecco,Physiology or Medicine,Male,1975,1914.0,2012.0,Italy,Imperial Cancer Research Fund Laboratory (London),United Kingdom,open list
+408,Howard Martin Temin,Physiology or Medicine,Male,1975,1934.0,1994.0,United States of America,"University of Wisconsin (Madison, WI)",United States of America,open list
+409,Baruch S. Blumberg,Physiology or Medicine,Male,1976,1925.0,2011.0,United States of America,"The Institute for Cancer Research (Philadelphia, PA)",United States of America,open list
+410,D. Carleton Gajdusek,Physiology or Medicine,Male,1976,1923.0,2008.0,United States of America,"National Institutes of Health (Bethesda, MD)",United States of America,open list
+411,Roger Guillemin,Physiology or Medicine,Male,1977,1924.0,,France,"The Salk Institute (San Diego, CA)",United States of America,open list
+412,Andrew V. Schally,Physiology or Medicine,Male,1977,1926.0,,Lithuania,"Veterans Administration Hospital (New Orleans, LA)",United States of America,open list
+413,Rosalyn Yalow,Physiology or Medicine,Female,1977,1921.0,2011.0,United States of America,"Veterans Administration Hospital (Bronx, NY)",United States of America,open list
+414,Werner Arber,Physiology or Medicine,Male,1978,1929.0,,Switzerland,Biozentrum der Universität (Basel),Switzerland,open list
+415,Daniel Nathans,Physiology or Medicine,Male,1978,1928.0,1999.0,United States of America,"Johns Hopkins University School of Medicine (Baltimore, MD)",United States of America,open list
+416,Hamilton O. Smith,Physiology or Medicine,Male,1978,1931.0,,United States of America,"Johns Hopkins University School of Medicine (Baltimore, MD)",United States of America,open list
+417,Allan M. Cormack,Physiology or Medicine,Male,1979,1924.0,1998.0,South Africa,"Tufts University (Medford, MA)",United States of America,open list
+418,Godfrey N. Hounsfield,Physiology or Medicine,Male,1979,1919.0,2004.0,United Kingdom,"Central Research Laboratories, EMI (London)",United Kingdom,open list
+419,Baruj Benacerraf,Physiology or Medicine,Male,1980,1920.0,2011.0,Venezuela,"Harvard Medical School (Boston, MA)",United States of America,open list
+420,Jean Dausset,Physiology or Medicine,Male,1980,1916.0,2009.0,France,"Université de Paris, Laboratoire Immuno-Hématologie (Paris)",France,open list
+421,George D. Snell,Physiology or Medicine,Male,1980,1903.0,1996.0,United States of America,"Jackson Laboratory (Bar Harbor, ME)",United States of America,open list
+422,Roger W. Sperry,Physiology or Medicine,Male,1981,1913.0,1994.0,United States of America,"California Institute of Technology (Caltech) (Pasadena, CA)",United States of America,open list
+423,David H. Hubel,Physiology or Medicine,Male,1981,1926.0,2013.0,Canada,"Harvard Medical School (Boston, MA)",United States of America,open list
+424,Torsten N. Wiesel,Physiology or Medicine,Male,1981,1924.0,,Sweden,"Harvard Medical School (Boston, MA)",United States of America,open list
+425,Sune K. Bergström,Physiology or Medicine,Male,1982,1916.0,2004.0,Sweden,Karolinska Institutet (Stockholm),Sweden,open list
+426,Bengt I. Samuelsson,Physiology or Medicine,Male,1982,1934.0,,Sweden,Karolinska Institutet (Stockholm),Sweden,open list
+427,John R. Vane,Physiology or Medicine,Male,1982,1927.0,2004.0,United Kingdom,The Wellcome Research Laboratories (Beckenham),United Kingdom,open list
+428,Barbara McClintock,Physiology or Medicine,Female,1983,1902.0,1992.0,United States of America,"Cold Spring Harbor Laboratory (Cold Spring Harbor, NY)",United States of America,open list
+429,Niels K. Jerne,Physiology or Medicine,Male,1984,1911.0,1994.0,United Kingdom,Basel Institute for Immunology (Basel),Switzerland,open list
+430,Georges J.F. Köhler,Physiology or Medicine,Male,1984,1946.0,1995.0,Germany,Basel Institute for Immunology (Basel),Switzerland,open list
+431,César Milstein,Physiology or Medicine,Male,1984,1927.0,2002.0,Argentina,MRC Laboratory of Molecular Biology (Cambridge),United Kingdom,open list
+432,Michael S. Brown,Physiology or Medicine,Male,1985,1941.0,,United States of America,"University of Texas Southwestern Medical Center at Dallas (Dallas, TX)",United States of America,open list
+433,Joseph L. Goldstein,Physiology or Medicine,Male,1985,1940.0,,United States of America,"University of Texas Southwestern Medical Center at Dallas (Dallas, TX)",United States of America,open list
+434,Stanley Cohen,Physiology or Medicine,Male,1986,1922.0,,United States of America,"Vanderbilt University School of Medicine (Nashville, TN)",United States of America,open list
+435,Rita Levi-Montalcini,Physiology or Medicine,Female,1986,1909.0,2012.0,Italy,Institute of Cell Biology of the C.N.R. (Rome),Italy,open list
+436,Susumu Tonegawa,Physiology or Medicine,Male,1987,1939.0,,Japan,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+437,Sir James W. Black,Physiology or Medicine,Male,1988,1924.0,2010.0,United Kingdom,"London University, King's College Hospital Medical School (London)",United Kingdom,open list
+438,Gertrude B. Elion,Physiology or Medicine,Female,1988,1918.0,1999.0,United States of America,"Wellcome Research Laboratories (Research Triangle Park, NC)",United States of America,open list
+439,George H. Hitchings,Physiology or Medicine,Male,1988,1905.0,1998.0,United States of America,"Wellcome Research Laboratories (Research Triangle Park, NC)",United States of America,open list
+440,J. Michael Bishop,Physiology or Medicine,Male,1989,1936.0,,United States of America,"University of California School of Medicine (San Francisco, CA)",United States of America,open list
+441,Harold E. Varmus,Physiology or Medicine,Male,1989,1939.0,,United States of America,"University of California School of Medicine (San Francisco, CA)",United States of America,open list
+442,Joseph E. Murray,Physiology or Medicine,Male,1990,1919.0,2012.0,United States of America,"Brigham and Women's Hospital (Boston, MA)",United States of America,open list
+443,E. Donnall Thomas,Physiology or Medicine,Male,1990,1920.0,2012.0,United States of America,"Fred Hutchinson Cancer Research Center (Seattle, WA)",United States of America,open list
+444,Erwin Neher,Physiology or Medicine,Male,1991,1944.0,,Germany,Max-Planck-Institut für Biophysikalische Chemie (Göttingen),Germany,open list
+445,Bert Sakmann,Physiology or Medicine,Male,1991,1942.0,,Germany,Max-Planck-Institut für medizinische Forschung (Heidelberg),Germany,open list
+446,Edmond H. Fischer,Physiology or Medicine,Male,1992,1920.0,,China,"University of Washington (Seattle, WA)",United States of America,open list
+447,Edwin G. Krebs,Physiology or Medicine,Male,1992,1918.0,2009.0,United States of America,"University of Washington (Seattle, WA)",United States of America,open list
+448,Richard J. Roberts,Physiology or Medicine,Male,1993,1943.0,,United Kingdom,"New England Biolabs (Beverly, MA)",United States of America,open list
+449,Phillip A. Sharp,Physiology or Medicine,Male,1993,1944.0,,United States of America,"Massachusetts Institute of Technology (MIT), Center for Cancer Research (Cambridge, MA)",United States of America,open list
+450,Alfred G. Gilman,Physiology or Medicine,Male,1994,1941.0,2015.0,United States of America,"University of Texas Southwestern Medical Center at Dallas (Dallas, TX)",United States of America,open list
+451,Martin Rodbell,Physiology or Medicine,Male,1994,1925.0,1998.0,United States of America,"National Institute of Environmental Health Sciences (Research Triangle Park, NC)",United States of America,open list
+452,Edward B. Lewis,Physiology or Medicine,Male,1995,1918.0,2004.0,United States of America,"California Institute of Technology (Caltech) (Pasadena, CA)",United States of America,open list
+453,Christiane Nüsslein-Volhard,Physiology or Medicine,Female,1995,1942.0,,Germany,Max-Planck-Institut für Entwicklungsbiologie (Tübingen),Germany,open list
+454,Eric F. Wieschaus,Physiology or Medicine,Male,1995,1947.0,,United States of America,"Princeton University (Princeton, NJ)",United States of America,open list
+455,Peter C. Doherty,Physiology or Medicine,Male,1996,1940.0,,Australia,"St. Jude Children's Research Hospital (Memphis, TN)",United States of America,open list
+456,Rolf M. Zinkernagel,Physiology or Medicine,Male,1996,1944.0,,Switzerland,"University of Zurich, Institute of Experimental Immunology (Zurich)",Switzerland,open list
+457,Stanley B. Prusiner,Physiology or Medicine,Male,1997,1942.0,,United States of America,"University of California School of Medicine (San Francisco, CA)",United States of America,open list
+458,Robert F. Furchgott,Physiology or Medicine,Male,1998,1916.0,2009.0,United States of America,"SUNY Health Science Center (Brooklyn, NY)",United States of America,open list
+459,Louis J. Ignarro,Physiology or Medicine,Male,1998,1941.0,,United States of America,"University of California School of Medicine (Los Angeles, CA)",United States of America,open list
+460,Ferid Murad,Physiology or Medicine,Male,1998,1936.0,,United States of America,"University of Texas Medical School at Houston (Houston, TX)",United States of America,open list
+461,Günter Blobel,Physiology or Medicine,Male,1999,1936.0,,Poland,"Howard Hughes Medical Institute (nan)|Rockefeller University (New York, NY)",United States of America,open list
+677,Ragnar Frisch,Economic Sciences,Male,1969,1895.0,1973.0,Norway,University of Oslo (Oslo),Norway,open list
+678,Jan Tinbergen,Economic Sciences,Male,1969,1903.0,1994.0,Netherlands,The Netherlands School of Economics (Rotterdam),Netherlands,open list
+679,Paul A. Samuelson,Economic Sciences,Male,1970,1915.0,2009.0,United States of America,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+680,Simon Kuznets,Economic Sciences,Male,1971,1901.0,1985.0,Belarus,"Harvard University (Cambridge, MA)",United States of America,open list
+681,John R. Hicks,Economic Sciences,Male,1972,1904.0,1989.0,United Kingdom,All Souls College (Oxford),United Kingdom,open list
+682,Kenneth J. Arrow,Economic Sciences,Male,1972,1921.0,,United States of America,"Harvard University (Cambridge, MA)",United States of America,open list
+683,Wassily Leontief,Economic Sciences,Male,1973,1906.0,1999.0,Russia,"Harvard University (Cambridge, MA)",United States of America,open list
+684,Gunnar Myrdal,Economic Sciences,Male,1974,1898.0,1987.0,Sweden,,,open list
+685,Friedrich August von Hayek,Economic Sciences,Male,1974,1899.0,1992.0,Austria,,,open list
+686,Leonid Vitaliyevich Kantorovich,Economic Sciences,Male,1975,1912.0,1986.0,Russia,Academy of Sciences (Moscow),Russia,open list
+687,Tjalling C. Koopmans,Economic Sciences,Male,1975,1910.0,1985.0,Netherlands,"Yale University (New Haven, CT)",United States of America,open list
+688,Milton Friedman,Economic Sciences,Male,1976,1912.0,2006.0,United States of America,"University of Chicago (Chicago, IL)",United States of America,open list
+689,Bertil Ohlin,Economic Sciences,Male,1977,1899.0,1979.0,Sweden,Stockholm School of Economics (Stockholm),Sweden,open list
+690,James E. Meade,Economic Sciences,Male,1977,1907.0,1995.0,United Kingdom,University of Cambridge (Cambridge),United Kingdom,open list
+691,Herbert A. Simon,Economic Sciences,Male,1978,1916.0,2001.0,United States of America,"Carnegie Mellon University (Pittsburgh, PA)",United States of America,open list
+692,Theodore W. Schultz,Economic Sciences,Male,1979,1902.0,1998.0,United States of America,"University of Chicago (Chicago, IL)",United States of America,open list
+693,Sir Arthur Lewis,Economic Sciences,Male,1979,1915.0,1991.0,Saint Lucia,"Princeton University (Princeton, NJ)",United States of America,open list
+694,Lawrence R. Klein,Economic Sciences,Male,1980,1920.0,2013.0,United States of America,"University of Pennsylvania (Philadelphia, PA)",United States of America,open list
+695,James Tobin,Economic Sciences,Male,1981,1918.0,2002.0,United States of America,"Yale University (New Haven, CT)",United States of America,open list
+696,George J. Stigler,Economic Sciences,Male,1982,1911.0,1991.0,United States of America,"University of Chicago (Chicago, IL)",United States of America,open list
+697,Gerard Debreu,Economic Sciences,Male,1983,1921.0,2004.0,France,"University of California (Berkeley, CA)",United States of America,open list
+698,Richard Stone,Economic Sciences,Male,1984,1913.0,1991.0,United Kingdom,University of Cambridge (Cambridge),United Kingdom,open list
+699,Franco Modigliani,Economic Sciences,Male,1985,1918.0,2003.0,Italy,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+700,James M. Buchanan Jr.,Economic Sciences,Male,1986,1919.0,2013.0,United States of America,"Center for Study of Public Choice (Fairfax, VA)",United States of America,open list
+701,Robert M. Solow,Economic Sciences,Male,1987,1924.0,,United States of America,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+702,Maurice Allais,Economic Sciences,Male,1988,1911.0,2010.0,France,École Nationale Supérieur des Mines de Paris (Paris),France,open list
+703,Trygve Haavelmo,Economic Sciences,Male,1989,1911.0,1999.0,Norway,University of Oslo (Oslo),Norway,open list
+704,Harry M. Markowitz,Economic Sciences,Male,1990,1927.0,,United States of America,"City University of New York (New York, NY)",United States of America,open list
+705,Merton H. Miller,Economic Sciences,Male,1990,1923.0,2000.0,United States of America,"University of Chicago (Chicago, IL)",United States of America,open list
+706,William F. Sharpe,Economic Sciences,Male,1990,1934.0,,United States of America,"Stanford University (Stanford, CA)",United States of America,open list
+707,Ronald H. Coase,Economic Sciences,Male,1991,1910.0,2013.0,United Kingdom,"University of Chicago (Chicago, IL)",United States of America,open list
+708,Gary S. Becker,Economic Sciences,Male,1992,1930.0,2014.0,United States of America,"University of Chicago (Chicago, IL)",United States of America,open list
+709,Robert W. Fogel,Economic Sciences,Male,1993,1927.0,2013.0,United States of America,"University of Chicago (Chicago, IL)",United States of America,open list
+710,Douglass C. North,Economic Sciences,Male,1993,1920.0,2015.0,United States of America,"Washington University (St. Louis, MO)",United States of America,open list
+711,John C. Harsanyi,Economic Sciences,Male,1994,1920.0,2000.0,Hungary,"University of California (Berkeley, CA)",United States of America,open list
+712,John F. Nash Jr.,Economic Sciences,Male,1994,1928.0,2015.0,United States of America,"Princeton University (Princeton, NJ)",United States of America,open list
+713,Reinhard Selten,Economic Sciences,Male,1994,1930.0,2016.0,Poland,Rheinische Friedrich-Wilhelms-Universität (Bonn),Germany,open list
+714,Robert E. Lucas Jr.,Economic Sciences,Male,1995,1937.0,,United States of America,"University of Chicago (Chicago, IL)",United States of America,open list
+715,James A. Mirrlees,Economic Sciences,Male,1996,1936.0,,United Kingdom,University of Cambridge (Cambridge),United Kingdom,open list
+716,William Vickrey,Economic Sciences,Male,1996,1914.0,1996.0,Canada,"Columbia University (New York, NY)",United States of America,open list
+717,Robert C. Merton,Economic Sciences,Male,1997,1944.0,,United States of America,"Harvard University (Cambridge, MA)",United States of America,open list
+718,Myron S. Scholes,Economic Sciences,Male,1997,1941.0,,Canada,"Long Term Capital Management (Greenwich, CT)",United States of America,open list
+719,Amartya Sen,Economic Sciences,Male,1998,1933.0,,India,Trinity College (Cambridge),United Kingdom,open list
+720,Robert A. Mundell,Economic Sciences,Male,1999,1932.0,,Canada,"Columbia University (New York, NY)",United States of America,open list
+721,Il´ja Mikhailovich Frank,Physics,Male,1958,1908.0,1990.0,Russia,P.N. Lebedev Physical Institute (Moscow)|University of Moscow (Moscow),Russia,open list
+722,Arvid Carlsson,Physiology or Medicine,Male,2000,1923.0,,Sweden,Göteborg University (Gothenburg),Sweden,open list
+723,Paul Greengard,Physiology or Medicine,Male,2000,1925.0,,United States of America,"Rockefeller University (New York, NY)",United States of America,open list
+724,Eric R. Kandel,Physiology or Medicine,Male,2000,1929.0,,Austria,"Columbia University (New York, NY)",United States of America,open list
+726,Zhores I. Alferov,Physics,Male,2000,1930.0,,Belarus,A.F. Ioffe Physico-Technical Institute (St. Petersburg),Russia,open list
+727,Herbert Kroemer,Physics,Male,2000,1928.0,,Germany,"University of California (Santa Barbara, CA)",United States of America,open list
+728,Jack S. Kilby,Physics,Male,2000,1923.0,2005.0,United States of America,"Texas Instruments (Dallas, TX)",United States of America,open list
+729,Alan J. Heeger,Chemistry,Male,2000,1936.0,,United States of America,"University of California (Santa Barbara, CA)",United States of America,open list
+730,Alan G. MacDiarmid,Chemistry,Male,2000,1927.0,2007.0,New Zealand,"University of Pennsylvania (Philadelphia, PA)",United States of America,open list
+731,Hideki Shirakawa,Chemistry,Male,2000,1936.0,,Japan,University of Tsukuba (Tokyo),Japan,open list
+732,James J. Heckman,Economic Sciences,Male,2000,1944.0,,United States of America,"University of Chicago (Chicago, IL)",United States of America,open list
+733,Daniel L. McFadden,Economic Sciences,Male,2000,1937.0,,United States of America,"University of California (Berkeley, CA)",United States of America,open list
+735,Leland H. Hartwell,Physiology or Medicine,Male,2001,1939.0,,United States of America,"Fred Hutchinson Cancer Research Center (Seattle, WA)",United States of America,open list
+736,Tim Hunt,Physiology or Medicine,Male,2001,1943.0,,United Kingdom,Imperial Cancer Research Fund (London),United Kingdom,open list
+737,Sir Paul M. Nurse,Physiology or Medicine,Male,2001,1949.0,,United Kingdom,Imperial Cancer Research Fund (London),United Kingdom,open list
+738,Eric A. Cornell,Physics,Male,2001,1961.0,,United States of America,"University of Colorado, JILA (Boulder, CO)",United States of America,open list
+739,Wolfgang Ketterle,Physics,Male,2001,1957.0,,Germany,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+740,Carl E. Wieman,Physics,Male,2001,1951.0,,United States of America,"University of Colorado, JILA (Boulder, CO)",United States of America,open list
+741,William S. Knowles,Chemistry,Male,2001,1917.0,2012.0,United States of America,,United States of America,open list
+742,Ryoji Noyori,Chemistry,Male,2001,1938.0,,Japan,Nagoya University (Nagoya),Japan,open list
+743,K. Barry Sharpless,Chemistry,Male,2001,1941.0,,United States of America,"The Scripps Research Institute (La Jolla, CA)",United States of America,open list
+744,George A. Akerlof,Economic Sciences,Male,2001,1940.0,,United States of America,"University of California (Berkeley, CA)",United States of America,open list
+745,A. Michael Spence,Economic Sciences,Male,2001,1943.0,,United States of America,"Stanford University (Stanford, CA)",United States of America,open list
+746,Joseph E. Stiglitz,Economic Sciences,Male,2001,1943.0,,United States of America,"Columbia University (New York, NY)",United States of America,open list
+750,Sydney Brenner,Physiology or Medicine,Male,2002,1927.0,,South Africa,"The Molecular Sciences Institute (Berkeley, CA)",United States of America,open list
+751,H. Robert Horvitz,Physiology or Medicine,Male,2002,1947.0,,United States of America,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+752,John E. Sulston,Physiology or Medicine,Male,2002,1942.0,,United Kingdom,The Wellcome Trust Sanger Institute (Cambridge),United Kingdom,open list
+753,Raymond Davis Jr.,Physics,Male,2002,1914.0,2006.0,United States of America,"University of Pennsylvania (Philadelphia, PA)",United States of America,open list
+754,Masatoshi Koshiba,Physics,Male,2002,1926.0,,Japan,University of Tokyo (Tokyo),Japan,open list
+755,Riccardo Giacconi,Physics,Male,2002,1931.0,,Italy,"Associated Universities Inc. (Washington, DC)",United States of America,open list
+756,John B. Fenn,Chemistry,Male,2002,1917.0,2010.0,United States of America,"Virginia Commonwealth University (Richmond, VA)",United States of America,open list
+757,Koichi Tanaka,Chemistry,Male,2002,1959.0,,Japan,Shimadzu Corp. (Kyoto),Japan,open list
+758,Kurt Wüthrich,Chemistry,Male,2002,1938.0,,Switzerland,"Eidgenössische Technische Hochschule (Swiss Federal Institute of Technology) (Zurich)|The Scripps Research Institute (La Jolla, CA)",Switzerland,open list
+759,Daniel Kahneman,Economic Sciences,Male,2002,1934.0,,Israel,"Princeton University (Princeton, NJ)",United States of America,open list
+760,Vernon L. Smith,Economic Sciences,Male,2002,1927.0,,United States of America,"George Mason University (Fairfax, VA)",United States of America,open list
+764,Paul C. Lauterbur,Physiology or Medicine,Male,2003,1929.0,2007.0,United States of America,"University of Illinois (Urbana, IL)",United States of America,open list
+765,Sir Peter Mansfield,Physiology or Medicine,Male,2003,1933.0,2017.0,United Kingdom,"University of Nottingham, School of Physics and Astronomy (Nottingham)",United Kingdom,open list
+766,Alexei A. Abrikosov,Physics,Male,2003,1928.0,,Russia,"Argonne National Laboratory (Argonne, IL)",United States of America,open list
+767,Vitaly L. Ginzburg,Physics,Male,2003,1916.0,2009.0,Russia,P.N. Lebedev Physical Institute (Moscow),Russia,open list
+768,Anthony J. Leggett,Physics,Male,2003,1938.0,,United Kingdom,"University of Illinois (Urbana, IL)",United States of America,open list
+769,Peter Agre,Chemistry,Male,2003,1949.0,,United States of America,"Johns Hopkins University School of Medicine (Baltimore, MD)",United States of America,open list
+770,Roderick MacKinnon,Chemistry,Male,2003,1956.0,,United States of America,"Howard Hughes Medical Institute (nan)|Rockefeller University (New York, NY)",United States of America,open list
+771,Robert F. Engle III,Economic Sciences,Male,2003,1942.0,,United States of America,"New York University (New York, NY)",United States of America,open list
+772,Clive W.J. Granger,Economic Sciences,Male,2003,1934.0,2009.0,United Kingdom,"University of California (San Diego, CA)",United States of America,open list
+774,Richard Axel,Physiology or Medicine,Male,2004,1946.0,,United States of America,"Columbia University (New York, NY)",United States of America,open list
+775,Linda B. Buck,Physiology or Medicine,Female,2004,1947.0,,United States of America,"Fred Hutchinson Cancer Research Center (Seattle, WA)",United States of America,open list
+776,David J. Gross,Physics,Male,2004,1941.0,,United States of America,"University of California, Kavli Institute for Theoretical Physics (Santa Barbara, CA)",United States of America,open list
+777,H. David Politzer,Physics,Male,2004,1949.0,,United States of America,"California Institute of Technology (Caltech) (Pasadena, CA)",United States of America,open list
+778,Frank Wilczek,Physics,Male,2004,1951.0,,United States of America,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+779,Aaron Ciechanover,Chemistry,Male,2004,1947.0,,Israel,Technion - Israel Institute of Technology (Haifa),Israel,open list
+780,Avram Hershko,Chemistry,Male,2004,1937.0,,Hungary,Technion - Israel Institute of Technology (Haifa),Israel,open list
+781,Irwin Rose,Chemistry,Male,2004,1926.0,2015.0,United States of America,"University of California (Irvine, CA)",United States of America,open list
+786,Finn E. Kydland,Economic Sciences,Male,2004,1943.0,,Norway,"Carnegie Mellon University (Pittsburgh, PA)|University of California (Santa Barbara, CA)",United States of America,open list
+787,Edward C. Prescott,Economic Sciences,Male,2004,1940.0,,United States of America,"Arizona State University (Tempe, AZ)|Federal Reserve Bank of Minneapolis (Minneapolis, MN)",United States of America,open list
+789,Barry J. Marshall,Physiology or Medicine,Male,2005,1951.0,,Australia,"NHMRC Helicobacter pylori Research Laboratory, QEII Medical Centre (Nedlands)|University of Western Australia (Perth)",Australia,open list
+790,J. Robin Warren,Physiology or Medicine,Male,2005,1937.0,,Australia,,Australia,open list
+791,Roy J. Glauber,Physics,Male,2005,1925.0,,United States of America,"Harvard University (Cambridge, MA)",United States of America,open list
+792,John L. Hall,Physics,Male,2005,1934.0,,United States of America,"National Institute of Standards and Technology (Boulder, CO)|University of Colorado, JILA (Boulder, CO)",United States of America,open list
+793,Theodor W. Hänsch,Physics,Male,2005,1941.0,,Germany,Ludwig-Maximilians- Universität (Munich)|Max-Planck-Institut für Quantenoptik (Garching),Germany,open list
+794,Yves Chauvin,Chemistry,Male,2005,1930.0,2015.0,Belgium,Institut Français du Pétrole (Rueil-Malmaison),France,open list
+795,Robert H. Grubbs,Chemistry,Male,2005,1942.0,,United States of America,"California Institute of Technology (Caltech) (Pasadena, CA)",United States of America,open list
+796,Richard R. Schrock,Chemistry,Male,2005,1945.0,,United States of America,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+799,Robert J. Aumann,Economic Sciences,Male,2005,1930.0,,Germany,"University of Jerusalem, Center for RationalityHebrew (Jerusalem)",Israel,open list
+800,Thomas C. Schelling,Economic Sciences,Male,2005,1921.0,2016.0,United States of America,"University of Maryland, Department of Economics and School of Public Policy (College Park, MD)",United States of America,open list
+802,Andrew Z. Fire,Physiology or Medicine,Male,2006,1959.0,,United States of America,"Stanford University School of Medicine (Stanford, CA)",United States of America,open list
+803,Craig C. Mello,Physiology or Medicine,Male,2006,1960.0,,United States of America,"University of Massachusetts Medical School (Worcester, MA)",United States of America,open list
+804,John C. Mather,Physics,Male,2006,1946.0,,United States of America,"NASA Goddard Space Flight Center (Greenbelt, MD)",United States of America,open list
+805,George F. Smoot,Physics,Male,2006,1945.0,,United States of America,"University of California (Berkeley, CA)",United States of America,open list
+806,Roger D. Kornberg,Chemistry,Male,2006,1947.0,,United States of America,"Stanford University (Stanford, CA)",United States of America,open list
+807,Edmund S. Phelps,Economic Sciences,Male,2006,1933.0,,United States of America,"Columbia University (New York, NY)",United States of America,open list
+811,Mario R. Capecchi,Physiology or Medicine,Male,2007,1937.0,,Italy,"Howard Hughes Medical Institute (nan)|University of Utah (Salt Lake City, UT)",United States of America,open list
+812,Sir Martin J. Evans,Physiology or Medicine,Male,2007,1941.0,,United Kingdom,Cardiff University (Cardiff),United Kingdom,open list
+813,Oliver Smithies,Physiology or Medicine,Male,2007,1925.0,2017.0,United Kingdom,"University of North Carolina (Chapel Hill, NC)",United States of America,open list
+814,Albert Fert,Physics,Male,2007,1938.0,,France,Unit&eacute; Mixte de Physique CNRS/THALES (Orsay)|Universit&eacute; Paris-Sud (Orsay),France,open list
+815,Peter Grünberg,Physics,Male,2007,1939.0,,Czech Republic,Forschungszentrum J&uuml;lich (J&uuml;lich),Germany,open list
+816,Gerhard Ertl,Chemistry,Male,2007,1936.0,,Germany,Fritz-Haber-Institut der Max-Planck-Gesellschaft (Berlin),Germany,open list
+820,Leonid Hurwicz,Economic Sciences,Male,2007,1917.0,2008.0,Russia,"University of Minnesota (Minneapolis, MN)",United States of America,open list
+821,Eric S. Maskin,Economic Sciences,Male,2007,1950.0,,United States of America,"Institute for Advanced Study (Princeton, NJ)",United States of America,open list
+822,Roger B. Myerson,Economic Sciences,Male,2007,1951.0,,United States of America,"University of Chicago (Chicago, IL)",United States of America,open list
+823,Harald zur Hausen,Physiology or Medicine,Male,2008,1936.0,,Germany,German Cancer Research Center (Heidelberg),Germany,open list
+824,Françoise Barré-Sinoussi,Physiology or Medicine,Female,2008,1947.0,,France,"Regulation of Retroviral Infections Unit, Virology Department, Institut Pasteur (Paris)",France,open list
+825,Luc Montagnier,Physiology or Medicine,Male,2008,1932.0,,France,World Foundation for AIDS Research and Prevention (Paris),France,open list
+826,Yoichiro Nambu,Physics,Male,2008,1921.0,2015.0,Japan,"Enrico Fermi Institute, University of Chicago (Chicago, IL)",United States of America,open list
+827,Makoto Kobayashi,Physics,Male,2008,1944.0,,Japan,High Energy Accelerator Research Organization (KEK) (Tsukuba),Japan,open list
+828,Toshihide Maskawa,Physics,Male,2008,1940.0,,Japan,"Kyoto Sangyo University (Kyoto)|Yukawa Institute for Theoretical Physics (YITP), Kyoto University (Kyoto)",Japan,open list
+829,Osamu Shimomura,Chemistry,Male,2008,1928.0,,Japan,"Boston University Medical School (Massachusetts, MA)|Marine Biological Laboratory (MBL) (Woods Hole, MA)",United States of America,open list
+830,Martin Chalfie,Chemistry,Male,2008,1947.0,,United States of America,"Columbia University (New York, NY)",United States of America,open list
+831,Roger Y. Tsien,Chemistry,Male,2008,1952.0,2016.0,United States of America,"Howard Hughes Medical Institute (nan)|University of California (San Diego, CA)",United States of America,open list
+834,Paul Krugman,Economic Sciences,Male,2008,1953.0,,United States of America,"Princeton University (Princeton, NJ)",United States of America,open list
+835,Elizabeth H. Blackburn,Physiology or Medicine,Female,2009,1948.0,,Australia,"University of California (San Francisco, CA)",United States of America,open list
+836,Carol W. Greider,Physiology or Medicine,Female,2009,1961.0,,United States of America,"Johns Hopkins University School of Medicine (Baltimore, MD)",United States of America,open list
+837,Jack W. Szostak,Physiology or Medicine,Male,2009,1952.0,,United Kingdom,"Harvard Medical School (Boston, MA)|Howard Hughes Medical Institute (nan)|Massachusetts General Hospital (Boston, MA)",United States of America,open list
+838,Charles Kuen Kao,Physics,Male,2009,1933.0,,China,Chinese University of Hong Kong (Hong Kong)|Standard Telecommunication Laboratories (Harlow),United Kingdom,open list
+839,Willard S. Boyle,Physics,Male,2009,1924.0,2011.0,Canada,"Bell Laboratories (Murray Hill, NJ)",United States of America,open list
+840,George E. Smith,Physics,Male,2009,1930.0,,United States of America,"Bell Laboratories (Murray Hill, NJ)",United States of America,open list
+841,Venkatraman Ramakrishnan,Chemistry,Male,2009,1952.0,,India,MRC Laboratory of Molecular Biology (Cambridge),United Kingdom,open list
+842,Thomas A. Steitz,Chemistry,Male,2009,1940.0,,United States of America,"Howard Hughes Medical Institute (nan)|Yale University (New Haven, CT)",United States of America,open list
+843,Ada E. Yonath,Chemistry,Female,2009,1939.0,,Israel,Weizmann Institute of Science (Rehovot),Israel,open list
+846,Elinor Ostrom,Economic Sciences,Female,2009,1933.0,2012.0,United States of America,"Arizona State University (Tempe, AZ)|Indiana University (Bloomington, IN)",United States of America,open list
+847,Oliver E. Williamson,Economic Sciences,Male,2009,1932.0,,United States of America,"University of California (Berkeley, CA)",United States of America,open list
+848,Robert G. Edwards,Physiology or Medicine,Male,2010,1925.0,2013.0,United Kingdom,University of Cambridge (Cambridge),United Kingdom,open list
+849,Andre Geim,Physics,Male,2010,1958.0,,Russia,University of Manchester (Manchester),United Kingdom,open list
+850,Konstantin Novoselov,Physics,Male,2010,1974.0,,Russia,University of Manchester (Manchester),United Kingdom,open list
+851,Richard F. Heck,Chemistry,Male,2010,1931.0,2015.0,United States of America,University of Delaware (nan),United States of America,open list
+852,Ei-ichi Negishi,Chemistry,Male,2010,1935.0,,China,"Purdue University (West Lafayette, IN)",United States of America,open list
+853,Akira Suzuki,Chemistry,Male,2010,1930.0,,Japan,Hokkaido University (Sapporo),Japan,open list
+856,Peter A. Diamond,Economic Sciences,Male,2010,1940.0,,United States of America,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+857,Dale T. Mortensen,Economic Sciences,Male,2010,1939.0,2014.0,United States of America,"Aarhus University (Aarhus)|Northwestern University (Evanston, IL)",United States of America,open list
+858,Christopher A. Pissarides,Economic Sciences,Male,2010,1948.0,,Cyprus,London School of Economics and Political Science (London),United Kingdom,open list
+861,Bruce A. Beutler,Physiology or Medicine,Male,2011,1957.0,,United States of America,"The Scripps Research Institute (La Jolla, CA)|University of Texas Southwestern Medical Center at Dallas (Dallas, TX)",United States of America,open list
+862,Jules A. Hoffmann,Physiology or Medicine,Male,2011,1941.0,,Luxembourg,University of Strasbourg (Strasbourg),France,open list
+863,Ralph M. Steinman,Physiology or Medicine,Male,2011,1943.0,2011.0,Canada,"Rockefeller University (New York, NY)",United States of America,open list
+864,Saul Perlmutter,Physics,Male,2011,1959.0,,United States of America,"Lawrence Berkeley National Laboratory (Berkeley, CA)|University of California (Berkeley, CA)",United States of America,open list
+865,Brian P. Schmidt,Physics,Male,2011,1967.0,,United States of America,Australian National University (Weston Creek),Australia,open list
+866,Adam G. Riess,Physics,Male,2011,1969.0,,United States of America,"Johns Hopkins University (Baltimore, MD)|Space Telescope Science Institute (Baltimore, MD)",United States of America,open list
+867,Dan Shechtman,Chemistry,Male,2011,1941.0,,Israel,Technion - Israel Institute of Technology (Haifa),Israel,open list
+872,Thomas J. Sargent,Economic Sciences,Male,2011,1943.0,,United States of America,"New York University (New York, NY)",United States of America,open list
+873,Christopher A. Sims,Economic Sciences,Male,2011,1942.0,,United States of America,"Princeton University (Princeton, NJ)",United States of America,open list
+874,Sir John B. Gurdon,Physiology or Medicine,Male,2012,1933.0,,United Kingdom,Gurdon Institute (Cambridge),United Kingdom,open list
+875,Shinya Yamanaka,Physiology or Medicine,Male,2012,1962.0,,Japan,"Gladstone Institutes (San Francisco, CA)|Kyoto University (Kyoto)",Japan,open list
+876,Serge Haroche,Physics,Male,2012,1944.0,,Morocco,Collège de France (Paris)|École Normale Supérieure (Paris),France,open list
+877,David J. Wineland,Physics,Male,2012,1944.0,,United States of America,"National Institute of Standards and Technology (Boulder, CO)|University of Colorado (Boulder, CO)",United States of America,open list
+878,Robert J. Lefkowitz,Chemistry,Male,2012,1943.0,,United States of America,"Duke University Medical Center (Durham, NC)|Howard Hughes Medical Institute (nan)",,open list
+879,Brian K. Kobilka,Chemistry,Male,2012,1955.0,,United States of America,"Stanford University School of Medicine (Stanford, CA)",United States of America,open list
+882,Alvin E. Roth,Economic Sciences,Male,2012,1951.0,,United States of America,"Harvard Business School (Boston, MA)|Harvard University (Cambridge, MA)",United States of America,open list
+883,Lloyd S. Shapley,Economic Sciences,Male,2012,1923.0,2016.0,United States of America,"University of California (Los Angeles, CA)",United States of America,open list
+884,James E. Rothman,Physiology or Medicine,Male,2013,1950.0,,United States of America,"Yale University (New Haven, CT)",United States of America,open list
+885,Randy W. Schekman,Physiology or Medicine,Male,2013,1948.0,,United States of America,"Howard Hughes Medical Institute (nan)|University of California (Berkeley, CA)",United States of America,open list
+886,Thomas C. Südhof,Physiology or Medicine,Male,2013,1955.0,,Germany,"Howard Hughes Medical Institute (nan)|Stanford University (Stanford, CA)",United States of America,open list
+887,François Englert,Physics,Male,2013,1932.0,,Belgium,Université Libre de Bruxelles (Brussels),Belgium,open list
+888,Peter W. Higgs,Physics,Male,2013,1929.0,,United Kingdom,University of Edinburgh (Edinburgh),United Kingdom,open list
+889,Martin Karplus,Chemistry,Male,2013,1930.0,,Austria,"Harvard University (Cambridge, MA)|Université de Strasbourg (Strasbourg)",France,open list
+890,Michael Levitt,Chemistry,Male,2013,1947.0,,South Africa,"Stanford University School of Medicine (Stanford, CA)",United States of America,open list
+891,Arieh Warshel,Chemistry,Male,2013,1940.0,,Israel,"University of Southern California (Los Angeles, CA)",United States of America,open list
+894,Eugene F. Fama,Economic Sciences,Male,2013,1939.0,,United States of America,"University of Chicago (Chicago, IL)",United States of America,open list
+895,Lars Peter Hansen,Economic Sciences,Male,2013,1952.0,,United States of America,"University of Chicago (Chicago, IL)",United States of America,open list
+896,Robert J. Shiller,Economic Sciences,Male,2013,1946.0,,United States of America,"Yale University (New Haven, CT)",United States of America,open list
+903,John O'Keefe,Physiology or Medicine,Male,2014,1939.0,,United States of America,University College (London),United Kingdom,open list
+904,May-Britt Moser,Physiology or Medicine,Female,2014,1963.0,,Norway,Norwegian University of Science and Technology (NTNU) (Trondheim),Norway,open list
+905,Edvard I. Moser,Physiology or Medicine,Male,2014,1962.0,,Norway,Norwegian University of Science and Technology (NTNU) (Trondheim),Norway,open list
+906,Isamu Akasaki,Physics,Male,2014,1929.0,,Japan,Meijo University (Nagoya)|Nagoya University (Nagoya),Japan,open list
+907,Hiroshi Amano,Physics,Male,2014,1960.0,,Japan,Nagoya University (Nagoya),Japan,open list
+908,Shuji Nakamura,Physics,Male,2014,1954.0,,Japan,"University of California (Santa Barbara, CA)",United States of America,open list
+909,Eric Betzig,Chemistry,Male,2014,1960.0,,United States of America,"Janelia Research Campus, Howard Hughes Medical Institute (Ashburn, VA)",United States of America,open list
+910,Stefan W. Hell,Chemistry,Male,2014,1962.0,,Romania,German Cancer Research Center (Heidelberg)|Max Planck Institute for Biophysical Chemistry (Göttingen),Germany,open list
+911,William E. Moerner,Chemistry,Male,2014,1953.0,,United States of America,"Stanford University (Stanford, CA)",United States of America,open list
+915,Jean Tirole,Economic Sciences,Male,2014,1953.0,,France,Toulouse School of Economics (TSE) (Toulouse),France,open list
+916,William C. Campbell,Physiology or Medicine,Male,2015,1930.0,,Ireland,"Drew University (Madison, NJ)",United States of America,open list
+917,Satoshi Ōmura,Physiology or Medicine,Male,2015,1935.0,,Japan,Kitasato University (Tokyo),Japan,open list
+918,Youyou Tu,Physiology or Medicine,Female,2015,1930.0,,China,China Academy of Traditional Chinese Medicine (Beijing),China,open list
+919,Takaaki Kajita,Physics,Male,2015,1959.0,,Japan,University of Tokyo (Kashiwa),Japan,open list
+920,Arthur B. McDonald,Physics,Male,2015,1943.0,,Canada,Queen's University (Kingston),Canada,open list
+921,Tomas Lindahl,Chemistry,Male,2015,1938.0,,Sweden,Clare Hall Laboratory (Hertfordshire)|Francis Crick Institute (Hertfordshire),United Kingdom,open list
+922,Paul Modrich,Chemistry,Male,2015,1946.0,,United States of America,"Duke University School of Medicine (Durham, NC)|Howard Hughes Medical Institute (Durham, NC)",United States of America,open list
+923,Aziz Sancar,Chemistry,Male,2015,1946.0,,Turkey,"University of North Carolina (Chapel Hill, NC)",United States of America,open list
+926,Angus Deaton,Economic Sciences,Male,2015,1945.0,,United Kingdom,"Princeton University (Princeton, NJ)",United States of America,open list
+927,Yoshinori Ohsumi,Physiology or Medicine,Male,2016,1945.0,,Japan,Tokyo Institute of Technology (Tokyo),Japan,open list
+928,David J. Thouless,Physics,Male,2016,1934.0,,United Kingdom,"University of Washington (Seattle, WA)",United States of America,open list
+929,F. Duncan M. Haldane,Physics,Male,2016,1951.0,,United Kingdom,"Princeton University (Princeton, NJ)",United States of America,open list
+930,J. Michael Kosterlitz,Physics,Male,2016,1943.0,,United Kingdom,"Brown University (Providence, RI)",United States of America,open list
+931,Jean-Pierre Sauvage,Chemistry,Male,2016,1944.0,,France,University of Strasbourg (Strasbourg),France,open list
+932,Sir J. Fraser Stoddart,Chemistry,Male,2016,1942.0,,United Kingdom,"Northwestern University (Evanston, IL)",United States of America,open list
+933,Bernard L. Feringa,Chemistry,Male,2016,1951.0,,Netherlands,University of Groningen (Groningen),Netherlands,open list
+935,Oliver Hart,Economic Sciences,Male,2016,1948.0,,United Kingdom,"Harvard University (Cambridge, MA)",United States of America,open list
+936,Bengt Holmström,Economic Sciences,Male,2016,1949.0,,Finland,"Massachusetts Institute of Technology (MIT) (Cambridge, MA)",United States of America,open list
+938,Jeffrey C. Hall,Physiology or Medicine,Male,2017,1945.0,,,,,added 2017-2025
+939,Michael Rosbash,Physiology or Medicine,Male,2017,1944.0,,,,,added 2017-2025
+940,Michael W. Young,Physiology or Medicine,Male,2017,1949.0,,,,,added 2017-2025
+941,Rainer Weiss,Physics,Male,2017,1932.0,2025.0,,,,added 2017-2025
+942,Barry C. Barish,Physics,Male,2017,1936.0,,,,,added 2017-2025
+943,Kip S. Thorne,Physics,Male,2017,1940.0,,,,,added 2017-2025
+944,Jacques Dubochet,Chemistry,Male,2017,1942.0,,,,,added 2017-2025
+945,Joachim Frank,Chemistry,Male,2017,1940.0,,,,,added 2017-2025
+946,Richard Henderson,Chemistry,Male,2017,1945.0,,,,,added 2017-2025
+949,Richard H. Thaler,Economic Sciences,Male,2017,1945.0,,,,,added 2017-2025
+958,James P. Allison,Physiology or Medicine,Male,2018,1948.0,,,,,added 2017-2025
+959,Tasuku Honjo,Physiology or Medicine,Male,2018,1942.0,,,,,added 2017-2025
+960,Arthur Ashkin,Physics,Male,2018,1922.0,2020.0,,,,added 2017-2025
+961,Gérard Mourou,Physics,Male,2018,1944.0,,,,,added 2017-2025
+962,Donna Strickland,Physics,Female,2018,1959.0,,,,,added 2017-2025
+963,Frances H. Arnold,Chemistry,Female,2018,1956.0,,,,,added 2017-2025
+-1,George P. Smith,Chemistry,Male,2018,1941.0,,,,,added 2017-2025
+965,Sir Gregory P. Winter,Chemistry,Male,2018,1951.0,,,,,added 2017-2025
+968,William D. Nordhaus,Economic Sciences,Male,2018,1941.0,,,,,added 2017-2025
+969,Paul M. Romer,Economic Sciences,Male,2018,1955.0,,,,,added 2017-2025
+970,William G. Kaelin Jr,Physiology or Medicine,Male,2019,1957.0,,,,,added 2017-2025
+971,Sir Peter J. Ratcliffe,Physiology or Medicine,Male,2019,1954.0,,,,,added 2017-2025
+972,Gregg L. Semenza,Physiology or Medicine,Male,2019,1956.0,,,,,added 2017-2025
+973,James Peebles,Physics,Male,2019,1935.0,,,,,added 2017-2025
+974,Michel Mayor,Physics,Male,2019,1942.0,,,,,added 2017-2025
+975,Didier Queloz,Physics,Male,2019,1966.0,,,,,added 2017-2025
+976,John B. Goodenough,Chemistry,Male,2019,1922.0,2023.0,,,,added 2017-2025
+977,M. Stanley Whittingham,Chemistry,Male,2019,1941.0,,,,,added 2017-2025
+-2,Akira Yoshino,Chemistry,Male,2019,1948.0,,,,,added 2017-2025
+-3,Abhijit Banerjee,Economic Sciences,Male,2019,1961.0,,,,,added 2017-2025
+983,Esther Duflo,Economic Sciences,Female,2019,1972.0,,,,,added 2017-2025
+984,Michael Kremer,Economic Sciences,Male,2019,1964.0,,,,,added 2017-2025
+985,Harvey J. Alter,Physiology or Medicine,Male,2020,1935.0,,,,,added 2017-2025
+986,Michael Houghton,Physiology or Medicine,Male,2020,1949.0,,,,,added 2017-2025
+987,Charles M. Rice,Physiology or Medicine,Male,2020,1952.0,,,,,added 2017-2025
+988,Roger Penrose,Physics,Male,2020,1931.0,,,,,added 2017-2025
+989,Reinhard Genzel,Physics,Male,2020,1952.0,,,,,added 2017-2025
+990,Andrea Ghez,Physics,Female,2020,1965.0,,,,,added 2017-2025
+991,Emmanuelle Charpentier,Chemistry,Female,2020,1968.0,,,,,added 2017-2025
+992,Jennifer A. Doudna,Chemistry,Female,2020,1964.0,,,,,added 2017-2025
+995,Paul R. Milgrom,Economic Sciences,Male,2020,1948.0,,,,,added 2017-2025
+-4,Robert B. Wilson,Economic Sciences,Male,2020,1937.0,,,,,added 2017-2025
+997,David Julius,Physiology or Medicine,Male,2021,1955.0,,,,,added 2017-2025
+998,Ardem Patapoutian,Physiology or Medicine,Male,2021,1967.0,,,,,added 2017-2025
+-5,Syukuro Manabe,Physics,Male,2021,1931.0,,,,,added 2017-2025
+-6,Klaus Hasselmann,Physics,Male,2021,1931.0,,,,,added 2017-2025
+1001,Giorgio Parisi,Physics,Male,2021,1948.0,,,,,added 2017-2025
+-7,Benjamin List,Chemistry,Male,2021,1968.0,,,,,added 2017-2025
+-8,David W.C. MacMillan,Chemistry,Male,2021,1968.0,,,,,added 2017-2025
+1007,David Card,Economic Sciences,Male,2021,1956.0,,,,,added 2017-2025
+1008,Joshua D. Angrist,Economic Sciences,Male,2021,1960.0,,,,,added 2017-2025
+1009,Guido W. Imbens,Economic Sciences,Male,2021,1963.0,,,,,added 2017-2025
+1011,Svante Pääbo,Physiology or Medicine,Male,2022,1955.0,,,,,added 2017-2025
+1012,Alain Aspect,Physics,Male,2022,1947.0,,,,,added 2017-2025
+-9,John F. Clauser,Physics,Male,2022,1942.0,,,,,added 2017-2025
+1014,Anton Zeilinger,Physics,Male,2022,1945.0,,,,,added 2017-2025
+1015,Carolyn Bertozzi,Chemistry,Female,2022,1966.0,,,,,added 2017-2025
+-10,Morten Meldal,Chemistry,Male,2022,1954.0,,,,,added 2017-2025
+1021,Ben Bernanke,Economic Sciences,Male,2022,1953.0,,,,,added 2017-2025
+1022,Douglas Diamond,Economic Sciences,Male,2022,1953.0,,,,,added 2017-2025
+1023,Philip Dybvig,Economic Sciences,Male,2022,1955.0,,,,,added 2017-2025
+1024,Katalin Karikó,Physiology or Medicine,Female,2023,1955.0,,,,,added 2017-2025
+1025,Drew Weissman,Physiology or Medicine,Male,2023,1959.0,,,,,added 2017-2025
+1026,Pierre Agostini,Physics,Male,2023,1941.0,,,,,added 2017-2025
+1027,Ferenc Krausz,Physics,Male,2023,1962.0,,,,,added 2017-2025
+1028,Anne L’Huillier,Physics,Female,2023,1958.0,,,,,added 2017-2025
+1029,Moungi Bawendi,Chemistry,Male,2023,1961.0,,,,,added 2017-2025
+1030,Louis Brus,Chemistry,Male,2023,1943.0,,,,,added 2017-2025
+-11,Aleksey Yekimov,Chemistry,Male,2023,1945.0,,,,,added 2017-2025
+1034,Claudia Goldin,Economic Sciences,Female,2023,1946.0,,,,,added 2017-2025
+1035,Victor Ambros,Physiology or Medicine,Male,2024,1953.0,,,,,added 2017-2025
+1036,Gary Ruvkun,Physiology or Medicine,Male,2024,1952.0,,,,,added 2017-2025
+1037,John J. Hopfield,Physics,Male,2024,1933.0,,,,,added 2017-2025
+1038,Geoffrey Hinton,Physics,Male,2024,1947.0,,,,,added 2017-2025
+1039,David Baker,Chemistry,Male,2024,1962.0,,,,,added 2017-2025
+1040,Demis Hassabis,Chemistry,Male,2024,1976.0,,,,,added 2017-2025
+1041,John Jumper,Chemistry,Male,2024,1985.0,,,,,added 2017-2025
+1044,Daron Acemoglu,Economic Sciences,Male,2024,1967.0,,,,,added 2017-2025
+1045,Simon Johnson,Economic Sciences,Male,2024,1963.0,,,,,added 2017-2025
+1046,James A. Robinson,Economic Sciences,Male,2024,1960.0,,,,,added 2017-2025
+1047,Mary E. Brunkow,Physiology or Medicine,Female,2025,1961.0,,,,,added 2017-2025
+1048,Fred Ramsdell,Physiology or Medicine,Male,2025,1960.0,,,,,added 2017-2025
+1049,Shimon Sakaguchi,Physiology or Medicine,Male,2025,1951.0,,,,,added 2017-2025
+1050,John Clarke,Physics,Male,2025,1942.0,,,,,added 2017-2025
+1051,Michel H. Devoret,Physics,Male,2025,1953.0,,,,,added 2017-2025
+1052,John M. Martinis,Physics,Male,2025,1958.0,,,,,added 2017-2025
+1053,Susumu Kitagawa,Chemistry,Male,2025,1951.0,,,,,added 2017-2025
+1054,Richard Robson,Chemistry,Male,2025,1937.0,,,,,added 2017-2025
+1055,Omar M. Yaghi,Chemistry,Male,2025,1965.0,,,,,added 2017-2025
+1058,Joel Mokyr,Economic Sciences,Male,2025,1946.0,,,,,added 2017-2025
+1059,Philippe Aghion,Economic Sciences,Male,2025,1956.0,,,,,added 2017-2025
+1060,Peter Howitt,Economic Sciences,Male,2025,1946.0,,,,,added 2017-2025

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Collaboration Patterns and Scientific Prosopography of Nobel Laureates"
+type: software
+authors:
+  - {family-names: Sharma, given-names: Parth}
+  - {family-names: Rajput, given-names: Anuradha}
+  - {family-names: Dey, given-names: Rajesh}
+  - {family-names: Pharasi, given-names: "Hirdesh K."}
+  - {family-names: Chakraborti, given-names: Anirban}
+license: MIT
+repository-code: "https://github.com/anirbanchakraborti/nobel-laureate-network"
